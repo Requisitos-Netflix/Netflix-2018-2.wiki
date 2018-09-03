@@ -20,6 +20,9 @@ Wiki da matéria <b>Requisitos de Software</b> da Universidade de Brasília - Fa
 
 ## O que é? E como funciona o Netflix?
 
+<p align="justify">
 A Netflix é um serviço de transmissão online que permite aos clientes assistir a uma ampla variedade de séries, filmes e documentários premiados em milhares de aparelhos conectados à internet. Com a Netflix, você tem acesso ilimitado ao nosso conteúdo, sempre sem comerciais. Aqui você sempre encontra novidades. A cada mês, adicionamos novas séries de TV e filmes.
+</p>
+
 
 
