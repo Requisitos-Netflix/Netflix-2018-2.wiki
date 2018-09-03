@@ -6,15 +6,15 @@ Wiki da matéria <b>Requisitos de Software</b> da Universidade de Brasília - Fa
 | Nome  | Matrícula | Github | Email |
 | ------------- | ------------- | ------------- | ------------- |
 | Guilherme Aguiar  | 16/0123119  | https://github.com/Guilherme-Aguiar  | gui9627oli@gmail.com  |
-| | | | |
-| | | | |
-| | | | |
-| | | | |
-| | | | |
-| | | | |
-| | | | |
-| | | | |
-| | | | |
+| Felipe Campos| | | |
+| Gabriela Guedes | | | |
+| Guilherme Deusdará| | | |
+| Vitor Leal | | | |
+| Bruno Rodrigues | | | |
+| Ezequiel| | | |
+| Djorkaef Alexandre | | | |
+| Guilherme Siqueira | | | |
+| Gabriel | | | |
 
 ---
 
