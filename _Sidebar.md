@@ -1,6 +1,6 @@
 ![](https://1.bp.blogspot.com/-Ih50ZXJUKYM/WIrBNWswnEI/AAAAAAAAAEE/CYVTfn5qtxcuqwQcL7dlkWbBdNIt_DnvgCLcB/s200/unnamed.png)
 
 ### [Módulo II - Engenharia de Requisitos - Pré-Rastreabilidade](https://github.com/Requisitos-Netflix/Netflix-2018-2/wiki/M%C3%B3dulo-II---Engenharia-de-Requisitos---Pr%C3%A9-Rastreabilidade)
- * [RichPicture]()
- * [Argumentação]()
+ * [RichPicture](https://github.com/Requisitos-Netflix/Netflix-2018-2/wiki/Rich-Picture)
+ * [Argumentação](https://github.com/Requisitos-Netflix/Netflix-2018-2/wiki/Argumenta%C3%A7%C3%A3o)
 ---
