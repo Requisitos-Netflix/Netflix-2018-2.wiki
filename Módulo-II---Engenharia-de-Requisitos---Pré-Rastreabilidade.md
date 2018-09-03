@@ -13,7 +13,7 @@ ou entre artefatos de requisitos, arquitetura e implementação. Esses relaciona
 
 A pré-rastreabilidade é a rastreabilidade relacionada com o contexto que existia antes da implementação da aplicação. Ela ajuda a entender os problemas que o produto desenvolvido busca resolver e os possíveis problemas criados pela sua implementação.
 
-### Modelos de Pré - Rasteabilidade
+### Modelos de Pré - Rastreabilidade
 
 * [RichPicture]()
 * [Argumentação]()
