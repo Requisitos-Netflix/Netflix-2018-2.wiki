@@ -12,4 +12,6 @@ A técnica propõe que o grupo se reúna e utilize a diversidade de pensamentos 
 O tema proposto para a realização do brainstorm escolhido pelo grupo foram possiveis novas funcionalidades para o Netflix, escolhemos organizar nossos pensamentos na forma de um mapa mental.
 
 ## Mapa Mental
-![https://raw.githubusercontent.com/Requisitos-Netflix/Netflix-2018-2/master/imagens/elicitacao/brainstorm.png](https://raw.githubusercontent.com/Requisitos-Netflix/Netflix-2018-2/master/imagens/elicitacao/brainstorm.png)
+![https://raw.githubusercontent.com/Requisitos-Netflix/Netflix-2018-2/master/imagens/elicitacao/brainstorm.png]()
+
+[<img src="https://raw.githubusercontent.com/Requisitos-Netflix/Netflix-2018-2/master/imagens/elicitacao/brainstorm.png">](https://raw.githubusercontent.com/Requisitos-Netflix/Netflix-2018-2/master/imagens/elicitacao/brainstorm.png)
