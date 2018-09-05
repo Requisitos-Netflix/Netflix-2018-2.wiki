@@ -5,7 +5,7 @@
  * [Argumentação](https://github.com/Requisitos-Netflix/Netflix-2018-2/wiki/Argumenta%C3%A7%C3%A3o)
 ---
 ### [Módulo III - Engenharia de Requisitos - Elicitação]()
- * [Brainstorm]()
+ * [Brainstorm](https://github.com/Requisitos-Netflix/Netflix-2018-2/wiki/Brainstorm)
  * [Entrevista]()
  * [Protótipo]()
  * [Questionário]()
