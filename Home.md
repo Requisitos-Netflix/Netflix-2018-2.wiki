@@ -9,7 +9,7 @@ Wiki da matéria <b>Requisitos de Software</b> da Universidade de Brasília - Fa
 | Felipe Campos| | | |
 | Gabriela Guedes | | | |
 | Guilherme Deusdará| | | |
-| Vitor Leal | | | |
+| Vitor Leal | 160148375 | https://github.com/vitorl-s | vitinho2201@gmail.com |
 | Bruno Rodrigues | | | |
 | Ezequiel| | | |
 | Djorkaef Alexandre | | | |
