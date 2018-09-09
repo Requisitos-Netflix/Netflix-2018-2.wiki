@@ -44,7 +44,7 @@ O tema proposto para a realização do brainstorm escolhido pelo grupo foram pos
 [<img src="https://raw.githubusercontent.com/Requisitos-Netflix/Netflix-2018-2/master/imagens/elicitacao/brainstorm.png">](https://raw.githubusercontent.com/Requisitos-Netflix/Netflix-2018-2/master/imagens/elicitacao/brainstorm.png)
 
 ## <a name="3">3. Requisitos</a>
-### 3.1 MoSCoW
+### 3.1 [MoSCoW](https://github.com/Requisitos-Netflix/Netflix-2018-2/wiki/MoSCoW)
 ID|Requisito|Tipo
 -|-|-
 01|*Player* funcional|Funcional
