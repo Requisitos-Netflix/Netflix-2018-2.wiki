@@ -1,0 +1,64 @@
+Data|Versão|Descrição|Autor
+-|-|-|-
+09/09|1.0.0|Início do Documento | Guilherme Siqueira
+09/09|1.1.0|Priorização de Reprodução do Vídeo e Catálogo
+ | Guilherme Siqueira
+
+# Sumário
+----------------
+ 1. [Introdução](#1)
+    * 1.1 [Finalidade](#1_1)
+    * 1.2 [Escopo](#1_2)
+    * 1.3 [Referências](#1_3)
+    * 1.4 [Visão Geral](#1_4)
+2. [Técnica](#2)
+3. [Requisitos](#3)
+    * 3.1 [MoSCoW](#3_1)
+4. [Conclusão](#4)
+## 1. Introdução
+
+### 1.1 Finalidade
+ <p align = "justify">Realizar a priorização de requisitos elicitados utilizando técnicas já utilizadas pela equipe para elaboração dos requisitos. </p>
+
+### 1.2 Escopo
+ <p align = "justify">Priorização das funcionalidades da plataforma separada por rótulos de maior importância para menor importância ("<i>must</i>", "<i>should</i>", "<i>could</i>" e "<i>would</i>"). 
+ </p>
+
+### 1.3 Referências
+ <p align = "justify"> Este documento faz referência aos seguintes links: </p>
+
+### 1.4 Visão Geral
+<p align = "justify">Este documento detalha requisitos que foram elicitados anteriormente por outras técnicas, assim, podendo realizar a priorização.</p>
+
+## 2. Técnica
+ <p align = "justify">Com base na observação da plataforma, <i>brainstorming</i> com os integrantes do grupo, introspecção utilizando a plataforma e artefatos como questionários, dividiu-se em módulos do sistema, para facilitar a priorização dos requisitos elicitados.  </p>
+
+## 3. Requisitos
+### 3.1 MoSCoW
+* Reprodução do Vídeo
+
+ID|Requisito|Tipo|*Must*|*Should*|*Could*|*Would*
+:-:|:-:|:-:|:-:|:-:|:-:|:-:
+01|*Player* funcional|Funcional|x||||
+02|Seleção de idiomas (áudio e legenda)|Funcional|x||||
+03|Pausar/continuar/avançar/voltar reprodução do vídeo|Funcional|x||||
+04|Aumentar/Diminuir volume|Funcional|x||||
+05|Opção para selecionar outros episódios (para seriados)|Funcional||x|||
+06|Aumentar/Diminuir volume|Funcional|x||||
+07|Reprodução em segundo plano (*tablets* e computadores)|Funcional||||x|
+08|Opção para realizar *download* do vídeo|Funcional||||x|
+
+* Catálogo
+
+ID|Requisito|Tipo|*Must*|*Should*|*Could*|*Would*
+:-:|:-:|:-:|:-:|:-:|:-:|:-:
+01|Listagem de filmes e séries|Funcional|x||||
+02|Separação de filmes e séries em categorias|Funcional||x|||
+03|Lista reprodução do usuário|Funcional||x|||
+04|Sugestões de filmes e série para o usuário|Funcional||||x|
+05|Continuar reprodução do vídeo de onde parou|Funcional||x|||
+06|Sinopse do vídeo|Funcional|x||||
+07|Pesquisar no catálogo|Funcional||x|||
+08|Notificação de novos filmes/séries para o usuário|Funcional||||x|
+
+
