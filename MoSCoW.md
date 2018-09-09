@@ -46,6 +46,8 @@ ID|Requisito|Tipo|*Must*|*Should*|*Could*|*Would*
 06|Aumentar/Diminuir volume|Funcional|x||||
 07|Reprodução em segundo plano (*tablets* e computadores)|Funcional||||x|
 08|Opção para realizar *download* do vídeo|Funcional||||x|
+09|Audiodescrição|Funcional|||x||
+10|Transmissão de dados rápida para boa experiência de streaming|Não Funcional|x||||
 
 * Catálogo
 
@@ -74,5 +76,8 @@ ID|Requisito|Tipo|*Must*|*Should*|*Could*|*Would*
 08|Visualizar histórico de vídeos reproduzidos|Funcional||||x|
 09|Selecionar qualidade de reprodução do vídeo|Funcional|x||||
 10|Customização de legendas|Funcional||||x|
+11|Centro de ajuda|Não Funcional||x|||
+12|Comunicação com bandeiras de cartões de crédito/débito|Não Funcional|x||||
+13|Termos de Uso|Não Funcional|x||||
 
 
