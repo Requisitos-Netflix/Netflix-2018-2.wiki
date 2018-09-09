@@ -98,14 +98,9 @@ ID|Requisito|Tipo|*Must*|*Should*|*Could*|*Would*
 
 ID|Requisito|Tipo|*Must*|*Should*|*Could*|*Would*
 :-:|:-:|:-:|:-:|:-:|:-:|:-:
-1| Controle Parental  |Funcional||x|||  
-2| Visualizar histórico de vídeos reproduzidos  |Funcional||x|||
-3| Customização de legendas  |Funcional|||x| |
-4| Informações sobre a conta via e-mail/SMS  |Funcional|||x||
-5| Alterar dados de conta  |Funcional|x||| |
-6| Cancelar Assinatura  |Funcional|x||||
-7| Selecionar qualidade de reprodução do vídeo  |Funcional|x||||
-8| Centro de ajuda e suporte | Não Funcional |x||||
+1| Alterar dados de conta  |Funcional|x||| |
+2| Cancelar Assinatura  |Funcional|x||||
+3| Selecionar qualidade de reprodução do vídeo  |Funcional|x||||
 
 * GERENCIAMENTO DE PERFIS
 
