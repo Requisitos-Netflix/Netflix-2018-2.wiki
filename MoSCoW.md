@@ -1,8 +1,7 @@
 Data|Versão|Descrição|Autor
 -|-|-|-
 09/09|1.0.0|Início do Documento | Guilherme Siqueira
-09/09|1.1.0|Priorização de Reprodução do Vídeo e Catálogo
- | Guilherme Siqueira
+09/09|1.1.0|Priorização de Reprodução do Vídeo e Catálogo| Guilherme Siqueira
 
 # Sumário
 ----------------
