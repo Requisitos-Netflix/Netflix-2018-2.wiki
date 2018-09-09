@@ -72,3 +72,8 @@ ID|Requisito|Tipo
 24|Visualizar histórico de vídeos reproduzidos|Funcional
 25|Selecionar qualidade de reprodução do vídeo|Funcional
 26|Customização de legendas|Funcional
+27|Audiodescrição|Funcional
+28|Transmissão de dados rápida para boa experiência de streaming|Não Funcional
+29|Centro de ajuda|Não Funcional
+30|Comunicação com bandeiras de cartões de crédito/débito|Não Funcional
+31|Termos de Uso|Não Funcional
