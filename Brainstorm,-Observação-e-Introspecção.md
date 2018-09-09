@@ -15,7 +15,7 @@
 2. [Técnicas](#2)
     * 2.1 [Brainstorm](#2_1)
 3. [Requisitos](#3)
-    * 3.1 [MoSCoW](#3_1)
+
 ## 1. <a name="1"> Introdução</a> 
 
 ### 1.1 <a name="1_1">Finalidade</a>
@@ -44,7 +44,6 @@ O tema proposto para a realização do brainstorm escolhido pelo grupo foram pos
 [<img src="https://raw.githubusercontent.com/Requisitos-Netflix/Netflix-2018-2/master/imagens/elicitacao/brainstorm.png">](https://raw.githubusercontent.com/Requisitos-Netflix/Netflix-2018-2/master/imagens/elicitacao/brainstorm.png)
 
 ## <a name="3">3. Requisitos</a>
-### 3.1 [MoSCoW](https://github.com/Requisitos-Netflix/Netflix-2018-2/wiki/MoSCoW)
 ID|Requisito|Tipo
 -|-|-
 01|*Player* funcional|Funcional
@@ -63,3 +62,13 @@ ID|Requisito|Tipo
 14|Sinopse do vídeo|Funcional
 15|Pesquisar no catálogo|Funcional
 16|Notificação de novos filmes/séries para o usuário|Funcional
+17|Cadastro de novos usuários|Funcional
+18|Usuário efetuar login|Funcional
+19|Criação de perfis de usuários|Funcional
+20|Gerenciamento de perfis|Funcional
+21|Opção de perfil direcionado para crianças
+22|Controle Parental|Funcional
+23|Informações sobre a conta via e-mail/SMS|Funcional
+24|Visualizar histórico de vídeos reproduzidos|Funcional
+25|Selecionar qualidade de reprodução do vídeo|Funcional
+26|Customização de legendas|Funcional
