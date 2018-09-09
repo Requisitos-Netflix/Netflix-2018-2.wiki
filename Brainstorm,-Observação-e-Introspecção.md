@@ -66,7 +66,7 @@ ID|Requisito|Tipo
 18|Usuário efetuar login|Funcional
 19|Criação de perfis de usuários|Funcional
 20|Gerenciamento de perfis|Funcional
-21|Opção de perfil direcionado para crianças
+21|Opção de perfil direcionado para crianças|Funcional
 22|Controle Parental|Funcional
 23|Informações sobre a conta via e-mail/SMS|Funcional
 24|Visualizar histórico de vídeos reproduzidos|Funcional
