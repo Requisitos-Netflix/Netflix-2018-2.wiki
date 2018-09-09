@@ -1,7 +1,7 @@
 Data|Versão|Descrição|Autor
 -|-|-|-
 09/09|0.1|Início do Documento | Guilherme Siqueira
-09/09|0.2|Priorização de Reprodução do Vídeo e Catálogo| Guilherme Siqueira
+09/09|0.2|Priorização de reprodução do vídeo, catálogo e conta| Guilherme Siqueira
 
 # Sumário
 ----------------
@@ -59,5 +59,20 @@ ID|Requisito|Tipo|*Must*|*Should*|*Could*|*Would*
 06|Sinopse do vídeo|Funcional|x||||
 07|Pesquisar no catálogo|Funcional||x|||
 08|Notificação de novos filmes/séries para o usuário|Funcional||||x|
+
+* Conta
+
+ID|Requisito|Tipo|*Must*|*Should*|*Could*|*Would*
+:-:|:-:|:-:|:-:|:-:|:-:|:-:
+01|Cadastro de novos usuários|Funcional|x||||
+02|Usuário efetuar login|Funcional|x||||
+03|Criação de perfis de usuários|Funcional||x||
+04|Gerenciamento de perfis|Funcional||x|||
+05|Opção de perfil direcionado para crianças|Funcional|||x||
+06|Controle Parental|Funcional||x|||
+07|Informações sobre a conta via e-mail/SMS|Funcional||||x|
+08|Visualizar histórico de vídeos reproduzidos|Funcional||||x|
+09|Selecionar qualidade de reprodução do vídeo|Funcional|x||||
+10|Customização de legendas|Funcional||||x|
 
 
