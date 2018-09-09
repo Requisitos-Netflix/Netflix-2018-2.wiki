@@ -6,7 +6,7 @@
 ---
 ### [Módulo III - Engenharia de Requisitos - Elicitação]()
 Elicitação
- * [Brainstorm](https://github.com/Requisitos-Netflix/Netflix-2018-2/wiki/Brainstorm)
+ * [Brainstorming, Observação, Introspecção](https://github.com/Instagram-Requisitos-2018-1/Instagram/wiki/Brainstorming-Observa%C3%A7%C3%A3o-Introspec%C3%A7%C3%A3o)
  * [Entrevista]()
  * [Protótipo]()
  * [Questionário]()
