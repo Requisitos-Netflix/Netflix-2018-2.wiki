@@ -2,6 +2,7 @@ Data|Versão|Descrição|Autor
 -|-|-|-
 09/09|0.1|Início do Documento | Guilherme Siqueira
 09/09|0.2|Priorização de reprodução do vídeo, catálogo e conta| Guilherme Siqueira
+09/09|0.3|Adicionando novos requisitos e novas priorizações| Vitor Leal
 
 # Sumário
 ----------------
@@ -20,7 +21,7 @@ Data|Versão|Descrição|Autor
  <p align = "justify">Realizar a priorização de requisitos elicitados utilizando técnicas já utilizadas pela equipe para elaboração dos requisitos. </p>
 
 ### <a name="1_2">1.2 Escopo</a>
- <p align = "justify">Priorização das funcionalidades da plataforma separada por rótulos de maior importância para menor importância ("<i>must</i>", "<i>should</i>", "<i>could</i>" e "<i>would</i>"). 
+ <p align = "justify">Priorização das funcionalidades da plataforma separada por rótulos de maior importância para menor importância ("<i>must</i>", "<i>should</i>", "<i>could</i>" e "<i>would</i>").
  </p>
 
 ### 1.3 <a name="1_3">Referências</a>
@@ -48,6 +49,9 @@ ID|Requisito|Tipo|*Must*|*Should*|*Could*|*Would*
 08|Opção para realizar *download* do vídeo|Funcional||||x|
 09|Audiodescrição|Funcional|||x||
 10|Transmissão de dados rápida para boa experiência de streaming|Não Funcional|x||||
+11|Seleção automática da qualidade de streaming baseado na rede |Não Funcional| |x|||
+12|Transmissão dos vídeos em boa qualidade de imagem e áudio |Não Funcional|  | x|||
+
 
 * Catálogo
 
@@ -61,6 +65,11 @@ ID|Requisito|Tipo|*Must*|*Should*|*Could*|*Would*
 06|Sinopse do vídeo|Funcional|x||||
 07|Pesquisar no catálogo|Funcional||x|||
 08|Notificação de novos filmes/séries para o usuário|Funcional||||x|
+09| Opção para realizar download do vídeo |Funcional||x|||
+10 |Continuar reprodução do vídeo de onde parou |Funcional|x||||
+11 |Avaliação de filmes/séries/documentários |Funcional||x|||
+12 |Lista de filmes para assistir depois |Funcional|||x||
+13 |Diversificar a biblioteca de filmes/séries |Não Funcional|x||||
 
 * Conta
 
@@ -79,5 +88,31 @@ ID|Requisito|Tipo|*Must*|*Should*|*Could*|*Would*
 11|Centro de ajuda|Não Funcional||x|||
 12|Comunicação com bandeiras de cartões de crédito/débito|Não Funcional|x||||
 13|Termos de Uso|Não Funcional|x||||
+14| Apagar histórico de filmes assistidos | Funcional |||x||
+15| Deslogar todos os dispositivos ativos | Funcional ||x|||
+16| Segurança dos dados cadastrais | Não Funcional |x||||
+17| Segurança dos dados de pagamento | Não Funcional |x||||
+18| Termos de Uso |Não Funcional |x||||
+
+* CONFIGURAÇÕES
+
+ID|Requisito|Tipo|*Must*|*Should*|*Could*|*Would*
+:-:|:-:|:-:|:-:|:-:|:-:|:-:
+1| Controle Parental  |Funcional||x|||  
+2| Visualizar histórico de vídeos reproduzidos  |Funcional||x|||
+3| Customização de legendas  |Funcional|||x| |
+4| Informações sobre a conta via e-mail/SMS  |Funcional|||x||
+5| Alterar dados de conta  |Funcional|x||| |
+6| Cancelar Assinatura  |Funcional|x||||
+7| Selecionar qualidade de reprodução do vídeo  |Funcional|x||||
+8| Centro de ajuda e suporte | Não Funcional |x||||
+
+* GERENCIAMENTO DE PERFIS
 
 
+ID|Requisito|Tipo|*Must*|*Should*|*Could*|*Would*
+:-:|:-:|:-:|:-:|:-:|:-:|:-:
+01| Gerenciamento de perfis | Funcional ||x|||
+02| Criação de perfis de usuários | Funcional ||x|||
+03| Editar informações do perfil | Funcional |x||||
+04| Opção de perfil direcionado para crianças | Funcional |||x||
