@@ -12,5 +12,5 @@ Elicitação
  * [Questionário]()
 
 Priorização
-* [MoSCoW]()
+* [MoSCoW](https://github.com/Requisitos-Netflix/Netflix-2018-2/wiki/MoSCoW)
 ---
