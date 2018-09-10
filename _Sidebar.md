@@ -13,4 +13,5 @@ Elicitação
 
 Priorização
 * [MoSCoW](https://github.com/Requisitos-Netflix/Netflix-2018-2/wiki/MoSCoW)
+* [First Things First](https://github.com/Requisitos-Netflix/Netflix-2018-2/wiki/First-Things-First)
 ---
