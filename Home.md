@@ -14,7 +14,7 @@ Wiki da matéria <b>Requisitos de Software</b> da Universidade de Brasília - Fa
 |Ezequiel de Oliveira||[@EzequielDeOliveira](https://github.com/EzequielDeOliveira)|ezequiel1de1oliveira@gmail.com|
 |Djorkaeff Alexandre||[@djorkaeffalexandre](https://github.com/djorkaeffalexandre)|djorkaeff7@icloud.com|
 |Guilherme Siqueira|16/0007763| [@guilhermesiqueira](https://github.com/guilhermesiqueira)|guilhersiqueira@gmail.com|
-| Gabriel Carvalho| | [@GabrielOak](https://github.com/GabrielOak)|gabriel315df@gmail.com|
+| Gabriel Carvalho|16/0120918 | [@GabrielOak](https://github.com/GabrielOak)|gabriel315df@gmail.com|
 
 ---
 
