@@ -82,20 +82,22 @@ BS30|Cancelar Assinatura
 BS31|Editar informações do perfil
 BS32|Deslogar todos os dispositivos ativos
 BS33|Apagar histórico de filmes assistidos
-INT34|Possuir audiodescrição para pessoas com limitações visuais
-INT35|Possuir legendas com descrição para pessoas com limitações auditivas
+BS34 |Criar lista de filmes para assistir depois
+BS35 |Diversificar a biblioteca de filmes/séries
+INT36|Possuir audiodescrição para pessoas com limitações visuais
+INT37|Possuir legendas com descrição para pessoas com limitações auditivas
 
 
 ### 3.2 Não Funcionais
 ID|Requisito
 -|-
-OBS36|Transmitir dados rapidamente para boa experiência de streaming
-BS37|Ter centro de ajuda
-BS38|Efetuar comunicação com bandeiras de cartões de crédito/débito
-BS39|Ter termos de Uso
-BS40|Efetuar seleção automática da qualidade de streaming baseado na rede
-BS41|Armazenar com segurança os dados cadastrais do usuário
-BS42|Armazenar com segurança os dados de pagamento do usuário
+OBS38|Transmitir dados rapidamente para boa experiência de streaming
+BS39|Ter centro de ajuda
+BS40|Efetuar comunicação com bandeiras de cartões de crédito/débito
+BS41|Ter termos de Uso
+BS42|Efetuar seleção automática da qualidade de streaming baseado na rede
+BS43|Armazenar com segurança os dados cadastrais do usuário
+BS44|Armazenar com segurança os dados de pagamento do usuário
 
 * OBS: Elicitação por Observação;
 * BS: Elicitação por *Brainstorming*;
