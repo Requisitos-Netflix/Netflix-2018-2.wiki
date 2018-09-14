@@ -3,16 +3,16 @@
 |   Data   |  Versão  |        Descrição       |          Autor(es)          |
 |:--------:|:--------:|:----------------------:|:---------------------------:|
 |05/09/2018|   0.1    |  Criação do documento |  Guilherme Aguiar  |
-|09/09/2018|   0.2    |  Adicionando observação e introspecção e priorização MoSCoW |  Guilherme Siqueira  |
+|09/09/2018|   0.2    |  Adicionando observação e introspecção e priorização MoSCoW |  Guilherme Siqueira|
 |09/09/2018|   0.3    | Adicionando requisitos e tirando requisitos repetidos | Guilherme Deusdará|
+|13/09/2018|   0.4    |  Padronizando requisitos elicitados e melhorando IDs |  Guilherme Siqueira|
 
 # Sumário
 ----------------
  1. [Introdução](#1)
     * 1.1 [Finalidade](#1_1)
     * 1.2 [Escopo](#1_2)
-    * 1.3 [Referências](#1_3)
-    * 1.4 [Visão Geral](#1_4)
+    * 1.3 [Visão Geral](#1_3)
 2. [Técnicas](#2)
     * 2.1 [Brainstorm](#2_1)
 3. [Requisitos](#3)
@@ -26,20 +26,18 @@
  <p align = "justify">Usando um processo quase que de engenharia reversa, elicitou-se os requisitos da plataforma como se fosse desenvolvida do início. As técnicas utilizadas para a elaboração deste documento foram <i>brainstorming</i>, observação e introspecção.
  </p>
 
-### 1.3 <a name="1_3">Referências</a>
- <p align = "justify"> Este documento faz referência aos seguintes links: </p>
 
-### 1.4 <a name="1_4">Visão Geral</a>
+### 1.3 <a name="1_3">Visão Geral</a>
 <p align = "justify">Este documento detalha requisitos que não foram elicitados anteriormente por outras técnicas.</p>
 
 ## 2. <a name="2">Técnicas</a>
- <p align = "justify">Analisou-se via observação a plataforma Netflix, visando extrair dados sobre as funcionalidades da plataforma com base na experiência dos usuários. A introspecção foi dada com cada integrante do grupo utilizando a plataforma, visando entender as propriedades da plataforma. Para o <i>brainstorming</i>, os integrantes do grupo se reuniram e discutiram sobre o que foi elicitado. </p>
+ <p align = "justify">Analisou-se via observação a plataforma Netflix, visando extrair dados sobre as funcionalidades da plataforma com base na experiência dos usuários. Foi colocado uma pessoa de cada vez - de um total de 4 pessoas -  usando o aplicativo da Netflix (versão web, iOS e Android) e observado as interações feitas por eles dentro da aplicação. Visto isso, elicitou-se alguns requisitos. </p> 
+ <p align = "justify">A introspecção foi focada em pessoas com limitações visuais e/ou auditivas. Cada integrante do grupo se imaginou como uma pessoa com tais características, e assim buscou-se maneiras de utilizar a plataforma do melhor modo possível.</p> 
+ <p align="justify">Para o <i>brainstorming</i>, os integrantes do grupo se reuniram e discutiram sobre o que foi elicitado.</p>
 
 ### 2.1 <a name="2_1">Brainstorm</a>
-> "**Brainstorm**  é uma atividade desenvolvida para explorar a potencialidade criativa de um indivíduo ou de um grupo - criatividade em equipe - colocando-a a serviço de objetivos pré-determinados.
-A técnica propõe que o grupo se reúna e utilize a diversidade de pensamentos e experiências para gerar soluções inovadoras, sugerindo qualquer pensamento ou ideia que vier à mente a respeito do tema tratado. Com isso, espera-se reunir o maior número possível de ideias, visões, propostas e possibilidades que levem a um denominador comum e eficaz para solucionar problemas e entraves que impedem um projeto de seguir adiante."
-
-O tema proposto para a realização do brainstorm escolhido pelo grupo foram possiveis novas funcionalidades para o Netflix, escolhemos organizar nossos pensamentos na forma de um mapa mental.
+> <p align="justify">"<b>Brainstorm</b>  é uma atividade desenvolvida para explorar a potencialidade criativa de um indivíduo ou de um grupo - criatividade em equipe - colocando-a a serviço de objetivos pré-determinados. A técnica propõe que o grupo se reúna e utilize a diversidade de pensamentos e experiências para gerar soluções inovadoras, sugerindo qualquer pensamento ou ideia que vier à mente a respeito do tema tratado. Com isso, espera-se reunir o maior número possível de ideias, visões, propostas e possibilidades que levem a um denominador comum e eficaz para solucionar problemas e entraves que impedem um projeto de seguir adiante."</p>
+<p align="justify">O tema proposto para a realização do brainstorm escolhido pelo grupo foram possiveis novas funcionalidades para o Netflix, escolhemos organizar nossos pensamentos na forma de um mapa mental.</p>
 
 #### Mapa Mental: Novas Funcionalidades
 [<img src="https://raw.githubusercontent.com/Requisitos-Netflix/Netflix-2018-2/master/imagens/elicitacao/Brainstorm/brainstorm1.png">](https://raw.githubusercontent.com/Requisitos-Netflix/Netflix-2018-2/master/imagens/elicitacao/Brainstorm/brainstorm1.png)
@@ -51,50 +49,54 @@ O tema proposto para a realização do brainstorm escolhido pelo grupo foram pos
 ### 3.1 Funcionais
 ID|Requisito
 -|-
-01|*Player* funcional
-02|Seleção de idiomas (áudio e legenda)
-03|Pausar/continuar/avançar/voltar reprodução do vídeo
-04|Aumentar/Diminuir volume
-05|Opção para selecionar outros episódios (para seriados)
-06|Pular Abertura
-07|Reprodução em segundo plano (*tablets* e computadores)
-08|Opção para realizar *download* do vídeo
-09|Listagem de filmes e séries
-10|Separação de filmes e séries em categorias
-11|Lista reprodução do usuário
-12|Sugestões de filmes e série para o usuário
-13|Continuar reprodução do vídeo de onde parou
-14|Sinopse do vídeo
-15|Pesquisar no catálogo
-16|Notificação de novos filmes/séries para o usuário
-17|Cadastro de novos usuários
-18|Usuário efetuar login
-19|Criação de perfis de usuários
-20|Gerenciamento de perfis
-21|Opção de perfil direcionado para crianças
-22|Controle Parental
-23|Informações sobre a conta via e-mail/SMS
-24|Visualizar histórico de vídeos reproduzidos
-25|Selecionar qualidade de reprodução do vídeo
-26|Customização de legendas
-27|Audiodescrição
-28|Avaliação de filmes/séries/documentários
-29|Alterar dados de conta
-30|Cancelar Assinatura
-31|Editar informações do perfil
-32|Deslogar todos os dispositivos ativos
-33|Habilitar Fullscreen
-34|Apagar histórico de filmes assistidos
-
+OBS01|Ter um *player* funcional
+OBS02|Selecionar idiomas (áudio e legenda)
+OBS03|Pausar/continuar/avançar/voltar reprodução do vídeo
+OBS04|Aumentar/Diminuir volume
+OBS05|Ter opção para selecionar outros episódios (para seriados)
+OBS06|Pular Abertura
+OBS07|Reprodução em segundo plano (*tablets* e computadores)
+OBS08|Exibir sinopse do vídeo
+OBS09|Pesquisar no catálogo
+OBS10|Habilitar *fullscreen* no computador e em tablets
+BS11|Opção para realizar *download* do vídeo
+BS12|Listar filmes e séries
+BS13|Separar filmes e séries em categorias
+BS14|Criar lista reprodução do usuário
+BS15|Sugerir filmes e série para o usuário
+BS16|Continuar reprodução do vídeo de onde parou
+BS17|Notificar novos filmes/séries para o usuário
+BS18|Cadastrar novos usuários
+BS19|Efetuar login do usuário
+BS20|Criar perfis de usuários
+BS21|Gerenciar perfis
+BS22|Ter opção de perfil direcionado para crianças
+BS23|Ter controle parental
+BS24|Enviar informações sobre a conta via e-mail/SMS
+BS25|Visualizar histórico de vídeos reproduzidos
+BS26|Selecionar qualidade de reprodução do vídeo
+BS27|Customizar legendas (tamanho e cor)
+BS28|Avaliar filmes/séries/documentários
+BS29|Alterar dados de conta
+BS30|Cancelar Assinatura
+BS31|Editar informações do perfil
+BS32|Deslogar todos os dispositivos ativos
+BS33|Apagar histórico de filmes assistidos
+INT34|Possuir audiodescrição para pessoas com limitações visuais
+INT35|Possuir legendas com descrição para pessoas com limitações auditivas
 
 
 ### 3.2 Não Funcionais
 ID|Requisito
 -|-
-35|Transmissão de dados rápida para boa experiência de streaming
-36|Centro de ajuda
-37|Comunicação com bandeiras de cartões de crédito/débito
-38|Termos de Uso
-39|Seleção automática da qualidade de streaming baseado na rede
-40|Segurança dos dados cadastrais
-41|Segurança dos dados de pagamento
+OBS36|Transmitir dados rapidamente para boa experiência de streaming
+BS37|Ter centro de ajuda
+BS38|Efetuar comunicação com bandeiras de cartões de crédito/débito
+BS39|Ter termos de Uso
+BS40|Efetuar seleção automática da qualidade de streaming baseado na rede
+BS41|Armazenar com segurança os dados cadastrais do usuário
+BS42|Armazenar com segurança os dados de pagamento do usuário
+
+* OBS: Elicitação por Observação;
+* BS: Elicitação por *Brainstorming*;
+* INT: Elicitação por Introspecção.
