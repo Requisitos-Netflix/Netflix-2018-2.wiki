@@ -49,7 +49,7 @@ INT34|Possuir audiodescrição para pessoas com limitações visuais|Funcional||
 INT35|Possuir legendas com descrição para pessoas com limitações auditivas|Funcional|||x||
 OBS36|Transmitir dados rapidamente para boa experiência de streaming|Não Funcional|x||||
 BS40|Efetuar seleção automática da qualidade de streaming baseado na rede |Não Funcional| |x|||
-12|Transmissão dos vídeos em boa qualidade de imagem e áudio |Não Funcional|  | x|||
+
 
 
 * Catálogo
