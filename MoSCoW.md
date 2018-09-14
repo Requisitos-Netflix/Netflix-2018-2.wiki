@@ -3,14 +3,14 @@ Data|Versão|Descrição|Autor
 09/09|0.1|Início do Documento | Guilherme Siqueira
 09/09|0.2|Priorização de reprodução do vídeo, catálogo e conta| Guilherme Siqueira
 09/09|0.3|Adicionando novos requisitos e novas priorizações| Vitor Leal
+13/09|0.4|Formatando IDs e nome dos requisitos elicitados| Guilherme Siqueira
 
 # Sumário
 ----------------
  1. [Introdução](#1)
     * 1.1 [Finalidade](#1_1)
     * 1.2 [Escopo](#1_2)
-    * 1.3 [Referências](#1_3)
-    * 1.4 [Visão Geral](#1_4)
+    * 1.3 [Visão Geral](#1_3)
 2. [Técnica](#2)
 3. [Requisitos](#3)
     * 3.1 [MoSCoW](#3_1)
@@ -24,10 +24,7 @@ Data|Versão|Descrição|Autor
  <p align = "justify">Priorização das funcionalidades da plataforma separada por rótulos de maior importância para menor importância ("<i>must</i>", "<i>should</i>", "<i>could</i>" e "<i>would</i>").
  </p>
 
-### 1.3 <a name="1_3">Referências</a>
- <p align = "justify"> Este documento faz referência aos seguintes links: </p>
-
-### 1.4 <a name="1_4">Visão Geral</a>
+### 1.3 <a name="1_3">Visão Geral</a>
 <p align = "justify">Este documento detalha requisitos que foram elicitados anteriormente por outras técnicas, assim, podendo realizar a priorização.</p>
 
 ## 2. <a name="2">Técnica</a>
@@ -39,17 +36,19 @@ Data|Versão|Descrição|Autor
 
 ID|Requisito|Tipo|*Must*|*Should*|*Could*|*Would*
 :-:|:-:|:-:|:-:|:-:|:-:|:-:
-01|*Player* funcional|Funcional|x||||
-02|Seleção de idiomas (áudio e legenda)|Funcional|x||||
-03|Pausar/continuar/avançar/voltar reprodução do vídeo|Funcional|x||||
-04|Aumentar/Diminuir volume|Funcional|x||||
-05|Opção para selecionar outros episódios (para seriados)|Funcional||x|||
-06|Aumentar/Diminuir volume|Funcional|x||||
-07|Reprodução em segundo plano (*tablets* e computadores)|Funcional||||x|
-08|Opção para realizar *download* do vídeo|Funcional||||x|
-09|Audiodescrição|Funcional|||x||
-10|Transmissão de dados rápida para boa experiência de streaming|Não Funcional|x||||
-11|Seleção automática da qualidade de streaming baseado na rede |Não Funcional| |x|||
+OBS01|Ter um *player* funcional|Funcional|x||||
+OBS02|Selecionar idiomas (áudio e legenda)|Funcional|x||||
+OBS03|Pausar/continuar/avançar/voltar reprodução do vídeo|Funcional|x||||
+OBS04|Aumentar/Diminuir volume|Funcional|x||||
+OBS05|Ter opção para selecionar outros episódios (para seriados)|Funcional||x|||
+OBS06|Pular Abertura|Funcional|x||||
+OBS07|Reprodução em segundo plano (*tablets* e computadores)|Funcional||||x|
+OBS10|Habilitar fullscreen no computador e em tablets|||x||
+BS11|Opção para realizar *download* do vídeo|Funcional||||x|
+INT34|Possuir audiodescrição para pessoas com limitações visuais|Funcional|||x||
+INT35|Possuir legendas com descrição para pessoas com limitações auditivas|Funcional|||x||
+OBS36|Transmitir dados rapidamente para boa experiência de streaming|Não Funcional|x||||
+BS40|Efetuar seleção automática da qualidade de streaming baseado na rede |Não Funcional| |x|||
 12|Transmissão dos vídeos em boa qualidade de imagem e áudio |Não Funcional|  | x|||
 
 
@@ -57,57 +56,54 @@ ID|Requisito|Tipo|*Must*|*Should*|*Could*|*Would*
 
 ID|Requisito|Tipo|*Must*|*Should*|*Could*|*Would*
 :-:|:-:|:-:|:-:|:-:|:-:|:-:
-01|Listagem de filmes e séries|Funcional|x||||
-02|Separação de filmes e séries em categorias|Funcional||x|||
-03|Lista reprodução do usuário|Funcional||x|||
-04|Sugestões de filmes e série para o usuário|Funcional||||x|
-05|Continuar reprodução do vídeo de onde parou|Funcional||x|||
-06|Sinopse do vídeo|Funcional|x||||
-07|Pesquisar no catálogo|Funcional||x|||
-08|Notificação de novos filmes/séries para o usuário|Funcional||||x|
-09| Opção para realizar download do vídeo |Funcional||x|||
-10 |Continuar reprodução do vídeo de onde parou |Funcional|x||||
-11 |Avaliação de filmes/séries/documentários |Funcional||x|||
-12 |Lista de filmes para assistir depois |Funcional|||x||
-13 |Diversificar a biblioteca de filmes/séries |Não Funcional|x||||
+BS12|Listar filmes e séries|Funcional|x||||
+BS13|Separar filmes e séries em categorias|Funcional||x|||
+BS14|Criar lista reprodução do usuário|Funcional||x|||
+BS15|Sugerir filmes e série para o usuário|Funcional||||x|
+BS16|Continuar reprodução do vídeo de onde parou|Funcional||x|||
+OBS08|Exibir sinopse do vídeo|Funcional|x||||
+OBS09|Pesquisar no catálogo|Funcional||x|||
+BS17|Notificar novos filmes/séries para o usuário||||x|
+BS28|Avaliar filmes/séries/documentários |Funcional||x|||
+BS34 |Criar lista de filmes para assistir depois |Funcional|||x||
+BS35 |Diversificar a biblioteca de filmes/séries |Não Funcional|x||||
 
 * Conta
 
 ID|Requisito|Tipo|*Must*|*Should*|*Could*|*Would*
 :-:|:-:|:-:|:-:|:-:|:-:|:-:
-01|Cadastro de novos usuários|Funcional|x||||
-02|Usuário efetuar login|Funcional|x||||
-03|Criação de perfis de usuários|Funcional||x||
-04|Gerenciamento de perfis|Funcional||x|||
-05|Opção de perfil direcionado para crianças|Funcional|||x||
-06|Controle Parental|Funcional||x|||
-07|Informações sobre a conta via e-mail/SMS|Funcional||||x|
-08|Visualizar histórico de vídeos reproduzidos|Funcional||||x|
-09|Selecionar qualidade de reprodução do vídeo|Funcional|x||||
-10|Customização de legendas|Funcional||||x|
-11|Centro de ajuda|Não Funcional||x|||
-12|Comunicação com bandeiras de cartões de crédito/débito|Não Funcional|x||||
-13|Termos de Uso|Não Funcional|x||||
-14| Apagar histórico de filmes assistidos | Funcional |||x||
-15| Deslogar todos os dispositivos ativos | Funcional ||x|||
-16| Segurança dos dados cadastrais | Não Funcional |x||||
-17| Segurança dos dados de pagamento | Não Funcional |x||||
-18| Termos de Uso |Não Funcional |x||||
+BS18|Cadastrar novos usuários|Funcional|x||||
+BS19|Efetuar login do usuário|Funcional|x||||
+BS23|Ter controle parental|Funcional||x|||
+BS24|Enviar informações sobre a conta via e-mail/SMS|Funcional||||x|
+BS25|Visualizar histórico de vídeos reproduzidos|Funcional||||x|
+BS26|Selecionar qualidade de reprodução do vídeo|Funcional|x||||
+BS27|Customizar legendas (tamanho e cor)|Funcional||||x|
+BS37|Ter centro de ajuda|Não Funcional||x|||
+BS38|Efetuar comunicação com bandeiras de cartões de crédito/débito|x||||
+BS39|Ter termos de Uso|Não Funcional|x||||
+BS32|Deslogar todos os dispositivos ativos | Funcional ||x|||
+BS33|Apagar histórico de filmes assistidos | Funcional |||x||
+BS41|Armazenar com segurança os dados cadastrais do usuário | Não Funcional |x||||
+BS42|Armazenar com segurança os dados de pagamento do usuário | Não Funcional |x||||
 
 * CONFIGURAÇÕES
 
 ID|Requisito|Tipo|*Must*|*Should*|*Could*|*Would*
 :-:|:-:|:-:|:-:|:-:|:-:|:-:
-1| Alterar dados de conta  |Funcional|x||| |
-2| Cancelar Assinatura  |Funcional|x||||
-3| Selecionar qualidade de reprodução do vídeo  |Funcional|x||||
+BS29|Alterar dados de conta  |Funcional|x||| |
+BS30|Cancelar Assinatura  |Funcional|x||||
 
 * GERENCIAMENTO DE PERFIS
 
 
 ID|Requisito|Tipo|*Must*|*Should*|*Could*|*Would*
 :-:|:-:|:-:|:-:|:-:|:-:|:-:
-01| Gerenciamento de perfis | Funcional ||x|||
-02| Criação de perfis de usuários | Funcional ||x|||
-03| Editar informações do perfil | Funcional |x||||
-04| Opção de perfil direcionado para crianças | Funcional |||x||
+BS21|Gerenciar perfis|Funcional||x|||
+BS20|Criar perfis de usuários|Funcional||x||
+BS31|Editar informações do perfil | Funcional |x||||
+BS22|Ter opção de perfil direcionado para crianças|Funcional|||x||
+
+* OBS: Elicitação por Observação;
+* BS: Elicitação por *Brainstorming*;
+* INT: Elicitação por Introspecção.
