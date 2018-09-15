@@ -106,6 +106,8 @@ BS31|Editar informações do perfil | Funcional |x||||
 BS22|Ter opção de perfil direcionado para crianças|Funcional|||x||
 
 * PAGAMENTOS
+
+
 ID|Requisito|Tipo|*Must*|*Should*|*Could*|*Would*
 :-:|:-:|:-:|:-:|:-:|:-:|:-:
 ENT45|Comprar pacotes de mais de um mês|Não Funcional|||x||
