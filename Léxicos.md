@@ -6,7 +6,6 @@
 |15/09/2018|   0.2    |  Adicionando léxicos de Usuário e Conta |  Guilherme Siqueira|
 |15/09/2018|   0.3    |  Adicionando léxicos de Perfil, Perfil Infantil, *Streaming*, Faz *Download*, Série, Catálogo, Conteúdo Personalizado, Faixa Etária|  Guilherme Siqueira|
 |15/09/2018|   0.4    | Adicionando léxicos de Produções Originais, Minha Lista, Classificar | Vitor Leal|
-|15/09/2018|   0.4    | Adicionando léxicos de Gerenciar Perfis | Vitor Leal|
 |15/09/2018|   0.5    | Adicionando léxicos | Djorkaeff Alexandre|
 
 # Sumário
@@ -43,10 +42,11 @@
 - L11 - [Produções Originais](#producoes_originais)
 - L12 - [Minha Lista](#minha_lista)
 - L13 - [Classificar](#classificar)
-- L14 - [PIN](#pin)
-- L15 - [Temporada](#temporada)
-- L16 - [Títulos](#titulo)
-- L17 - [Filmes](#filme)
+- L14 - [Gerenciar Perfis](#gerenciar_perfis)
+- L15 - [PIN](#pin)
+- L16 - [Temporada](#temporada)
+- L17 - [Títulos](#titulo)
+- L18 - [Filmes](#filme)
 
 ### **<a name="usuario">Usuário</a>**
 
@@ -54,7 +54,7 @@
 -|-
 **Sinônimos**|Usuários
 **Noção**|Pessoa que utiliza o Netflix;<br/>  Quem acessa uma [conta](#conta) no Netflix para assistir [Filmes](#filme), [séries](#serie) e documentários via [*streaming*](#streaming), ou realiza [*download*](#download);<br/>  Pessoa que pode fazer o gerenciamento dos [perfis](#perfil).
-**Impacto**|O usuário pode acessar uma [conta](#conta);<br/> O usuário pode assistir um vídeo via [*streaming*](#streaming);<br/> O usuário pode fazer o [*download*](#download) de um vídeo;<br/> O usuário pode gerenciar [perfis](#perfil) da [conta](#conta).
+**Impacto**|O usuário pode acessar uma [conta](#conta);<br/> O usuário pode assistir um vídeo via [*streaming*](#streaming);<br/> O usuário pode fazer o [*download*](#download) de um vídeo;<br/> O usuário pode [Gerenciar Perfis](#gerenciar_perfis) da [conta](#conta).
 
 ### **<a name="conta">Conta</a>**
 
@@ -142,6 +142,12 @@
 **Sinônimos**| Avaliar <br> Avaliação </br>
 **Noção**| Opinião dada sobre um filme ou [série](#série).
 **Impacto**| O [usuário](#usuario) pode avaliar os [Filmes](#filme) e [séries](#série) que se encontram no [catálogo](#catalogo) e recomendá-los ou não.
+
+### **<a name="classificar">Gerenciar Perfis</a>**
+|  |  |
+-|-	-|-
+**Noção** | Alternar entre os [perfis](#perfil) criados.
+**Impacto** | O [usuário](#usuario) pode alternar entre os [perfis](#perfil) criados na [conta](#conta).
 
 ### **<a name="pin">PIN</a>**
 |  |  |
