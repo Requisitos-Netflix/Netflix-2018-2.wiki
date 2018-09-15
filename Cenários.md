@@ -6,7 +6,7 @@
 |15/09/2018|   0.2    |  Adição do cenário de cadastro do usuário |  Guilherme Aguiar|
 |15/09/2018|   0.3    |  Adição do cenário de login no netflix |  Guilherme Aguiar|
 |15/09/2018|   0.4    |  Adição do cenário criar e selecionar um perfil no netflix |  Guilherme Aguiar|
-
+|15/09/2018|   0.5    |  Adição do cenário de editar perfil no netflix |  Guilherme Aguiar|
 
 
 # Sumário
@@ -70,3 +70,13 @@
 **Pré-condições**| Acesso à internet, acesso ao Netflix, estar logado e possuir um perfil na conta.
 **Pós-condições**| Usuário usando o perfil escolhido.
 **Episódios**| Usuário acessa o Netflix.<br/>Usuário escolhe o perfil a ser utilizado.<br/>Usuário é redirecionado a página principal do perfil escolhido.
+---
+
+**Título**| Editar perfil|  
+-|-
+**Objetivo**| Descrever o processo realizado por um usuário do Netflix, que quer editar um perfil no netflix.
+**Ator(es)**| Usuário, Netflix.
+**Recursos**| Dispositivo que possibilite a utilização da plataforma web ou mobile.
+**Pré-condições**| Acesso à internet, acesso ao Netflix, estar logado e possuir um perfil na conta.
+**Pós-condições**| Usuário edita o perfil  com ẽxito.
+**Episódios**| Usuário acessa o Netflix.<br/>Usuário clica em "Gerenciar Perfis".<br/>Usuário clica em um avatar de um perfil existente.<br/>Usuário é redirecionado à página de editar perfil.<br/>Usuário pode alterar o avatar.<br/>Usuário pode alterar o nome de usuário.<br/>Usuário pode acionar a opção de perfil infantil.<br/>Usuário pode alterar o idioma.<br/> Usuário pode alterar o escopo de séries e filmes permitidos.<br/>Usuário pode excluir o perfil.
