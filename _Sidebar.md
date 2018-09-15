@@ -19,3 +19,4 @@ Priorização
 ### [Módulo IV - Engenharia de Requisitos - Modelagem]()
 Modelagem
 * [Léxicos](https://github.com/Requisitos-Netflix/Netflix-2018-2/wiki/L%C3%A9xicos)
+* [Cenários](https://github.com/Requisitos-Netflix/Netflix-2018-2/wiki/Cenários)
