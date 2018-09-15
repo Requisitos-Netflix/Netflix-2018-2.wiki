@@ -3,7 +3,8 @@
 |   Data   |  Versão  |        Descrição       |          Autor(es)          |
 |:--------:|:--------:|:----------------------:|:---------------------------:|
 |15/09/2018|   0.1    |  Criação do documento |  Guilherme Aguiar|
-|15/09/2018|   0.1    |  Adição do cenário de cadastro do usuário |  Guilherme Aguiar|
+|15/09/2018|   0.2    |  Adição do cenário de cadastro do usuário |  Guilherme Aguiar|
+|15/09/2018|   0.3    |  Adição do cenário de login no netflix |  Guilherme Aguiar|
 
 
 
@@ -35,4 +36,15 @@
 **Recursos**| Dispositivo que possibilite a utilização da plataforma web ou mobile.
 **Pré-condições**| Acesso à internet, acesso ao Netflix e não pode ter o email já vinculado à uma conta do Netflix.
 **Pós-condições**| A conta do não usuário é cadastrada e ele se torna um usuário do Netflix.
-**Episódios**| Não usuário clica no botão "Assista um mês grátis".<br/> Não usuário escolhe um plano.<br/>Não usuário se cadastra com email e senha.<br/> Não usuário insere uma forma de pagamento.
+**Episódios**| Não usuário clica no botão "Assista um mês grátis".<br/> Não usuário escolhe um plano.<br/>Não usuário se cadastra com email e senha.<br/>Não Usuário pode escolher cadastrar-se com o facebook.<br/> Não usuário insere uma forma de pagamento.<br/> Usuário é redirecionado para a página principal.
+
+---
+
+**Título**| Fazer login no Netflix|  
+-|-
+**Objetivo**| Descrever o processo realizado por um usuário do Netflix, que quer fazer login no sistema.
+**Ator(es)**| Usuário, Netflix.
+**Recursos**| Dispositivo que possibilite a utilização da plataforma web ou mobile.
+**Pré-condições**| Acesso à internet, acesso ao Netflix e estar cadastrado.
+**Pós-condições**| Usuário logado no sistema.
+**Episódios**| Usuário entra na tela de login.<br/>Usuário possui opção de se logar com a conta do facebook caso durante o cadastro tenha solicitado fazer um link entre uma aplicação e outra e se conecta diretamente ao clicar no botão "Conectar-se com o facebook"<br/> Usuário insere email e senha usados durante o cadastro.<br/>Usuário é redirecionado para a página principal do Netflix, onde ele tem acesso a todas as funcionalidades dos usuários cadastrados.
