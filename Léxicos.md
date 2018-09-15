@@ -12,9 +12,7 @@
     * 1.1 [Finalidade](#1_1)
     * 1.2 [Escopo](#1_2)
     * 1.3 [Visão Geral](#1_3)
-2. [Técnicas](#2)
-    * 2.1 [Brainstorm](#2_1)
-3. [Requisitos](#3)
+2. [Léxicos](#2)
 
 ## 1. <a name="1"> Introdução</a>
 
