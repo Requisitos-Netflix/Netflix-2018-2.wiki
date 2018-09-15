@@ -5,6 +5,7 @@
 |15/09/2018|   0.1    |  Criação do documento |  Guilherme Aguiar|
 |15/09/2018|   0.2    |  Adição do cenário de cadastro do usuário |  Guilherme Aguiar|
 |15/09/2018|   0.3    |  Adição do cenário de login no netflix |  Guilherme Aguiar|
+|15/09/2018|   0.4    |  Adição do cenário criar e selecionar um perfil no netflix |  Guilherme Aguiar|
 
 
 
@@ -48,3 +49,24 @@
 **Pré-condições**| Acesso à internet, acesso ao Netflix e estar cadastrado.
 **Pós-condições**| Usuário logado no sistema.
 **Episódios**| Usuário entra na tela de login.<br/>Usuário possui opção de se logar com a conta do facebook caso durante o cadastro tenha solicitado fazer um link entre uma aplicação e outra e se conecta diretamente ao clicar no botão "Conectar-se com o facebook"<br/> Usuário insere email e senha usados durante o cadastro.<br/>Usuário é redirecionado para a página principal do Netflix, onde ele tem acesso a todas as funcionalidades dos usuários cadastrados.
+
+---
+
+**Título**| Criar um perfil|  
+-|-
+**Objetivo**| Descrever o processo realizado por um usuário do Netflix, que quer criar um perfil.
+**Ator(es)**| Usuário, Netflix.
+**Recursos**| Dispositivo que possibilite a utilização da plataforma web ou mobile.
+**Pré-condições**| Acesso à internet, acesso ao Netflix, estar logado no Netflix e haver no máximo 5 perfis já cadastrados na conta.
+**Pós-condições**| Usuário com perfil criado com êxito.
+**Episódios**| Usuário acessa o Netflix.<br/>Usuário clica em "Gerenciar Perfis".<br/>Usuário insere um nome e clica em continuar.<br/> Usuário é redirecionado à página principal do novo perfil criado.
+---
+
+**Título**| Selecionar perfil|  
+-|-
+**Objetivo**| Descrever o processo realizado por um usuário do Netflix, que quer escolher o perfil que vão ser usado na sessão.
+**Ator(es)**| Usuário, Netflix.
+**Recursos**| Dispositivo que possibilite a utilização da plataforma web ou mobile.
+**Pré-condições**| Acesso à internet, acesso ao Netflix, estar logado e possuir um perfil na conta.
+**Pós-condições**| Usuário usando o perfil escolhido.
+**Episódios**| Usuário acessa o Netflix.<br/>Usuário escolhe o perfil a ser utilizado.<br/>Usuário é redirecionado a página principal do perfil escolhido.
