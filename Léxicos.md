@@ -42,97 +42,97 @@
 - L12 - [Minha Lista](#minha_lista)
 - L13 - [Classificar](#classificar)
 
-### ** <a name="usuario">Usuário</a>**
+### **<a name="usuario">Usuário</a>**
 
 |  |  |
 -|-
-**Sinônimos** |Usuários
-**Noção** |Pessoa que utiliza o Netflix;<br/>  Quem acessa uma [conta](#conta) no Netflix para assistir filmes, [séries](#serie) e documentários via [*streaming*](#streaming), ou realiza [*download*](#download);<br/>  Pessoa que pode fazer o gerenciamento dos [perfis](#perfil).
-**Impacto** |O usuário pode acessar uma [conta](#conta);<br/> O usuário pode assistir um vídeo via [*streaming*](#streaming);<br/> O usuário pode fazer o [*download*](#download) de um vídeo;<br/> O usuário pode gerenciar [perfis](#perfil) da [conta](#conta).
+**Sinônimos**|Usuários
+**Noção**|Pessoa que utiliza o Netflix;<br/>  Quem acessa uma [conta](#conta) no Netflix para assistir filmes, [séries](#serie) e documentários via [*streaming*](#streaming), ou realiza [*download*](#download);<br/>  Pessoa que pode fazer o gerenciamento dos [perfis](#perfil).
+**Impacto**|O usuário pode acessar uma [conta](#conta);<br/> O usuário pode assistir um vídeo via [*streaming*](#streaming);<br/> O usuário pode fazer o [*download*](#download) de um vídeo;<br/> O usuário pode gerenciar [perfis](#perfil) da [conta](#conta).
 
-### ** <a name="conta">Conta</a>**
-
-|  |  |
--|-
-**Sinônimos** |Contas
-**Noção** |Onde o [usuário](#usuario) do Netflix tem acesso às funcionalidades do serviço;<br/>  Acessando a conta, o usuário pode assistir vídeos e realizar configurações da conta e dos [perfis](#pefil);<br/>
-**Impacto** |O [usuário](#usuario), quando possui uma conta, realiza as tarefas:</br> assiste o que se quer;<br/> muda a senha da conta;<br/> faz download de um vídeo;<br/> gerencia [perfis](#perfil) da conta.
-
-### ** <a name="perfil">Perfil</a>**
+### **<a name="conta">Conta</a>**
 
 |  |  |
 -|-
-**Sinônimos** |Perfis
-**Noção** |Onde o usuário acessa painel com [catálogo](#catalogo) de filmes, [séries](#serie) do Netflix <br/>Ocorre quando há a necessidade de separação de [conteúdo personalizado](#conteudo_personalizado) a um usuário da [conta](#conta)<br/>
-**Impacto** |O [usuário](#usuario) pode criar um perfil do tipo [perfil infantil](#perfil_infantil);<br/>O [usuário](#usuario) pode criar até 5 perfis, podendo alternar entre perfil padrão e [perfil infantil](#perfil_infantil);<br/>O [usuário](#usuario) pode modificar/excluir qualquer perfil vinculado à [conta](#conta)
+**Sinônimos**|Contas
+**Noção**|Onde o [usuário](#usuario) do Netflix tem acesso às funcionalidades do serviço;<br/>  Acessando a conta, o usuário pode assistir vídeos e realizar configurações da conta e dos [perfis](#pefil);<br/>
+**Impacto**|O [usuário](#usuario), quando possui uma conta, realiza as tarefas:</br> assiste o que se quer;<br/> muda a senha da conta;<br/> faz download de um vídeo;<br/> gerencia [perfis](#perfil) da conta.
 
-### ** <a name="perfil_infantil">Perfil Infantil</a>**
+### **<a name="perfil">Perfil</a>**
+
 |  |  |
 -|-
-**Sinônimos** |Perfis Infantis, perfil direcionado para crianças
-**Noção** |Um tipo de [perfil](#perfil) disponível para o [usuário](#usuario) em que o [conteúdo é personalizado](#conteudo_personalizado) para crianças.<br/>
-**Impacto** |O [usuário](#usuario) cria um perfil infantil para as crianças;<br/>O conteúdo de um [perfil infantil](#perfil_infantil) é restrito com base na [faixa etária](#faixa_etaria);
+**Sinônimos**|Perfis
+**Noção**|Onde o usuário acessa painel com [catálogo](#catalogo) de filmes, [séries](#serie) do Netflix <br/>Ocorre quando há a necessidade de separação de [conteúdo personalizado](#conteudo_personalizado) a um usuário da [conta](#conta)<br/>
+**Impacto**|O [usuário](#usuario) pode criar um perfil do tipo [perfil infantil](#perfil_infantil);<br/>O [usuário](#usuario) pode criar até 5 perfis, podendo alternar entre perfil padrão e [perfil infantil](#perfil_infantil);<br/>O [usuário](#usuario) pode modificar/excluir qualquer perfil vinculado à [conta](#conta)
 
-### ** <a name="streaming">*Streaming*</a>**
+### **<a name="perfil_infantil">Perfil Infantil</a>**
 |  |  |
 -|-
-**Sinônimos** |Transmissão de vídeo
-**Noção** |Tecnologia que permite ao [usuário](#usuario) reproduzir o vídeo disponível na plataforma Netflix de forma instântanea via rede.<br/>
-**Impacto** |O [usuário](#usuario) assiste um filme/[série](#serie)/documentário via *streaming*;<br/>O [usuário](#usuario) tem a opção de assistir o conteúdo do Netflix via *streaming* ou fazer o [*download*](#download) do vídeo;
+**Sinônimos**|Perfis Infantis, perfil direcionado para crianças
+**Noção**|Um tipo de [perfil](#perfil) disponível para o [usuário](#usuario) em que o [conteúdo é personalizado](#conteudo_personalizado) para crianças.<br/>
+**Impacto**|O [usuário](#usuario) cria um perfil infantil para as crianças;<br/>O conteúdo de um [perfil infantil](#perfil_infantil) é restrito com base na [faixa etária](#faixa_etaria);
 
-### ** <a name="download">Faz *Download*</a>**
+### **<a name="streaming">*Streaming*</a>**
 |  |  |
 -|-
-**Sinônimos** |Baixar vídeo, baixado.
-**Noção** |Tecnologia que permite ao [usuário](#usuario) armazenar o vídeo disponível na plataforma Netflix em seu dispositivo de forma a poder reproduzí-lo mais tarde, quando não possuir conexão com a internet.<br/>
-**Impacto** |O [usuário](#usuario) faz o *download* do filme/[série](#serie)/documentário para assistir quando lhe convém;<br/>O título baixado pelo [usuário](#usuario) fica armazenado no dispositivo por um período de tempo limitado;
+**Sinônimos**|Transmissão de vídeo
+**Noção**|Tecnologia que permite ao [usuário](#usuario) reproduzir o vídeo disponível na plataforma Netflix de forma instântanea via rede.<br/>
+**Impacto**|O [usuário](#usuario) assiste um filme/[série](#serie)/documentário via *streaming*;<br/>O [usuário](#usuario) tem a opção de assistir o conteúdo do Netflix via *streaming* ou fazer o [*download*](#download) do vídeo;
 
-### ** <a name="serie">Série</a>**
+### **<a name="download">Faz *Download*</a>**
 |  |  |
 -|-
-**Sinônimos** |Seriado, séries.
-**Noção** |Títulos pertecentes ao [catálogo](#catalogo) do Netflix que são divididos por temporadas com determinado número de episódios.<br/>
-**Impacto** |O [usuário](#usuario) faz o *download* da [série](#serie) para assistir um episódio por dia;
+**Sinônimos**|Baixar vídeo, baixado.
+**Noção**|Tecnologia que permite ao [usuário](#usuario) armazenar o vídeo disponível na plataforma Netflix em seu dispositivo de forma a poder reproduzí-lo mais tarde, quando não possuir conexão com a internet.<br/>
+**Impacto**|O [usuário](#usuario) faz o *download* do filme/[série](#serie)/documentário para assistir quando lhe convém;<br/>O título baixado pelo [usuário](#usuario) fica armazenado no dispositivo por um período de tempo limitado;
 
-### ** <a name="catalogo">Catálogo</a>**
+### **<a name="serie">Série</a>**
 |  |  |
 -|-
-**Sinônimos** |Títulos Disponíveis.
-**Noção** |Relação de todos os filmes/[séries](#serie) disponíveis para *streaming* e *download*.<br/>
-**Impacto** |O [usuário](#usuario) pesquisa no catálogo da plataforma filmes/[séries](#série)/documentários para assistir;<br/> Os títulos disponíveis no catálogo que não são produções originais do Netflix ficam disponíveis na plataforma por tempo limitado, firmado por contrato com as produtoras dos mesmos.
+**Sinônimos**|Seriado, séries.
+**Noção**|Títulos pertecentes ao [catálogo](#catalogo) do Netflix que são divididos por temporadas com determinado número de episódios.<br/>
+**Impacto**|O [usuário](#usuario) faz o *download* da [série](#serie) para assistir um episódio por dia;
 
-### ** <a name="conteudo_personalizado">Conteúdo Personalizado</a>**
+### **<a name="catalogo">Catálogo</a>**
 |  |  |
 -|-
-**Sinônimos** |Recomendações.
-**Noção** |O que aparece na página inicial do [perfil](#perfil) do [usuário](#usuario). Lista-se: lista recomendações, fluxo de episódios reproduzidos, lista de reprodução.<br/>
-**Impacto** |O [usuário](#usuario) assiste filmes e aparece filmes relacionados preenchendo as recomendações;<br/>A página inicial do [perfil](#perfil) é toda preenchida por conteúdo personalizado direcionado ao usuário com base no que ele assiste na plataforma Netflix.
+**Sinônimos**|Títulos Disponíveis.
+**Noção**|Relação de todos os filmes/[séries](#serie) disponíveis para *streaming* e *download*.<br/>
+**Impacto**|O [usuário](#usuario) pesquisa no catálogo da plataforma filmes/[séries](#série)/documentários para assistir;<br/> Os títulos disponíveis no catálogo que não são produções originais do Netflix ficam disponíveis na plataforma por tempo limitado, firmado por contrato com as produtoras dos mesmos.
 
-
-### ** <a name="faixa_etaria">Faixa Etária</a>**
+### **<a name="conteudo_personalizado">Conteúdo Personalizado</a>**
 |  |  |
 -|-
-**Sinônimos** |Classificação Indicativa.
-**Noção** |Indicação da idade recomendada para o [usuário](#usuario) assistir determinado conteúdo.<br/>
-**Impacto** |O [usuário](#usuario) pode ser restringido via PIN de assistir determinado conteúdo se não tiver na faixa etária recomendada.
+**Sinônimos**|Recomendações.
+**Noção**|O que aparece na página inicial do [perfil](#perfil) do [usuário](#usuario). Lista-se: lista recomendações, fluxo de episódios reproduzidos, lista de reprodução.<br/>
+**Impacto**|O [usuário](#usuario) assiste filmes e aparece filmes relacionados preenchendo as recomendações;<br/>A página inicial do [perfil](#perfil) é toda preenchida por conteúdo personalizado direcionado ao usuário com base no que ele assiste na plataforma Netflix.
 
-### ** <a name="producoes_originais">Produções Originais</a>**
+
+### **<a name="faixa_etaria">Faixa Etária</a>**
 |  |  |
 -|-
-**Sinônimos** |Filmes <br> Séries </br>
-**Noção** |Categoria de filmes ou [séries](#série) que são produzidos pela própria Netflix.<br/>
-**Impacto** | O [usuário](#usuario) pode assistir os filmes e [séries](#série) de produção original através de uma categoria exclusiva disponivel no [catálogo](#catalogo)
+**Sinônimos**|Classificação Indicativa.
+**Noção**|Indicação da idade recomendada para o [usuário](#usuario) assistir determinado conteúdo.<br/>
+**Impacto**|O [usuário](#usuario) pode ser restringido via PIN de assistir determinado conteúdo se não tiver na faixa etária recomendada.
 
-### ** <a name="minha_lista">Minha Lista</a>**
+### **<a name="producoes_originais">Produções Originais</a>**
 |  |  |
 -|-
-**Sinônimos** | Lista
-**Noção** |Lista de filmes ou [séries](#série) que o [usuário](#usuario) separou para assistir depois.<br/>
-**Impacto** | O [usuário](#usuario) pode escolher os filmes e [séries](#série) que se encontram no [catálogo](#catalogo) e adicioná-los à uma lista, para localizá-los mais facilmente e assistir depois.
+**Sinônimos**|Filmes <br> Séries </br>
+**Noção**|Categoria de filmes ou [séries](#série) que são produzidos pela própria Netflix.<br/>
+**Impacto**| O [usuário](#usuario) pode assistir os filmes e [séries](#série) de produção original através de uma categoria exclusiva disponivel no [catálogo](#catalogo)
 
-### ** <a name="classificar">Classificar</a>**
+### **<a name="minha_lista">Minha Lista</a>**
 |  |  |
 -|-
-**Sinônimos** | Avaliar <br> Avaliação </br>
-**Noção** | Opinião dada sobre um filme ou [série](#série).
-**Impacto** | O [usuário](#usuario) pode avaliar os filmes e [séries](#série) que se encontram no [catálogo](#catalogo) e recomendá-los ou não.
+**Sinônimos**| Lista
+**Noção**|Lista de filmes ou [séries](#série) que o [usuário](#usuario) separou para assistir depois.<br/>
+**Impacto**| O [usuário](#usuario) pode escolher os filmes e [séries](#série) que se encontram no [catálogo](#catalogo) e adicioná-los à uma lista, para localizá-los mais facilmente e assistir depois.
+
+### **<a name="classificar">Classificar</a>**
+|  |  |
+-|-
+**Sinônimos**| Avaliar <br> Avaliação </br>
+**Noção**| Opinião dada sobre um filme ou [série](#série).
+**Impacto**| O [usuário](#usuario) pode avaliar os filmes e [séries](#série) que se encontram no [catálogo](#catalogo) e recomendá-los ou não.
