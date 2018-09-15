@@ -3,6 +3,7 @@
 |   Data   |  Versão  |        Descrição       |          Autor(es)          |
 |:--------:|:--------:|:----------------------:|:---------------------------:|
 |15/09/2018|   0.1    |  Criação do documento |  Guilherme Aguiar|
+|15/09/2018|   0.1    |  Adição do cenário de cadastro do usuário |  Guilherme Aguiar|
 
 
 
@@ -27,11 +28,11 @@
 
 ### **<a name="usuario"></a>**
 
-|  |  |
+**Título**| Cadastrar conta no Netflix|  
 -|-
-**Objetivo**|
-**Contexto**|
-**Recursos**|
-**Pré-condições**|
-**Pós-condições**|
-**Episódios**|
+**Objetivo**| Descrever o processo realizado por um não usuário do Netflix, que quer se cadastrar no sistema.
+**Ator(es)**| Não usuário, Netflix.
+**Recursos**| Dispositivo que possibilite a utilização da plataforma web ou mobile.
+**Pré-condições**| Acesso à internet, acesso ao Netflix e não pode ter o email já vinculado à uma conta do Netflix.
+**Pós-condições**| A conta do não usuário é cadastrada e ele se torna um usuário do Netflix.
+**Episódios**| Não usuário clica no botão "Assista um mês grátis".<br/> Não usuário escolhe um plano.<br/>Não usuário se cadastra com email e senha.<br/> Não usuário insere uma forma de pagamento.
