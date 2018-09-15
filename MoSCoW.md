@@ -4,6 +4,7 @@ Data|Versão|Descrição|Autor
 09/09|0.2|Priorização de reprodução do vídeo, catálogo e conta| Guilherme Siqueira
 09/09|0.3|Adicionando novos requisitos e novas priorizações| Vitor Leal
 13/09|0.4|Formatando IDs e nome dos requisitos elicitados| Guilherme Siqueira
+14/09|0.4|Adicionando novos requisitos| Djorkaeff Alexandre
 
 # Sumário
 ----------------
@@ -104,6 +105,12 @@ BS20|Criar perfis de usuários|Funcional||x||
 BS31|Editar informações do perfil | Funcional |x||||
 BS22|Ter opção de perfil direcionado para crianças|Funcional|||x||
 
+* PAGAMENTOS
+ID|Requisito|Tipo|*Must*|*Should*|*Could*|*Would*
+:-:|:-:|:-:|:-:|:-:|:-:|:-:
+ENT45|Comprar pacotes de mais de um mês|Não Funcional|||x||
+
 * OBS: Elicitação por Observação;
 * BS: Elicitação por *Brainstorming*;
 * INT: Elicitação por Introspecção.
+* ENT: Elicitação por Entrevista.
