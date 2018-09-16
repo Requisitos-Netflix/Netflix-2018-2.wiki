@@ -17,6 +17,7 @@
 |16/09/2018|   1.3    |  Adição de cenário |  Djorkaeff Pereira|
 |16/09/2018|   1.4    |  Linkando palavras do cenário ao dicionário de Léxicos |  Djorkaeff Pereira|
 |16/09/2018|   1.5    |  Linkando palavras do cenário ao dicionário de Léxicos |  Guilherme Aguiar|
+16/09/2018|   1.6    |  adicionando cenário para qualidade de streaming |  Ezequiel De Oliveira|
 
 # Sumário
 ----------------
@@ -170,3 +171,12 @@
 **Pós-condições**| [Usuário](https://github.com/Requisitos-Netflix/Netflix-2018-2/wiki/L%C3%A9xicos#usuario) terá novos privilégios na plataforma ou perderá alguns privilégios.
 **Episódios**| [Usuário](https://github.com/Requisitos-Netflix/Netflix-2018-2/wiki/L%C3%A9xicos#usuario) acessa o Netflix.<br/>[Usuário](https://github.com/Requisitos-Netflix/Netflix-2018-2/wiki/L%C3%A9xicos#usuario) entra nas configurações da [Conta](https://github.com/Requisitos-Netflix/Netflix-2018-2/wiki/L%C3%A9xicos#conta).<br/> o [Usuário](https://github.com/Requisitos-Netflix/Netflix-2018-2/wiki/L%C3%A9xicos#usuario) seleciona um novo pacote.<br/>O [Usuário](https://github.com/Requisitos-Netflix/Netflix-2018-2/wiki/L%C3%A9xicos#usuario) confirma o novo pacote.
 ---
+
+**Título**| Alterar qualiade do player na plataforma web |  
+-|-
+**Objetivo**| Alterar a qualidade de video no player através da plataforma web
+**Ator(es)**| [Usuário](https://github.com/Requisitos-Netflix/Netflix-2018-2/wiki/L%C3%A9xicos#usuario), Netflix.
+**Recursos**| Dispositivo que possibilite a utilização da plataforma web .
+**Pré-condições**| Acesso à internet, acesso ao Netflix, estar logado e possuir um [Perfil](https://github.com/Requisitos-Netflix/Netflix-2018-2/wiki/L%C3%A9xicos#perfil) na [Conta](https://github.com/Requisitos-Netflix/Netflix-2018-2/wiki/L%C3%A9xicos#conta).
+**Pós-condições**| [Usuário](https://github.com/Requisitos-Netflix/Netflix-2018-2/wiki/L%C3%A9xicos#usuario) a qualidade do [Streaming](https://github.com/Requisitos-Netflix/Netflix-2018-2/wiki/L%C3%A9xicos#streaming) estará pré-definida.|
+**Episódios**| [Usuário](https://github.com/Requisitos-Netflix/Netflix-2018-2/wiki/L%C3%A9xicos#usuario) acessa o Netflix.<br/>[Usuário](https://github.com/Requisitos-Netflix/Netflix-2018-2/wiki/L%C3%A9xicos#usuario) entra nas configurações da [Conta](https://github.com/Requisitos-Netflix/Netflix-2018-2/wiki/L%C3%A9xicos#conta).<br/> o [Usuário](https://github.com/Requisitos-Netflix/Netflix-2018-2/wiki/L%C3%A9xicos#usuario) entra em configurações de reprodução.<br/>O [Usuário](https://github.com/Requisitos-Netflix/Netflix-2018-2/wiki/L%C3%A9xicos#usuario) seleciona entre qualidade automática, baixa, média e alta.<br/>O [Usuário](https://github.com/Requisitos-Netflix/Netflix-2018-2/wiki/L%C3%A9xicos#usuario) clica em salvar.
