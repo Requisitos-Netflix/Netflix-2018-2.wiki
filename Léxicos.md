@@ -6,10 +6,13 @@
 |15/09/2018|   0.2    |  Adicionando léxicos de Usuário e Conta |  Guilherme Siqueira|
 |15/09/2018|   0.3    |  Adicionando léxicos de Perfil, Perfil Infantil, *Streaming*, Faz *Download*, Série, Catálogo, Conteúdo Personalizado, Faixa Etária|  Guilherme Siqueira|
 |15/09/2018|   0.4    | Adicionando léxicos de Produções Originais, Minha Lista, Classificar | Vitor Leal|
+<<<<<<< 638f2f25407dd4e9527508bf685b27261686782c
 |15/09/2018|   0.5    | Adicionando léxico de Gerenciar Perfis | Vitor Leal|
 |15/09/2018|   0.6    | Adicionando léxicos | Djorkaeff Alexandre|
 |16/09/2018|   0.7    | Adicionando léxicos de Gênero, Novidades, Conteúdo, Cliente, Assinante e Assinatura | Gabriela Guedes|
 |16/09/2018|   0.8    | Atualizando impacto de léxicos | Djorkaeff Alexandre|
+|16/09/2018|   0.9    | Adicionando léxicos de Plataforma Web e Plataforma Mobile | Felipe Campos|
+
 # Sumário
 ----------------
  1. [Introdução](#1)
@@ -55,6 +58,8 @@
 - L21 - [Cliente](#cliente)
 - L22 - [Assinante](#assinante)
 - L23 - [Assinatura](#assinatura)
+- L24 - [Plataforma Web](#web)
+- L25 - [Plataforma Mobile](#mobile)
 
 ### **<a name="usuario">Usuário</a>**
 
@@ -229,3 +234,17 @@
 **Sinônimos**|  Contrato </br>
 **Noção**| Contrato com a empresa para receber o serviço pagando mensalmente.
 **Impacto**| Para ter acesso ao [catalogo](#catalogo) é necessario ter assinatura da Netflix.
+
+### **<a name="web">Plataforma Web</a>**
+|  |  |
+-|-
+**Sinônimos**|  Plataforma para Computador </br>
+**Noção**| Plataforma desenvolvida para ser utilizada com total usabilidade em um navegador desktop.
+**Impacto**| Uma experiencia otimizada em um dispositivo não portátil.
+
+### **<a name="mobile">Plataforma Mobile</a>**
+|  |  |
+-|-
+**Sinônimos**|  Plataforma para Celular </br>
+**Noção**| Plataforma desenvolvida para ser utilizada com total usabilidade em um dispositivo portatil, como o celular.
+**Impacto**| Uma experiencia otimizada em um dispositivo portátil.
