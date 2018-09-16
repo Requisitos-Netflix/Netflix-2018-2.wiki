@@ -158,10 +158,10 @@
 **Impacto**| O [usuário](#usuario) pode avaliar os [Filmes](#filme) e [séries](#série) que se encontram no [catálogo](#catalogo) e recomendá-los ou não.
 
 ### **<a name="gerenciar_perfis">Gerenciar Perfis</a>**
-|  |  | 
--|-	
-**Noção** | Alternar entre os [perfis](#perfil) criados.
-**Impacto** | O [usuário](#usuario) pode alternar entre os [perfis](#perfil) criados na [conta](#conta).
+|  |  |
+-|-
+**Noção**| Alternar entre os [perfis](#perfil) criados.
+**Impacto**| O [usuário](#usuario) pode alternar entre os [perfis](#perfil) criados na [conta](#conta).
 
 ### **<a name="pin">PIN</a>**
 |  |  |
