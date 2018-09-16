@@ -24,6 +24,7 @@
 |16/09/2018|   2.0    |  adicionando cenário para qualidade de streaming mobile |  Ezequiel De Oliveira|
 |16/09/2018|   2.1    |  adicionando cenário para qualidade de seção kids |  Ezequiel De Oliveira|
 |16/09/2018|   2.2    |  adicionando cenário de historico de reprodução|  Ezequiel De Oliveira|
+|16/09/2018|   2.3    |  adicionando cenário de controle dos pais|  Ezequiel De Oliveira|
 
 # Sumário
 ----------------
@@ -257,3 +258,12 @@
 **Pós-condições**| [Usuário](https://github.com/Requisitos-Netflix/Netflix-2018-2/wiki/L%C3%A9xicos#usuario) terá a listagem do historico de reprodução|
 **Episódios**| [Usuário](https://github.com/Requisitos-Netflix/Netflix-2018-2/wiki/L%C3%A9xicos#usuario) acessa o Netflix.<br/> o [Usuário](https://github.com/Requisitos-Netflix/Netflix-2018-2/wiki/L%C3%A9xicos#usuario) entra em [Conta](https://github.com/Requisitos-Netflix/Netflix-2018-2/wiki/L%C3%A9xicos#conta) <br/>o [Usuário](https://github.com/Requisitos-Netflix/Netflix-2018-2/wiki/L%C3%A9xicos#usuario) entra em "O que foi assistido".
 ---
+
+**Título**| Inicio de controle dos pais |  
+-|-
+**Objetivo**| Restringir contéudo assistido pela conta
+**Ator(es)**| [Usuário](https://github.com/Requisitos-Netflix/Netflix-2018-2/wiki/L%C3%A9xicos#usuario), Netflix.
+**Recursos**| Dispositivo que possibilite a utilização da plataforma web .
+**Pré-condições**| Acesso à internet, acesso ao Netflix, estar logado e possuir um [Perfil](https://github.com/Requisitos-Netflix/Netflix-2018-2/wiki/L%C3%A9xicos#perfil) na [Conta](https://github.com/Requisitos-Netflix/Netflix-2018-2/wiki/L%C3%A9xicos#conta).
+**Pós-condições**| [Usuário](https://github.com/Requisitos-Netflix/Netflix-2018-2/wiki/L%C3%A9xicos#usuario) responsavel tera um PIN que restringe as contas a assistirem alguns contéudos |
+**Episódios**|o [Usuário](https://github.com/Requisitos-Netflix/Netflix-2018-2/wiki/L%C3%A9xicos#usuario) acessa o Netflix.<br/> o [Usuário](https://github.com/Requisitos-Netflix/Netflix-2018-2/wiki/L%C3%A9xicos#usuario) entra em [Conta](https://github.com/Requisitos-Netflix/Netflix-2018-2/wiki/L%C3%A9xicos#conta) <br/>o [Usuário](https://github.com/Requisitos-Netflix/Netflix-2018-2/wiki/L%C3%A9xicos#usuario) entra em "Controle dos pais".<br/>o [Usuário](https://github.com/Requisitos-Netflix/Netflix-2018-2/wiki/L%C3%A9xicos#usuario) digita sua senha .<br/>o [Usuário](https://github.com/Requisitos-Netflix/Netflix-2018-2/wiki/L%C3%A9xicos#usuario) defini um código PIN.<br/>o [Usuário](https://github.com/Requisitos-Netflix/Netflix-2018-2/wiki/L%C3%A9xicos#usuario) seleciona uma faixa etária de contéudo a ser restringido ou na barra de busca digita um contéudo em especifico.
