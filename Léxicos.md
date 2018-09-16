@@ -7,7 +7,7 @@
 |15/09/2018|   0.3    |  Adicionando léxicos de Perfil, Perfil Infantil, *Streaming*, Faz *Download*, Série, Catálogo, Conteúdo Personalizado, Faixa Etária|  Guilherme Siqueira|
 |15/09/2018|   0.4    | Adicionando léxicos de Produções Originais, Minha Lista, Classificar | Vitor Leal|
 |15/09/2018|   0.5    | Adicionando léxicos | Djorkaeff Alexandre|
-
+|16/09/2018|   0.6    | Adicionando léxicos de Gênero, Novidades, Conteúdo, Cliente, Assinante e Assinatura | Gabriela Guedes|
 # Sumário
 ----------------
  1. [Introdução](#1)
@@ -47,6 +47,12 @@
 - L16 - [Temporada](#temporada)
 - L17 - [Títulos](#titulo)
 - L18 - [Filmes](#filme)
+- L19 - [Gênero](#generos)
+- L20 - [Novidades](#novidade)
+- L21 - [Conteúdo](#conteudo)
+- L21 - [Cliente](#cliente)
+- L22 - [Assinante](#assinante)
+- L23 - [Assinatura](#assinatura)
 
 ### **<a name="usuario">Usuário</a>**
 
@@ -143,9 +149,9 @@
 **Noção**| Opinião dada sobre um filme ou [série](#série).
 **Impacto**| O [usuário](#usuario) pode avaliar os [Filmes](#filme) e [séries](#série) que se encontram no [catálogo](#catalogo) e recomendá-los ou não.
 
-### **<a name="classificar">Gerenciar Perfis</a>**
-|  |  |
--|-	-|-
+### **<a name="gerenciar_perfis">Gerenciar Perfis</a>**
+|  |  | 
+-|-	
 **Noção** | Alternar entre os [perfis](#perfil) criados.
 **Impacto** | O [usuário](#usuario) pode alternar entre os [perfis](#perfil) criados na [conta](#conta).
 
@@ -176,3 +182,48 @@
 **Sinônimos**| Vídeo </br>
 **Noção**| Uma gravação de longa ou curta metragem.
 **Impacto**| Conteúdo para agradar ou distrair.
+
+### **<a name="generos">Genêro</a>**
+|  |  |
+-|-
+**Sinônimos**|  Categoria</br>
+**Noção**| Uma seção de [títulos](#titulo) com algo em comum.
+**Impacto**| Há [filmes](#filme) de vários gêneros.
+
+### **<a name="novidade">Novidades</a>**
+|  |  |
+-|-
+**Sinônimos**|  [Conteúdos](#conteudo) novos</br>
+**Noção**| Uma seção de [títulos](#titulo) novos na netflix.
+**Impacto**| Confira as novidades que entraram para o [catalogo](#catalogo).
+
+### **<a name="conteudo">Conteúdo</a>**
+|  |  |
+-|-
+**Sinônimos**|  [Títulos](#titulo), [filmes](#filmes), [séries](#série) </br>
+**Noção**| Conjunto dos títulos oferecidos pela plataforma.
+**Impacto**| Os [clientes](#cliente) da Netflix têm acesso instantâneo ao melhor conteúdo.
+
+
+### **<a name="cliente">Cliente</a>**
+|  |  |
+-|-
+**Sinônimos**|  [Usuário](#usuário) </br>
+**Noção**| Pessoas que utilizam o serviço da Netflix.
+**Impacto**| Os [clientes](#cliente) da Netflix têm acesso a plataforma de [streaming](#streaming).
+
+
+### **<a name="assinante">Assinante</a>**
+|  |  |
+-|-
+**Sinônimos**|  [Cliente](#cliente) </br>
+**Noção**| Pessoa que possui uma [assinatura](#assinatura) da Netflix.
+**Impacto**| o assinante da Netflix paga pelo serviço todo mês.
+
+
+### **<a name="assinatura">Assinatura</a>**
+|  |  |
+-|-
+**Sinônimos**|  Contrato </br>
+**Noção**| Contrato com a empresa para receber o serviço pagando mensalmente.
+**Impacto**| Para ter acesso ao [catalogo](#catalogo) é necessario ter assinatura da Netflix.
