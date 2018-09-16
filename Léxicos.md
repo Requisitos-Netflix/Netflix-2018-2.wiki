@@ -10,7 +10,7 @@
 |15/09/2018|   0.6    | Adicionando léxicos | Djorkaeff Alexandre|
 |16/09/2018|   0.7    | Adicionando léxicos de Gênero, Novidades, Conteúdo, Cliente, Assinante e Assinatura | Gabriela Guedes|
 |16/09/2018|   0.8    | Atualizando impacto de léxicos | Djorkaeff Alexandre|
-|16/09/2018|   0.9    | Adicionando léxicos de Plataforma Web e Plataforma Mobile | Felipe Campos|
+|16/09/2018|   0.9    | Adicionando léxicos de Plataforma Web, Plataforma Mobile e Pacote de Assinatura | Felipe Campos|
 
 # Sumário
 ----------------
@@ -59,6 +59,8 @@
 - L23 - [Assinatura](#assinatura)
 - L24 - [Plataforma Web](#web)
 - L25 - [Plataforma Mobile](#mobile)
+- L26 - [Pacote de Assinatura](#pacote)
+
 
 ### **<a name="usuario">Usuário</a>**
 
@@ -247,3 +249,10 @@
 **Sinônimos**|  Plataforma para Celular </br>
 **Noção**| Plataforma desenvolvida para ser utilizada com total usabilidade em um dispositivo portatil, como o celular.
 **Impacto**| Uma experiencia otimizada em um dispositivo portátil.
+
+### **<a name="pacote">Pacote de Assinatura </a>**
+|  |  |
+-|-
+**Sinônimos**|  Plano de Assinatura </br>
+**Noção**| Determina o nível de utilização dos recursos da plataforma pelo usuário.
+**Impacto**| Uma experiencia mais ou menos completa na utlização dos serviços, de acordo com o Pacote adiquirido.
