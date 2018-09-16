@@ -12,6 +12,8 @@
 |16/09/2018|   0.8    |  Adição do cenário de assistir vídeo por streaming, fazer download, criar minha lista e pesquisar título por nome |  Guilherme Siqueira|
 |16/09/2018|   0.9    |  Adição do cenário de alterar dublagem no netflix |  Djorkaeff Pereira|
 |16/09/2018|   1.0    |  Linkando palavras do cenário ao dicionário de Léxicos |  Djorkaeff Pereira|
+|16/09/2018|   1.1    |  Adição de cenário |  Djorkaeff Pereira|
+|16/09/2018|   1.2    |  Linkando palavras do cenário ao dicionário de Léxicos |  Djorkaeff Pereira|
 
 # Sumário
 ----------------
@@ -144,4 +146,14 @@
 **Pré-condições**| Acesso à internet, acesso ao Netflix, estar logado e possuir um [Perfil](https://github.com/Requisitos-Netflix/Netflix-2018-2/wiki/L%C3%A9xicos#perfil) na [Conta](https://github.com/Requisitos-Netflix/Netflix-2018-2/wiki/L%C3%A9xicos#conta), estar assistindo a algum [Conteúdo](https://github.com/Requisitos-Netflix/Netflix-2018-2/wiki/L%C3%A9xicos#conteudo).
 **Pós-condições**| [Usuário](https://github.com/Requisitos-Netflix/Netflix-2018-2/wiki/L%C3%A9xicos#usuario) ouve a dublagem com a língua selecionada.
 **Episódios**| [Usuário](https://github.com/Requisitos-Netflix/Netflix-2018-2/wiki/L%C3%A9xicos#usuario) acessa o Netflix.<br/>Usuário seleciona um [Título](https://github.com/Requisitos-Netflix/Netflix-2018-2/wiki/L%C3%A9xicos#titulo).<br/>[Usuário](https://github.com/Requisitos-Netflix/Netflix-2018-2/wiki/L%C3%A9xicos#usuario) clica em alterar linguagem.<br/>O [streaming](https://github.com/Requisitos-Netflix/Netflix-2018-2/wiki/L%C3%A9xicos#streaming) começa a ter aúdio com a linguagem escolhida.
+---
+
+**Título**| Alterar legenda do [Streaming](https://github.com/Requisitos-Netflix/Netflix-2018-2/wiki/L%C3%A9xicos#streaming)|  
+-|-
+**Objetivo**| Alterar a língua da legenda do [conteúdo](https://github.com/Requisitos-Netflix/Netflix-2018-2/wiki/L%C3%A9xicos#conteudo) que está sendo assistido.
+**Ator(es)**| [Usuário](https://github.com/Requisitos-Netflix/Netflix-2018-2/wiki/L%C3%A9xicos#usuario), Netflix.
+**Recursos**| Dispositivo que possibilite a utilização da plataforma web ou mobile.
+**Pré-condições**| Acesso à internet, acesso ao Netflix, estar logado e possuir um [Perfil](https://github.com/Requisitos-Netflix/Netflix-2018-2/wiki/L%C3%A9xicos#perfil) na [Conta](https://github.com/Requisitos-Netflix/Netflix-2018-2/wiki/L%C3%A9xicos#conta), estar assistindo a algum [Conteúdo](https://github.com/Requisitos-Netflix/Netflix-2018-2/wiki/L%C3%A9xicos#conteudo).
+**Pós-condições**| [Usuário](https://github.com/Requisitos-Netflix/Netflix-2018-2/wiki/L%C3%A9xicos#usuario) verá a legenda com a língua selecionada.
+**Episódios**| [Usuário](https://github.com/Requisitos-Netflix/Netflix-2018-2/wiki/L%C3%A9xicos#usuario) acessa o Netflix.<br/>Usuário seleciona um [Título](https://github.com/Requisitos-Netflix/Netflix-2018-2/wiki/L%C3%A9xicos#titulo).<br/>[Usuário](https://github.com/Requisitos-Netflix/Netflix-2018-2/wiki/L%C3%A9xicos#usuario) clica em alterar linguagem da legenda.<br/>O [streaming](https://github.com/Requisitos-Netflix/Netflix-2018-2/wiki/L%C3%A9xicos#streaming) começa a ter legenda com a linguagem escolhida.
 ---
