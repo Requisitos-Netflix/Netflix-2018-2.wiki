@@ -61,7 +61,7 @@
 - L24 - [Plataforma Web](#web)
 - L25 - [Plataforma Mobile](#mobile)
 - L26 - [Pacote de Assinatura](#pacote)
-- L27 - [Menu "mais"](#menu "mais")
+- L27 - [Menu "mais"](#menu_"mais")
 - L28 - [Seção kids](#Secao_kids)
 - L29 - [Historico de reprodução](#Historico_de_reproducao)
 - L30 - [O que foi assistido](#O_que_foi_assitdo)
@@ -264,7 +264,7 @@
 **Noção**| Determina o nível de utilização dos recursos da plataforma pelo usuário.
 **Impacto**| Uma experiencia mais ou menos completa na utlização dos serviços, de acordo com o Pacote adiquirido.
 
-### **<a name="Menu "mais"">Menu "mais" </a>**
+### **<a name="Menu_"mais"">Menu "mais" </a>**
 |  |  |
 -|-
 **Sinônimos**|  menu "sanduiche" </br>
@@ -272,7 +272,7 @@
 **Impacto**| Menu com três barras verticais no canto inferior esquerdo do app.
 
 
-### **<a name="Secaokids">Seção kids</a>**
+### **<a name="Secao_kids">Seção kids</a>**
 |  |  |
 -|-
 **Sinônimos**| seção da netflix destinada a contéudo de crianças </br>
