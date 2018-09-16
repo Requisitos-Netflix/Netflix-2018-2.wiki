@@ -82,13 +82,13 @@
 **Pós-condições**| Usuário edita o perfil  com ẽxito.
 **Episódios**| Usuário acessa o Netflix.<br/>Usuário clica em "Gerenciar Perfis".<br/>Usuário clica em um avatar de um perfil existente.<br/>Usuário é redirecionado à página de editar perfil.<br/>Usuário pode alterar o avatar.<br/>Usuário pode alterar o nome de usuário.<br/>Usuário pode acionar a opção de perfil infantil.<br/>Usuário pode alterar o idioma.<br/> Usuário pode alterar o escopo de séries e filmes permitidos.<br/>Usuário pode excluir o perfil.
 ---
-
+[Usuário](https://github.com/Requisitos-Netflix/Netflix-2018-2/wiki/L%C3%A9xicos#usuario)
 **Título**| Cancelar conta|  
 -|-
-**Objetivo**| Usuário deseja cancelar sua conta no netflix.
-**Ator(es)**| Usuário, Netflix.
+**Objetivo**| [Usuário](https://github.com/Requisitos-Netflix/Netflix-2018-2/wiki/L%C3%A9xicos#usuario) deseja cancelar sua conta no netflix.
+**Ator(es)**| [Usuário](https://github.com/Requisitos-Netflix/Netflix-2018-2/wiki/L%C3%A9xicos#usuario), Netflix.
 **Recursos**| Dispositivo que possibilite a utilização da plataforma web ou mobile.
 **Pré-condições**| Acesso à internet, acesso ao Netflix, estar logado e possuir um perfil na conta.
-**Pós-condições**| A conta do usuário será cancelada.
-**Episódios**| Usuário acessa o Netflix.<br/>Usuário acessa as configurações da conta.<br/>Usuário seleciona a opção de 'Cancelar Conta'.<br/>Usuário confirma o cancelamento.
+**Pós-condições**| A conta do [Usuário](https://github.com/Requisitos-Netflix/Netflix-2018-2/wiki/L%C3%A9xicos#usuario) será cancelada.
+**Episódios**| [Usuário](https://github.com/Requisitos-Netflix/Netflix-2018-2/wiki/L%C3%A9xicos#usuario) acessa o Netflix.<br/>[Usuário](https://github.com/Requisitos-Netflix/Netflix-2018-2/wiki/L%C3%A9xicos#usuario) acessa as configurações da conta.<br/>[Usuário](https://github.com/Requisitos-Netflix/Netflix-2018-2/wiki/L%C3%A9xicos#usuario) seleciona a opção de 'Cancelar Conta'.<br/>[Usuário](https://github.com/Requisitos-Netflix/Netflix-2018-2/wiki/L%C3%A9xicos#usuario) confirma o cancelamento.
 ---
