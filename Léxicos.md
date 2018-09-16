@@ -11,6 +11,7 @@
 |16/09/2018|   0.7    | Adicionando léxicos de Gênero, Novidades, Conteúdo, Cliente, Assinante e Assinatura | Gabriela Guedes|
 |16/09/2018|   0.8    | Atualizando impacto de léxicos | Djorkaeff Alexandre|
 |16/09/2018|   0.9    | Adicionando léxicos de Plataforma Web, Plataforma Mobile e Pacote de Assinatura | Felipe Campos|
+|16/09/2018|   1.0    | Adicionando léxicos de menu sanduiche, seção kids,historico, controle dos pais | Felipe Campos|
 
 # Sumário
 ----------------
@@ -60,6 +61,12 @@
 - L24 - [Plataforma Web](#web)
 - L25 - [Plataforma Mobile](#mobile)
 - L26 - [Pacote de Assinatura](#pacote)
+- L27 - [Menu "mais"](#menu "mais")
+- L28 - [Seção kids](#Secao_kids)
+- L29 - [Historico de reprodução](#Historico_de_reproducao)
+- L30 - [O que foi assistido](#O_que_foi_assitdo)
+- L31 - [Controle dos pais](#controle_dos_pais)
+
 
 
 ### **<a name="usuario">Usuário</a>**
@@ -256,3 +263,39 @@
 **Sinônimos**|  Plano de Assinatura </br>
 **Noção**| Determina o nível de utilização dos recursos da plataforma pelo usuário.
 **Impacto**| Uma experiencia mais ou menos completa na utlização dos serviços, de acordo com o Pacote adiquirido.
+
+### **<a name="Menu "mais"">Menu "mais" </a>**
+|  |  |
+-|-
+**Sinônimos**|  menu "sanduiche" </br>
+**Noção**| Determina o nível de utilização dos recursos da plataforma pelo usuário.
+**Impacto**| Menu com três barras verticais no canto inferior esquerdo do app.
+
+
+### **<a name="Secaokids">Seção kids</a>**
+|  |  |
+-|-
+**Sinônimos**| seção da netflix destinada a contéudo de crianças </br>
+**Noção**| tipo de acesso a contéudo 
+**Impacto**| Contéudo infantil.
+
+### **<a name="Historico_de_reproducao">Historico de reprodução</a>**
+|  |  |
+-|-
+**Sinônimos**| listagem de contéudos assistidos pelo perfil</br>
+**Noção**| controle parental 
+**Impacto**| lista com  historico de streaming.
+
+### **<a name="O_que_foi_assistido ">O que foi assistido </a>**
+|  |  |
+-|-
+**Sinônimos**| seção da listagem de historico</br>
+**Noção**| controle 
+**Impacto**| seção com  historico de streaming.
+
+### **<a name="controle_dos_pais ">controle dos pais </a>**
+|  |  |
+-|-
+**Sinônimos**| seção destinada a restrição de conteúdo</br>
+**Noção**| controle parental
+**Impacto**| controle de conteúdo visto.
