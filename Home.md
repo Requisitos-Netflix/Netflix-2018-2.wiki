@@ -6,7 +6,7 @@ Wiki da matéria <b>Requisitos de Software</b> da Universidade de Brasília - Fa
 | Nome  | Matrícula | Github | Email |
 | -------------| -------------| -------------| -------------|
 |Guilherme Aguiar|16/0123119|[@Guilherme-Aguiar](https://github.com/Guilherme-Aguiar)|gui9627oli@gmail.com|
-|Felipe Campos||[@fepas](https://github.com/fepas) |fepas.unb@gmail.com|
+|Felipe Campos|16/0119553|[@fepas](https://github.com/fepas) |fepas.unb@gmail.com|
 |Gabriela Guedes|16/0121612|[@gabibguedes](https://github.com/gabibguedes)|gabrielabguedes@gmail.com|
 |Guilherme Deusdará||[gdeusdara](https://github.com/gdeusdara)|guibanci@gmail.com|
 |Vitor Leal|16/0148375|[vitorl-s](https://github.com/vitorl-s)|vitinho2201@gmail.com|
