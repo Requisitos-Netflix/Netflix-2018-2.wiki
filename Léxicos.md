@@ -6,9 +6,10 @@
 |15/09/2018|   0.2    |  Adicionando léxicos de Usuário e Conta |  Guilherme Siqueira|
 |15/09/2018|   0.3    |  Adicionando léxicos de Perfil, Perfil Infantil, *Streaming*, Faz *Download*, Série, Catálogo, Conteúdo Personalizado, Faixa Etária|  Guilherme Siqueira|
 |15/09/2018|   0.4    | Adicionando léxicos de Produções Originais, Minha Lista, Classificar | Vitor Leal|
-|15/09/2018|   0.5    | Adicionando léxicos | Djorkaeff Alexandre|
-|16/09/2018|   0.6    | Adicionando léxicos de Gênero, Novidades, Conteúdo, Cliente, Assinante e Assinatura | Gabriela Guedes|
-|16/09/2018|   0.7    | Atualizando impacto de léxicos | Djorkaeff Alexandre|
+|15/09/2018|   0.5    | Adicionando léxico de Gerenciar Perfis | Vitor Leal|
+|15/09/2018|   0.6    | Adicionando léxicos | Djorkaeff Alexandre|
+|16/09/2018|   0.7    | Adicionando léxicos de Gênero, Novidades, Conteúdo, Cliente, Assinante e Assinatura | Gabriela Guedes|
+|16/09/2018|   0.8    | Atualizando impacto de léxicos | Djorkaeff Alexandre|
 # Sumário
 ----------------
  1. [Introdução](#1)
