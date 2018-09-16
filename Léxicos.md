@@ -8,6 +8,7 @@
 |15/09/2018|   0.4    | Adicionando léxicos de Produções Originais, Minha Lista, Classificar | Vitor Leal|
 |15/09/2018|   0.5    | Adicionando léxicos | Djorkaeff Alexandre|
 |16/09/2018|   0.6    | Adicionando léxicos de Gênero, Novidades, Conteúdo, Cliente, Assinante e Assinatura | Gabriela Guedes|
+|16/09/2018|   0.7    | Atualizando impacto de léxicos | Djorkaeff Alexandre|
 # Sumário
 ----------------
  1. [Introdução](#1)
@@ -160,7 +161,7 @@
 -|-
 **Sinônimos**| Código, senha </br>
 **Noção**| Código que bloqueia uma funcionalidade.
-**Impacto**| Bloqueia conteúdos no sistema de streaming.
+**Impacto**| [Filmes](#filme)/[séries](#série)/documentários são bloqueados pelo [usuário](#usuario) com um PIN de acordo com a [faixa etária](#faixa_etaria) dos mesmos.
 
 ### **<a name="temporada">Temporada</a>**
 |  |  |
@@ -172,16 +173,16 @@
 ### **<a name="titulo">Títulos</a>**
 |  |  |
 -|-
-**Sinônimos**| [Filmes](#filme), [Séries](#série) </br>
+**Sinônimos**| Títulos </br>
 **Noção**| [Filmes](#filme) e [Séries](#série) que estão disponíveis no catálogo.
-**Impacto**| Conteúdos disponíveis no [*Streaming*](#streaming).
+**Impacto**| [Conteúdos](#conteudo) disponíveis no [*Streaming*](#streaming).
 
 ### **<a name="filme">Filmes</a>**
 |  |  |
 -|-
 **Sinônimos**| Vídeo </br>
 **Noção**| Uma gravação de longa ou curta metragem.
-**Impacto**| Conteúdo para agradar ou distrair.
+**Impacto**| [Conteúdo](#conteudo) para agradar ou distrair.
 
 ### **<a name="generos">Genêro</a>**
 |  |  |
