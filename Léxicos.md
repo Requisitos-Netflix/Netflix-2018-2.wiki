@@ -95,7 +95,7 @@
 ### **<a name="download">Faz *Download*</a>**
 |  |  |
 -|-
-**Sinônimos**|Baixar vídeo, baixado.
+**Sinônimos**|Baixar vídeo, baixado, realiza *download*, fazer *download*.
 **Noção**|Tecnologia que permite ao [usuário](#usuario) armazenar o vídeo disponível na plataforma Netflix em seu dispositivo de forma a poder reproduzí-lo mais tarde, quando não possuir conexão com a internet.<br/>
 **Impacto**|O [usuário](#usuario) faz o *download* do [Filme](#filme)/[série](#serie)/documentário para assistir quando lhe convém;<br/>O [Títulos](#titulo) baixado pelo [usuário](#usuario) fica armazenado no dispositivo por um período de tempo limitado;
 
@@ -138,7 +138,7 @@
 ### **<a name="minha_lista">Minha Lista</a>**
 |  |  |
 -|-
-**Sinônimos**| Lista
+**Sinônimos**| Lista, sua lista
 **Noção**|Lista de [Filmes](#filme) ou [séries](#série) que o [usuário](#usuario) separou para assistir depois.<br/>
 **Impacto**| O [usuário](#usuario) pode escolher os [Filmes](#filme) e [séries](#série) que se encontram no [catálogo](#catalogo) e adicioná-los à uma lista, para localizá-los mais facilmente e assistir depois.
 
