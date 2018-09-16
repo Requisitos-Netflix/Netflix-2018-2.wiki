@@ -8,6 +8,7 @@
 |15/09/2018|   0.4    |  Adição do cenário criar e selecionar um perfil no netflix |  Guilherme Aguiar|
 |15/09/2018|   0.5    |  Adição do cenário de editar perfil no netflix |  Guilherme Aguiar|
 |16/09/2018|   0.6    |  Adição do cenário de cancelar conta no netflix |  Djorkaeff Pereira|
+|17/09/2018|   0.7    |  Linkando palavras do cenário ao dicionário de Léxicos |  Djorkaeff Pereira|
 
 
 # Sumário
