@@ -85,7 +85,7 @@
 
 **Título**| Cancelar conta|  
 -|-
-**Objetivo**| Usuário quer cancelar sua conta no netflix.
+**Objetivo**| Usuário deseja cancelar sua conta no netflix.
 **Ator(es)**| Usuário, Netflix.
 **Recursos**| Dispositivo que possibilite a utilização da plataforma web ou mobile.
 **Pré-condições**| Acesso à internet, acesso ao Netflix, estar logado e possuir um perfil na conta.
