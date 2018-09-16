@@ -61,10 +61,10 @@
 - L24 - [Plataforma Web](#web)
 - L25 - [Plataforma Mobile](#mobile)
 - L26 - [Pacote de Assinatura](#pacote)
-- L27 - [Menu "mais"](#menu_"mais")
+- L27 - [Menu "mais"](#Menu_mais)
 - L28 - [Seção kids](#Secao_kids)
 - L29 - [Historico de reprodução](#Historico_de_reproducao)
-- L30 - [O que foi assistido](#O_que_foi_assitdo)
+- L30 - [O que foi assistido](#O_que_foi_assistido)
 - L31 - [Controle dos pais](#controle_dos_pais)
 
 
@@ -264,7 +264,7 @@
 **Noção**| Determina o nível de utilização dos recursos da plataforma pelo usuário.
 **Impacto**| Uma experiencia mais ou menos completa na utlização dos serviços, de acordo com o Pacote adiquirido.
 
-### **<a name="Menu_"mais"">Menu "mais" </a>**
+### **<a name="Menu_mais">Menu "mais" </a>**
 |  |  |
 -|-
 **Sinônimos**|  menu "sanduiche" </br>
@@ -286,14 +286,14 @@
 **Noção**| controle parental 
 **Impacto**| lista com  historico de streaming.
 
-### **<a name="O_que_foi_assistido ">O que foi assistido </a>**
+### **<a name="O_que_foi_assistido">O que foi assistido </a>**
 |  |  |
 -|-
 **Sinônimos**| seção da listagem de historico</br>
 **Noção**| controle 
 **Impacto**| seção com  historico de streaming.
 
-### **<a name="controle_dos_pais ">controle dos pais </a>**
+### **<a name="controle_dos_pais">controle dos pais </a>**
 |  |  |
 -|-
 **Sinônimos**| seção destinada a restrição de conteúdo</br>
