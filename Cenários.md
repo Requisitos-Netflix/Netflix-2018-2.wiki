@@ -24,7 +24,8 @@
 |16/09/2018|   2.0    |  adicionando cenário para qualidade de streaming mobile |  Ezequiel De Oliveira|
 |16/09/2018|   2.1    |  adicionando cenário para qualidade de seção kids |  Ezequiel De Oliveira|
 |16/09/2018|   2.2    |  adicionando cenário de historico de reprodução|  Ezequiel De Oliveira|
-|16/09/2018|   2.3    |  adicionando cenário de controle dos pais|  Ezequiel De Oliveira|
+|16/09/2018|   2.3    |  Adicionando cenário de Alterar senha|  Vitor Leal|
+|16/09/2018|   2.4   |  adicionando cenário de controle dos pais|  Ezequiel De Oliveira|
 
 # Sumário
 ----------------
