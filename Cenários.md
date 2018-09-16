@@ -7,6 +7,7 @@
 |15/09/2018|   0.3    |  Adição do cenário de login no netflix |  Guilherme Aguiar|
 |15/09/2018|   0.4    |  Adição do cenário criar e selecionar um perfil no netflix |  Guilherme Aguiar|
 |15/09/2018|   0.5    |  Adição do cenário de editar perfil no netflix |  Guilherme Aguiar|
+|16/09/2018|   0.6    |  Adição do cenário de cancelar conta no netflix |  Djorkaeff Pereira|
 
 
 # Sumário
@@ -80,3 +81,14 @@
 **Pré-condições**| Acesso à internet, acesso ao Netflix, estar logado e possuir um perfil na conta.
 **Pós-condições**| Usuário edita o perfil  com ẽxito.
 **Episódios**| Usuário acessa o Netflix.<br/>Usuário clica em "Gerenciar Perfis".<br/>Usuário clica em um avatar de um perfil existente.<br/>Usuário é redirecionado à página de editar perfil.<br/>Usuário pode alterar o avatar.<br/>Usuário pode alterar o nome de usuário.<br/>Usuário pode acionar a opção de perfil infantil.<br/>Usuário pode alterar o idioma.<br/> Usuário pode alterar o escopo de séries e filmes permitidos.<br/>Usuário pode excluir o perfil.
+---
+
+**Título**| Cancelar conta|  
+-|-
+**Objetivo**| Usuário quer cancelar sua conta no netflix.
+**Ator(es)**| Usuário, Netflix.
+**Recursos**| Dispositivo que possibilite a utilização da plataforma web ou mobile.
+**Pré-condições**| Acesso à internet, acesso ao Netflix, estar logado e possuir um perfil na conta.
+**Pós-condições**| A conta do usuário será cancelada.
+**Episódios**| Usuário acessa o Netflix.<br/>Usuário acessa as configurações da conta.<br/>Usuário seleciona a opção de 'Cancelar Conta'.<br/>Usuário confirma o cancelamento.
+---
