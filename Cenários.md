@@ -16,6 +16,7 @@
 |16/09/2018|   1.2    |  Linkando palavras do cenário ao dicionário de Léxicos |  Djorkaeff Pereira|
 |16/09/2018|   1.3    |  Adição de cenário |  Djorkaeff Pereira|
 |16/09/2018|   1.4    |  Linkando palavras do cenário ao dicionário de Léxicos |  Djorkaeff Pereira|
+|16/09/2018|   1.5    |  Linkando palavras do cenário ao dicionário de Léxicos |  Guilherme Aguiar|
 
 # Sumário
 ----------------
@@ -38,56 +39,56 @@
 
 ### **<a name="usuario"></a>**
 
-**Título**| Cadastrar conta no Netflix|  
+**Título**| Cadastrar [Conta](https://github.com/Requisitos-Netflix/Netflix-2018-2/wiki/L%C3%A9xicos#conta) no Netflix|  
 -|-
-**Objetivo**| Descrever o processo realizado por um não usuário do Netflix, que quer se cadastrar no sistema.
-**Ator(es)**| Não usuário, Netflix.
+**Objetivo**| Descrever o processo realizado por um não [Usuário](https://github.com/Requisitos-Netflix/Netflix-2018-2/wiki/L%C3%A9xicos#usuario) do Netflix, que quer se cadastrar no sistema.
+**Ator(es)**| Não [Usuário](https://github.com/Requisitos-Netflix/Netflix-2018-2/wiki/L%C3%A9xicos#usuario), Netflix.
 **Recursos**| Dispositivo que possibilite a utilização da plataforma web ou mobile.
-**Pré-condições**| Acesso à internet, acesso ao Netflix e não pode ter o email já vinculado à uma conta do Netflix.
-**Pós-condições**| A conta do não usuário é cadastrada e ele se torna um usuário do Netflix.
-**Episódios**| Não usuário clica no botão "Assista um mês grátis".<br/> Não usuário escolhe um plano.<br/>Não usuário se cadastra com email e senha.<br/>Não Usuário pode escolher cadastrar-se com o facebook.<br/> Não usuário insere uma forma de pagamento.<br/> Usuário é redirecionado para a página principal.
+**Pré-condições**| Acesso à internet, acesso ao Netflix e não pode ter o email já vinculado à uma [Conta](https://github.com/Requisitos-Netflix/Netflix-2018-2/wiki/L%C3%A9xicos#conta) do Netflix.
+**Pós-condições**| A [Conta](https://github.com/Requisitos-Netflix/Netflix-2018-2/wiki/L%C3%A9xicos#conta) do não [Usuário](https://github.com/Requisitos-Netflix/Netflix-2018-2/wiki/L%C3%A9xicos#usuario) é cadastrada e ele se torna um [Usuário](https://github.com/Requisitos-Netflix/Netflix-2018-2/wiki/L%C3%A9xicos#usuario) do Netflix.
+**Episódios**| Não [Usuário](https://github.com/Requisitos-Netflix/Netflix-2018-2/wiki/L%C3%A9xicos#usuario) clica no botão "Assista um mês grátis".<br/> Não [Usuário](https://github.com/Requisitos-Netflix/Netflix-2018-2/wiki/L%C3%A9xicos#usuario) escolhe um plano.<br/>Não [Usuário](https://github.com/Requisitos-Netflix/Netflix-2018-2/wiki/L%C3%A9xicos#usuario) se cadastra com email e senha.<br/>Não [Usuário](https://github.com/Requisitos-Netflix/Netflix-2018-2/wiki/L%C3%A9xicos#usuario) pode escolher cadastrar-se com o facebook.<br/> Não [Usuário](https://github.com/Requisitos-Netflix/Netflix-2018-2/wiki/L%C3%A9xicos#usuario) insere uma forma de pagamento.<br/> [Usuário](https://github.com/Requisitos-Netflix/Netflix-2018-2/wiki/L%C3%A9xicos#usuario) é redirecionado para a página principal.
 
 ---
 
 **Título**| Fazer login no Netflix|  
 -|-
-**Objetivo**| Descrever o processo realizado por um usuário do Netflix, que quer fazer login no sistema.
-**Ator(es)**| Usuário, Netflix.
+**Objetivo**| Descrever o processo realizado por um [Usuário](https://github.com/Requisitos-Netflix/Netflix-2018-2/wiki/L%C3%A9xicos#usuario) do Netflix, que quer fazer login no sistema.
+**Ator(es)**| [Usuário](https://github.com/Requisitos-Netflix/Netflix-2018-2/wiki/L%C3%A9xicos#usuario), Netflix.
 **Recursos**| Dispositivo que possibilite a utilização da plataforma web ou mobile.
 **Pré-condições**| Acesso à internet, acesso ao Netflix e estar cadastrado.
-**Pós-condições**| Usuário logado no sistema.
-**Episódios**| Usuário entra na tela de login.<br/>Usuário possui opção de se logar com a conta do facebook caso durante o cadastro tenha solicitado fazer um link entre uma aplicação e outra e se conecta diretamente ao clicar no botão "Conectar-se com o facebook"<br/> Usuário insere email e senha usados durante o cadastro.<br/>Usuário é redirecionado para a página principal do Netflix, onde ele tem acesso a todas as funcionalidades dos usuários cadastrados.
+**Pós-condições**| [Usuário](https://github.com/Requisitos-Netflix/Netflix-2018-2/wiki/L%C3%A9xicos#usuario) logado no sistema.
+**Episódios**| [Usuário](https://github.com/Requisitos-Netflix/Netflix-2018-2/wiki/L%C3%A9xicos#usuario) entra na tela de login.<br/>[Usuário](https://github.com/Requisitos-Netflix/Netflix-2018-2/wiki/L%C3%A9xicos#usuario) possui opção de se logar com a conta do facebook caso durante o cadastro tenha solicitado fazer um link entre uma aplicação e outra e se conecta diretamente ao clicar no botão "Conectar-se com o facebook"<br/> [Usuário](https://github.com/Requisitos-Netflix/Netflix-2018-2/wiki/L%C3%A9xicos#usuario) insere email e senha usados durante o cadastro.<br/>[Usuário](https://github.com/Requisitos-Netflix/Netflix-2018-2/wiki/L%C3%A9xicos#usuario) é redirecionado para a página principal do Netflix, onde ele tem acesso a todas as funcionalidades dos usuários cadastrados.
 
 ---
 
-**Título**| Criar um perfil|  
+**Título**| Criar um [Perfil](https://github.com/Requisitos-Netflix/Netflix-2018-2/wiki/L%C3%A9xicos#perfil)|  
 -|-
-**Objetivo**| Descrever o processo realizado por um usuário do Netflix, que quer criar um perfil.
-**Ator(es)**| Usuário, Netflix.
+**Objetivo**| Descrever o processo realizado por um usuário do Netflix, que quer criar um [Perfil](https://github.com/Requisitos-Netflix/Netflix-2018-2/wiki/L%C3%A9xicos#perfil).
+**Ator(es)**| [Usuário](https://github.com/Requisitos-Netflix/Netflix-2018-2/wiki/L%C3%A9xicos#usuario), Netflix.
 **Recursos**| Dispositivo que possibilite a utilização da plataforma web ou mobile.
-**Pré-condições**| Acesso à internet, acesso ao Netflix, estar logado no Netflix e haver no máximo 5 perfis já cadastrados na conta.
-**Pós-condições**| Usuário com perfil criado com êxito.
-**Episódios**| Usuário acessa o Netflix.<br/>Usuário clica em "Gerenciar Perfis".<br/>Usuário insere um nome e clica em continuar.<br/> Usuário é redirecionado à página principal do novo perfil criado.
+**Pré-condições**| Acesso à internet, acesso ao Netflix, estar logado no Netflix e haver no máximo 5 [Perfis](https://github.com/Requisitos-Netflix/Netflix-2018-2/wiki/L%C3%A9xicos#perfil) já cadastrados na [Conta](https://github.com/Requisitos-Netflix/Netflix-2018-2/wiki/L%C3%A9xicos#conta).
+**Pós-condições**| [Usuário](https://github.com/Requisitos-Netflix/Netflix-2018-2/wiki/L%C3%A9xicos#usuario) com [Perfil](https://github.com/Requisitos-Netflix/Netflix-2018-2/wiki/L%C3%A9xicos#perfil) criado com êxito.
+**Episódios**| [Usuário](https://github.com/Requisitos-Netflix/Netflix-2018-2/wiki/L%C3%A9xicos#usuario) acessa o Netflix.<br/>[Usuário](https://github.com/Requisitos-Netflix/Netflix-2018-2/wiki/L%C3%A9xicos#usuario) clica em "Gerenciar [Perfis](https://github.com/Requisitos-Netflix/Netflix-2018-2/wiki/L%C3%A9xicos#perfil)".<br/>[Usuário](https://github.com/Requisitos-Netflix/Netflix-2018-2/wiki/L%C3%A9xicos#usuario) insere um nome e clica em continuar.<br/> [Usuário](https://github.com/Requisitos-Netflix/Netflix-2018-2/wiki/L%C3%A9xicos#usuario) é redirecionado à página principal do novo [Perfil](https://github.com/Requisitos-Netflix/Netflix-2018-2/wiki/L%C3%A9xicos#perfil) criado.
 ---
 
-**Título**| Selecionar perfil|  
+**Título**| Selecionar [Perfil](https://github.com/Requisitos-Netflix/Netflix-2018-2/wiki/L%C3%A9xicos#perfil)|  
 -|-
-**Objetivo**| Descrever o processo realizado por um usuário do Netflix, que quer escolher o perfil que vão ser usado na sessão.
-**Ator(es)**| Usuário, Netflix.
+**Objetivo**| Descrever o processo realizado por um [Usuário](https://github.com/Requisitos-Netflix/Netflix-2018-2/wiki/L%C3%A9xicos#usuario) do Netflix, que quer escolher o [Perfil](https://github.com/Requisitos-Netflix/Netflix-2018-2/wiki/L%C3%A9xicos#perfil) que vão ser usado na sessão.
+**Ator(es)**| [Usuário](https://github.com/Requisitos-Netflix/Netflix-2018-2/wiki/L%C3%A9xicos#usuario), Netflix.
 **Recursos**| Dispositivo que possibilite a utilização da plataforma web ou mobile.
-**Pré-condições**| Acesso à internet, acesso ao Netflix, estar logado e possuir um perfil na conta.
-**Pós-condições**| Usuário usando o perfil escolhido.
-**Episódios**| Usuário acessa o Netflix.<br/>Usuário escolhe o perfil a ser utilizado.<br/>Usuário é redirecionado a página principal do perfil escolhido.
+**Pré-condições**| Acesso à internet, acesso ao Netflix, estar logado e possuir um [Perfil](https://github.com/Requisitos-Netflix/Netflix-2018-2/wiki/L%C3%A9xicos#perfil) na [Conta](https://github.com/Requisitos-Netflix/Netflix-2018-2/wiki/L%C3%A9xicos#conta).
+**Pós-condições**| [Usuário](https://github.com/Requisitos-Netflix/Netflix-2018-2/wiki/L%C3%A9xicos#usuario) usando o [Perfil](https://github.com/Requisitos-Netflix/Netflix-2018-2/wiki/L%C3%A9xicos#perfil) escolhido.
+**Episódios**| [Usuário](https://github.com/Requisitos-Netflix/Netflix-2018-2/wiki/L%C3%A9xicos#usuario) acessa o Netflix.<br/>[Usuário](https://github.com/Requisitos-Netflix/Netflix-2018-2/wiki/L%C3%A9xicos#usuario) escolhe o perfil a ser utilizado.<br/>[Usuário](https://github.com/Requisitos-Netflix/Netflix-2018-2/wiki/L%C3%A9xicos#usuario) é redirecionado a página principal do perfil escolhido.
 ---
 
-**Título**| Editar perfil|  
+**Título**| Editar [Perfil](https://github.com/Requisitos-Netflix/Netflix-2018-2/wiki/L%C3%A9xicos#perfil)|  
 -|-
-**Objetivo**| Descrever o processo realizado por um usuário do Netflix, que quer editar um perfil no netflix.
-**Ator(es)**| Usuário, Netflix.
+**Objetivo**| Descrever o processo realizado por um usuário do Netflix, que quer editar um [Perfil](https://github.com/Requisitos-Netflix/Netflix-2018-2/wiki/L%C3%A9xicos#perfil) no netflix.
+**Ator(es)**| [Usuário](https://github.com/Requisitos-Netflix/Netflix-2018-2/wiki/L%C3%A9xicos#usuario), Netflix.
 **Recursos**| Dispositivo que possibilite a utilização da plataforma web ou mobile.
-**Pré-condições**| Acesso à internet, acesso ao Netflix, estar logado e possuir um perfil na conta.
-**Pós-condições**| Usuário edita o perfil  com ẽxito.
-**Episódios**| Usuário acessa o Netflix.<br/>Usuário clica em "Gerenciar Perfis".<br/>Usuário clica em um avatar de um perfil existente.<br/>Usuário é redirecionado à página de editar perfil.<br/>Usuário pode alterar o avatar.<br/>Usuário pode alterar o nome de usuário.<br/>Usuário pode acionar a opção de perfil infantil.<br/>Usuário pode alterar o idioma.<br/> Usuário pode alterar o escopo de séries e filmes permitidos.<br/>Usuário pode excluir o perfil.
+**Pré-condições**| Acesso à internet, acesso ao Netflix, estar logado e possuir um [Perfil](https://github.com/Requisitos-Netflix/Netflix-2018-2/wiki/L%C3%A9xicos#perfil) na [Conta](https://github.com/Requisitos-Netflix/Netflix-2018-2/wiki/L%C3%A9xicos#conta).
+**Pós-condições**| [Usuário](https://github.com/Requisitos-Netflix/Netflix-2018-2/wiki/L%C3%A9xicos#usuario) edita o [Perfil](https://github.com/Requisitos-Netflix/Netflix-2018-2/wiki/L%C3%A9xicos#perfil)  com ẽxito.
+**Episódios**| [Usuário](https://github.com/Requisitos-Netflix/Netflix-2018-2/wiki/L%C3%A9xicos#usuario) acessa o Netflix.<br/>[Usuário](https://github.com/Requisitos-Netflix/Netflix-2018-2/wiki/L%C3%A9xicos#usuario) clica em "Gerenciar [Perfis](https://github.com/Requisitos-Netflix/Netflix-2018-2/wiki/L%C3%A9xicos#perfil)".<br/>[Usuário](https://github.com/Requisitos-Netflix/Netflix-2018-2/wiki/L%C3%A9xicos#usuario) clica em um avatar de um [Perfil](https://github.com/Requisitos-Netflix/Netflix-2018-2/wiki/L%C3%A9xicos#perfil) existente.<br/>[Usuário](https://github.com/Requisitos-Netflix/Netflix-2018-2/wiki/L%C3%A9xicos#usuario) é redirecionado à página de editar [Perfil](https://github.com/Requisitos-Netflix/Netflix-2018-2/wiki/L%C3%A9xicos#perfil).<br/>[Usuário](https://github.com/Requisitos-Netflix/Netflix-2018-2/wiki/L%C3%A9xicos#usuario) pode alterar o avatar.<br/>[Usuário](https://github.com/Requisitos-Netflix/Netflix-2018-2/wiki/L%C3%A9xicos#usuario) pode alterar o nome de usuário.<br/>[Usuário](https://github.com/Requisitos-Netflix/Netflix-2018-2/wiki/L%C3%A9xicos#usuario) pode acionar a opção de [Perfil](https://github.com/Requisitos-Netflix/Netflix-2018-2/wiki/L%C3%A9xicos#perfil) infantil.<br/>[Usuário](https://github.com/Requisitos-Netflix/Netflix-2018-2/wiki/L%C3%A9xicos#usuario) pode alterar o idioma.<br/> [Usuário](https://github.com/Requisitos-Netflix/Netflix-2018-2/wiki/L%C3%A9xicos#usuario) pode alterar o escopo de [séries](https://github.com/Requisitos-Netflix/Netflix-2018-2/wiki/L%C3%A9xicos#serie) e [filmes](https://github.com/Requisitos-Netflix/Netflix-2018-2/wiki/L%C3%A9xicos#filme) permitidos.<br/>[Usuário](https://github.com/Requisitos-Netflix/Netflix-2018-2/wiki/L%C3%A9xicos#usuario) pode excluir o [Perfil](https://github.com/Requisitos-Netflix/Netflix-2018-2/wiki/L%C3%A9xicos#perfil).
 ---
 
 **Título**| Cancelar conta|  
