@@ -28,6 +28,7 @@
 |16/09/2018|   2.4   |  adicionando cenário de controle dos pais|  Ezequiel De Oliveira|
 |16/09/2018|   2.5   |  Adição dos cénarios de Alterar senha e Solicitar séries e filmes |  Gabriel Carvalho |
 |16/09/2018|   2.6   |  linkando com lexico|  Ezequiel De Oliveira|
+|16/09/2018|   2.7   |  Adicionando cenário: Renovar de assinatura|  Bruno Rodrigues|
 
 # Sumário
 ----------------
@@ -300,4 +301,23 @@
 **Pós-condições**| [Usuário](https://github.com/Requisitos-Netflix/Netflix-2018-2/wiki/L%C3%A9xicos#usuario) será notificado caso o conteúdo seja adicionado. |
 **Episódios**|[Usuário](https://github.com/Requisitos-Netflix/Netflix-2018-2/wiki/L%C3%A9xicos#usuario) acessa o Netflix.<br/> [Usuário](https://github.com/Requisitos-Netflix/Netflix-2018-2/wiki/L%C3%A9xicos#usuario) entra no seu [Perfil](https://github.com/Requisitos-Netflix/Netflix-2018-2/wiki/L%C3%A9xicos#perfil) <br/>[Usuário](https://github.com/Requisitos-Netflix/Netflix-2018-2/wiki/L%C3%A9xicos#usuario) acessa a opção "Centro de ajuda".<br/>[Usuário](https://github.com/Requisitos-Netflix/Netflix-2018-2/wiki/L%C3%A9xicos#usuario) clica em "Solicitação de séries de TV ou filmes" .<br/>[Usuário](https://github.com/Requisitos-Netflix/Netflix-2018-2/wiki/L%C3%A9xicos#usuario) insere o título da série ou filme.<br/>[Usuário](https://github.com/Requisitos-Netflix/Netflix-2018-2/wiki/L%C3%A9xicos#usuario) clica em "Enviar sugestão".
 ---
+
+**Título**| Renovar assinatura |  
+-|-
+**Objetivo**| Renovar assinatura para pode continuar utilizando o serviço
+**Ator(es)**| [Usuário.](https://github.com/Requisitos-Netflix/Netflix-2018-2/wiki/L%C3%A9xicos#usuario)
+**Recursos**| Dispositivo que possibilite a utilização da plataforma web ou mobile, cartão de crédito
+**Pré-condições**| Cartão de crédito válido, dispositivo que tenha Netflix instalado
+**Pós-condições**| [Usuário](https://github.com/Requisitos-Netflix/Netflix-2018-2/wiki/L%C3%A9xicos#usuario) poderá continuar utilizando o serviço |
+**Episódios**|###Renovação automática:<br>
+[Usuário](https://github.com/Requisitos-Netflix/Netflix-2018-2/wiki/L%C3%A9xicos#usuario) salva método de pagamento válido<br>
+É descontado do usuário o preço da assinatura automaticamente no tempo estipulado<br>
+Usuário pode continuar utilizando o serviço<br>
+###Renovação manual:<br>
+[Usuário](https://github.com/Requisitos-Netflix/Netflix-2018-2/wiki/L%C3%A9xicos#usuario) informa método de pagamento válido<br>
+É descontado do usuário o preço da assinatura<br>
+Usuário pode continuar utilizando o serviço<br>
+---
+
+
 
