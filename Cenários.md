@@ -54,7 +54,7 @@
 - C015 - [Excluir download do video](#excluirdownload)
 - C016 - [Classificar titulo](#classificartitulo)
 - C017 - [Alterar qualidade no player na plataforma web](#alterarqualidade)
-- C018 - [Alterar qualidade no player na plataforma web](#alterarqualidadem)
+- C018 - [Alterar qualidade no player na plataforma mobile](#alterarqualidadem)
 - C019 - [Compartilhar titulo](#compartilhart)
 - C020 - [Acessar sessão kids](#akids)
 - C021 - [Historico de reprodução do perfil](#hist)
