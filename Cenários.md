@@ -19,7 +19,7 @@
 |16/09/2018|   1.5    |  Linkando palavras do cenário ao dicionário de Léxicos |  Guilherme Aguiar|
 |16/09/2018|   1.6    |  Adição dos cénarios de Excluir Perfil e Excluir Download |  Vitor Leal|
 |16/09/2018|   1.7    |  Adição do cénario de Classificar título |  Vitor Leal|
-16/09/2018|   1.8    |  adicionando cenário para qualidade de streaming |  Ezequiel De Oliveira|
+|16/09/2018|   1.8    |  adicionando cenário para qualidade de streaming |  Ezequiel De Oliveira|
 |16/09/2018|   1.9    |  Adição do cénario de Compartilhar título |  Vitor Leal|
 |16/09/2018|   2.0    |  adicionando cenário para qualidade de streaming mobile |  Ezequiel De Oliveira|
 |16/09/2018|   2.1    |  adicionando cenário para qualidade de seção kids |  Ezequiel De Oliveira|
@@ -30,6 +30,7 @@
 |16/09/2018|   2.6   |  linkando com lexico|  Ezequiel De Oliveira|
 |16/09/2018|   2.7   |  Adicionando cenário: Renovar assinatura|  Bruno Rodrigues|
 |17/09/2018|   2.8   |  Adicionando indice dos cenarios|  Felipe Campos|
+|17/09/2018|   2.9   |  Adicionando cenário de Streaming com Chrome Cast|  Guilherme Antonio|
 
 # Sumário
 ----------------
@@ -63,7 +64,7 @@
 - C024 - [Alterar email](#email)
 - C025 - [Solicitar séries e filmes](#solicit)
 - C026 - [Renovar assinatura](#renovaras)
-
+- C027 - [Assistir video por ChromeCast](#chormecast)
 ## 1. <a name="1"> Introdução</a>
 
 ### 1.1 <a name="1_1">Finalidade</a>
@@ -321,8 +322,8 @@
 
 **Título**| Solicitar séries e filmes |  
 -|-
-**Objetivo**| Solicitar adição de conteúdo ao catálogo da Netflix. 
-**Ator(es)**| [Usuário.](https://github.com/Requisitos-Netflix/Netflix-2018-2/wiki/L%C3%A9xicos#usuario)
+**Objetivo**| Solicitar adição de conteúdo ao catálogo da Netflix.
+**Ator(es)**| [Usuário.](https://github.com/Requisitos-Netflix/Netflix-2018-2/wiki/L%C3%A9xicos#usuario), Netflix
 **Recursos**| Dispositivo que possibilite a utilização da plataforma web ou mobile.
 **Pré-condições**| Acesso à internet, acesso ao Netflix e estar logado na [Conta](https://github.com/Requisitos-Netflix/Netflix-2018-2/wiki/L%C3%A9xicos#conta).
 **Pós-condições**| [Usuário](https://github.com/Requisitos-Netflix/Netflix-2018-2/wiki/L%C3%A9xicos#usuario) será notificado caso o conteúdo seja adicionado. |
@@ -339,5 +340,12 @@
 **Episódios**|Renovação automática:<br/>[Usuário](https://github.com/Requisitos-Netflix/Netflix-2018-2/wiki/L%C3%A9xicos#usuario) salva método de pagamento válido<br/>É descontado do [Usuário.](https://github.com/Requisitos-Netflix/Netflix-2018-2/wiki/L%C3%A9xicos#usuario) o preço da assinatura automaticamente no tempo estipulado<br>[Usuário.](https://github.com/Requisitos-Netflix/Netflix-2018-2/wiki/L%C3%A9xicos#usuario) pode continuar utilizando o serviço<br/>Renovação manual:<br/>[Usuário](https://github.com/Requisitos-Netflix/Netflix-2018-2/wiki/L%C3%A9xicos#usuario) informa método de pagamento válido<br/>É descontado do [Usuário.](https://github.com/Requisitos-Netflix/Netflix-2018-2/wiki/L%C3%A9xicos#usuario) o preço da assinatura<br/>[Usuário.](https://github.com/Requisitos-Netflix/Netflix-2018-2/wiki/L%C3%A9xicos#usuario) pode continuar utilizando o serviço<br/>
 ---
 
-
-
+**Título**| Assistir video no Chrome Cast |  
+-|-
+**Objetivo**| Assistir video por streaming através transmitindo para o Chrome Cast
+**Ator(es)**| [Usuário.](https://github.com/Requisitos-Netflix/Netflix-2018-2/wiki/L%C3%A9xicos#usuario)
+**Recursos**| Dispositivo que possibilite a utilização da plataforma web ou mobile, Chrome Cast
+**Pré-condições**| Dispositivo que tenha Netflix instalado,  Chrome Cast conectado ao mesmo Wifi do dispositivo
+**Pós-condições**| [Usuário](https://github.com/Requisitos-Netflix/Netflix-2018-2/wiki/L%C3%A9xicos#usuario) poderá assistir streaming na tv através do chrome Cast
+**Episódios**| [Usuário](https://github.com/Requisitos-Netflix/Netflix-2018-2/wiki/L%C3%A9xicos#usuario) seleciona um video streaming para assistir <br>Se um Chrome Cast estiver disponivel, aparecerá a opção de conectar na tela de streaming<br/>[Usuário](https://github.com/Requisitos-Netflix/Netflix-2018-2/wiki/L%C3%A9xicos#usuario) Seleciona a opção de assistir via Chorme Cast<br/> [Usuário.](https://github.com/Requisitos-Netflix/Netflix-2018-2/wiki/L%C3%A9xicos#usuario) Seleciona Chrome Cast desejado<br/>[Usuário.](https://github.com/Requisitos-Netflix/Netflix-2018-2/wiki/L%C3%A9xicos#usuario) Assite via Chrome Cast<br/>
+---
