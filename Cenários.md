@@ -28,7 +28,7 @@
 |16/09/2018|   2.4   |  adicionando cenário de controle dos pais|  Ezequiel De Oliveira|
 |16/09/2018|   2.5   |  Adição dos cénarios de Alterar senha e Solicitar séries e filmes |  Gabriel Carvalho |
 |16/09/2018|   2.6   |  linkando com lexico|  Ezequiel De Oliveira|
-|16/09/2018|   2.7   |  Adicionando cenário: Renovar de assinatura|  Bruno Rodrigues|
+|16/09/2018|   2.7   |  Adicionando cenário: Renovar assinatura|  Bruno Rodrigues|
 
 # Sumário
 ----------------
@@ -309,14 +309,14 @@
 **Recursos**| Dispositivo que possibilite a utilização da plataforma web ou mobile, cartão de crédito
 **Pré-condições**| Cartão de crédito válido, dispositivo que tenha Netflix instalado
 **Pós-condições**| [Usuário](https://github.com/Requisitos-Netflix/Netflix-2018-2/wiki/L%C3%A9xicos#usuario) poderá continuar utilizando o serviço |
-**Episódios**|###Renovação automática:<br>
-[Usuário](https://github.com/Requisitos-Netflix/Netflix-2018-2/wiki/L%C3%A9xicos#usuario) salva método de pagamento válido<br>
+**Episódios**|Renovação automática:<br/>
+[Usuário](https://github.com/Requisitos-Netflix/Netflix-2018-2/wiki/L%C3%A9xicos#usuario) salva método de pagamento válido<br/>
 É descontado do usuário o preço da assinatura automaticamente no tempo estipulado<br>
-Usuário pode continuar utilizando o serviço<br>
-###Renovação manual:<br>
-[Usuário](https://github.com/Requisitos-Netflix/Netflix-2018-2/wiki/L%C3%A9xicos#usuario) informa método de pagamento válido<br>
-É descontado do usuário o preço da assinatura<br>
-Usuário pode continuar utilizando o serviço<br>
+Usuário pode continuar utilizando o serviço<br/>
+Renovação manual:<br/>
+[Usuário](https://github.com/Requisitos-Netflix/Netflix-2018-2/wiki/L%C3%A9xicos#usuario) informa método de pagamento válido<br/>
+É descontado do usuário o preço da assinatura<br/>
+Usuário pode continuar utilizando o serviço<br/>
 ---
 
 
