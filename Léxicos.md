@@ -12,7 +12,7 @@
 |16/09/2018|   0.8    | Atualizando impacto de léxicos | Djorkaeff Alexandre|
 |16/09/2018|   0.9    | Adicionando léxicos de Plataforma Web, Plataforma Mobile e Pacote de Assinatura | Felipe Campos|
 |16/09/2018|   1.0    | Adicionando léxicos de menu sanduiche, seção kids,historico, controle dos pais | Felipe Campos|
-|16/09/2018|   1.0    | Adicionando léxicos: Sistema de recomendação, Continuação programada, lista de reprodução | Bruno Rodrigues|
+|16/09/2018|   1.0    | Adicionando léxicos: Sistema de recomendação, Continuação programada, Renovação automática | Bruno Rodrigues|
 
 # Sumário
 ----------------
@@ -69,7 +69,7 @@
 - L31 - [Controle dos pais](#controle_dos_pais)
 - L32 - [Sistema de Recomendação](#sistema_de_recomendacao)
 - L33 - [Reprodução Continuada](#reprodução_continuada)
-- L34 - [Listas de reprodução](#lista_reproducao)
+- L34 - [Renovação Automática](#renovacao_automatica)
 
 
 
@@ -318,9 +318,9 @@
 **Noção**| Retomar conteúdo de onde parou
 **Impacto**| O usuário não tem que se preocupar em decorar o episódio em que parou ou até mesmo o exato momento do filme onde foi interrompido
 
-### **<a name="lista_reproducao">Lita de Reprodução</a>**
+### **<a name="renovacao_automatica">Renovação automática</a>**
 |  |  |
 -|-
-**Sinônimos**| Favoritos</br>
-**Noção**| Conteúdo salvo pelo usuário
-**Impacto**| Conteúdo salvo pelo usuário para que ele não tenha que procurá-lo novamente, já estará salvo em um lista separada para retomar ou reassistir.
+**Sinônimos**| Pagamento automático</br>
+**Noção**| Renovação da assinatura feita de maneira automática
+**Impacto**| Ao se salvar um método de pagamento, este é salvo para que o usuário não tenha que reinformar o método toda vez em que é necessário o pagamento
