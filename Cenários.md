@@ -29,13 +29,40 @@
 |16/09/2018|   2.5   |  Adição dos cénarios de Alterar senha e Solicitar séries e filmes |  Gabriel Carvalho |
 |16/09/2018|   2.6   |  linkando com lexico|  Ezequiel De Oliveira|
 |16/09/2018|   2.7   |  Adicionando cenário: Renovar assinatura|  Bruno Rodrigues|
+|17/09/2018|   2.8   |  Adicionando indice dos cenarios|  Felipe Campos|
 
 # Sumário
 ----------------
- 1. [Introdução](#1)
-    * 1.1 [Finalidade](#1_1)
-    * 1.2 [Escopo](#1_2)
+1. [Introdução](#1)
+ - 1.1 [Finalidade](#1_1)
+ - 1.2 [Escopo](#1_2)
 2. [Cenários](#2)
+- C001 - [Cadastrar Conta no Netflix](#cadastrar)
+- C002 - [Fazer Login no Netflix](#login)
+- C003 - [Criar um Perfil](#perfil)
+- C004 - [Selecionar Perfil](#sperfil)
+- C005 - [Editar Perfil](#eperfil)
+- C006 - [Cancelar Conta](#cancelar)
+- C007 - [Assistir video por streaming](#assistir)
+- C008 - [Fazer download do video](#download)
+- C009 - [Criar 'minha lista'](#minhalista)
+- C010 - [Pesquisar titulo por nome](#perquisartitulo)
+- C011 - [Alterar dublagem do streaming](#dub)
+- C012 - [Alterar legenda do streaming](#leg)
+- C013 - [Alterar pacote de assinatura](#assinatura)
+- C014 - [Excluir perfil](#excluir)
+- C015 - [Excluir download do video](#excluirdownload)
+- C016 - [Classificar titulo](#classificartitulo)
+- C017 - [Alterar qualidade no player na plataforma web](#alterarqualidade)
+- C018 - [Alterar qualidade no player na plataforma web](#alterarqualidadem)
+- C019 - [Compartilhar titulo](#compartilhart)
+- C020 - [Acessar sessão kids](#akids)
+- C021 - [Historico de reprodução do perfil](#hist)
+- C022 - [Mudar senha](#msenha)
+- C023 - [Inicio de controle dos pais](#controlep)
+- C024 - [Alterar email](#email)
+- C025 - [Solicitar séries e filmes](#solicit)
+- C026 - [Renovar assinatura](#renovaras)
 
 ## 1. <a name="1"> Introdução</a>
 
