@@ -12,6 +12,7 @@
 |16/09/2018|   0.8    | Atualizando impacto de léxicos | Djorkaeff Alexandre|
 |16/09/2018|   0.9    | Adicionando léxicos de Plataforma Web, Plataforma Mobile e Pacote de Assinatura | Felipe Campos|
 |16/09/2018|   1.0    | Adicionando léxicos de menu sanduiche, seção kids,historico, controle dos pais | Felipe Campos|
+|16/09/2018|   1.0    | Adicionando léxicos: Sistema de recomendação, Continuação programada, lista de reprodução | Bruno Rodrigues|
 
 # Sumário
 ----------------
@@ -66,6 +67,9 @@
 - L29 - [Historico de reprodução](#Historico_de_reproducao)
 - L30 - [O que foi assistido](#O_que_foi_assistido)
 - L31 - [Controle dos pais](#controle_dos_pais)
+- L32 - [Sistema de Recomendação](#sistema_de_recomendacao)
+- L33 - [Reprodução Continuada](#reprodução_continuada)
+- L34 - [Listas de reprodução](#lista_reproducao)
 
 
 
@@ -299,3 +303,24 @@
 **Sinônimos**| seção destinada a restrição de conteúdo</br>
 **Noção**| controle parental
 **Impacto**| controle de conteúdo visto.
+
+### **<a name="sistema_de_recomendacao">Sistema de Recomendação</a>**
+|  |  |
+-|-
+**Sinônimos**| Conteúdos relativos</br>
+**Noção**| Sistema que sugere aos usuários novo conteúdo
+**Impacto**| Satisfação do usuário ao identificar novo conteúdo que lhe agrada
+
+### **<a name="reprodução_continuada">Reprodução Continuada</a>**
+|  |  |
+-|-
+**Sinônimos**| Retomada de conteúdo</br>
+**Noção**| Retomar conteúdo de onde parou
+**Impacto**| O usuário não tem que se preocupar em decorar o episódio em que parou ou até mesmo o exato momento do filme onde foi interrompido
+
+### **<a name="lista_reproducao">Lita de Reprodução</a>**
+|  |  |
+-|-
+**Sinônimos**| Favoritos</br>
+**Noção**| Conteúdo salvo pelo usuário
+**Impacto**| Conteúdo salvo pelo usuário para que ele não tenha que procurá-lo novamente, já estará salvo em um lista separada para retomar ou reassistir.
