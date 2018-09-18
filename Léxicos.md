@@ -323,4 +323,4 @@
 -|-
 **Sinônimos**| Pagamento automático</br>
 **Noção**| Renovação da assinatura feita de maneira automática
-**Impacto**| Salvar método de pagamento para que o usuário não tenha que reinformar o método toda vez em que é necessário o pagamento
+**Impacto**| Salvar método de pagamento para que o [usuário](#usuario) não tenha que reinformar o método toda vez em que é necessário o pagamento
