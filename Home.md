@@ -10,7 +10,7 @@ Wiki da matéria <b>Requisitos de Software</b> da Universidade de Brasília - Fa
 |Gabriela Guedes|16/0121612|[@gabibguedes](https://github.com/gabibguedes)|gabrielabguedes@gmail.com|
 |Guilherme Deusdará||[gdeusdara](https://github.com/gdeusdara)|guibanci@gmail.com|
 |Vitor Leal|16/0148375|[vitorl-s](https://github.com/vitorl-s)|vitinho2201@gmail.com|
-|Bruno Rodrigues||[@BRZangado](https://github.com/BRZangado)|bruesmanbruesman@hotmail.com|
+|Bruno Rodrigues|16/0114934|[@BRZangado](https://github.com/BRZangado)|bruesmanbruesman@hotmail.com|
 |Ezequiel de Oliveira||[@EzequielDeOliveira](https://github.com/EzequielDeOliveira)|ezequiel1de1oliveira@gmail.com|
 |Djorkaeff Alexandre||[@djorkaeffalexandre](https://github.com/djorkaeffalexandre)|djorkaeff7@icloud.com|
 |Guilherme Siqueira|16/0007763| [@guilhermesiqueira](https://github.com/guilhermesiqueira)|guilhersiqueira@gmail.com|
