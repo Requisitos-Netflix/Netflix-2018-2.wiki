@@ -12,7 +12,8 @@
 |16/09/2018|   0.8    | Atualizando impacto de léxicos | Djorkaeff Alexandre|
 |16/09/2018|   0.9    | Adicionando léxicos de Plataforma Web, Plataforma Mobile e Pacote de Assinatura | Felipe Campos|
 |16/09/2018|   1.0    | Adicionando léxicos de menu sanduiche, seção kids,historico, controle dos pais | Felipe Campos|
-|16/09/2018|   1.0    | Adicionando léxicos: Sistema de recomendação, Continuação programada, Renovação automática | Bruno Rodrigues|
+|16/09/2018|   1.1    | Adicionando léxicos: Sistema de recomendação, Continuação programada, Renovação automática | Bruno Rodrigues|
+|16/09/2018|   1.2    | Linkando léxicos | Bruno Rodrigues|
 
 # Sumário
 ----------------
@@ -307,20 +308,20 @@
 ### **<a name="sistema_de_recomendacao">Sistema de Recomendação</a>**
 |  |  |
 -|-
-**Sinônimos**| Conteúdos relativos</br>
-**Noção**| Sistema que sugere aos usuários novo conteúdo
-**Impacto**| Satisfação do usuário ao identificar novo conteúdo que lhe agrada
+**Sinônimos**| [Conteúdo](#streaming) relativos</br>
+**Noção**| Sistema que sugere aos [usuários](#usuario) novo conteúdo
+**Impacto**| Satisfação do [usuário](#usuario) ao identificar novo [Conteúdo](#streaming) que lhe agrada
 
 ### **<a name="reprodução_continuada">Reprodução Continuada</a>**
 |  |  |
 -|-
-**Sinônimos**| Retomada de conteúdo</br>
-**Noção**| Retomar conteúdo de onde parou
-**Impacto**| O usuário não tem que se preocupar em decorar o episódio em que parou ou até mesmo o exato momento do filme onde foi interrompido
+**Sinônimos**| Retomada de [conteúdo](#streaming)</br>
+**Noção**| Retomar [conteúdo](#streaming) de onde parou
+**Impacto**| O [usuário](#usuario) não tem que se preocupar em decorar o episódio da [série](#série) em que parou ou até mesmo o exato momento do [filmes](#filme) onde foi interrompido
 
 ### **<a name="renovacao_automatica">Renovação automática</a>**
 |  |  |
 -|-
 **Sinônimos**| Pagamento automático</br>
-**Noção**| Renovação da assinatura feita de maneira automática
+**Noção**| Renovação da [assinatura](#assinatura) feita de maneira automática
 **Impacto**| Salvar método de pagamento para que o [usuário](#usuario) não tenha que reinformar o método toda vez em que é necessário o pagamento
