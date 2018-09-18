@@ -14,6 +14,7 @@
 |16/09/2018|   1.0    | Adicionando léxicos de menu sanduiche, seção kids,historico, controle dos pais | Felipe Campos|
 |16/09/2018|   1.1    | Adicionando léxicos: Sistema de recomendação, Continuação programada, Renovação automática | Bruno Rodrigues|
 |16/09/2018|   1.2    | Linkando léxicos | Bruno Rodrigues|
+|18/09/2018|   1.3    | Arrumando Léxicos já feitos | Gabriela Guedes|
 
 # Sumário
 ----------------
@@ -204,19 +205,19 @@
 **Noção**| Uma gravação de longa ou curta metragem.
 **Impacto**| [Conteúdo](#conteudo) para agradar ou distrair.
 
-### **<a name="generos">Genêro</a>**
+### **<a name="generos">Gênero</a>**
 |  |  |
 -|-
-**Sinônimos**|  Categoria</br>
-**Noção**| Uma seção de [títulos](#titulo) com algo em comum.
-**Impacto**| Há [filmes](#filme) de vários gêneros.
+**Sinônimos**|  Categoria, Gêneros</br>
+**Noção**| Uma seção de [títulos](#titulo) com algo em comum;<br>Uma categoria de [filmes](#filme) ou [séries](#série) de um assunto específico.
+**Impacto**| Há [filmes](#filme) e [séries](#série) de vários gêneros;<br>O [catálogo](#catalogo) é dividido em gêneros;<br>Existe um gênero específico para [produções originais](#producoes_originais).
 
 ### **<a name="novidade">Novidades</a>**
 |  |  |
 -|-
 **Sinônimos**|  [Conteúdos](#conteudo) novos</br>
-**Noção**| Uma seção de [títulos](#titulo) novos na netflix.
-**Impacto**| Confira as novidades que entraram para o [catalogo](#catalogo).
+**Noção**| Uma seção de [títulos](#titulo) novos na Netflix;<br>[Filmes](#filme) e [séries](#série) novos adicionados no [catálogo](#catalogo).
+**Impacto**| Ver as novidades que entraram para o [catalogo](#catalogo)<br>Os [usuários](#usuario) podem ver as novidades pela [plataforma web](#web) ou [mobile](#mobile);<br>O [usuário](#usuario) pode assistir as novidades por [_streaming_](#streaming).
 
 ### **<a name="conteudo">Conteúdo</a>**
 |  |  |
