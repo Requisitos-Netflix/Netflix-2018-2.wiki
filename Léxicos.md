@@ -41,7 +41,7 @@
 - L03 - [Perfil](#perfil)
 - L04 - [Perfil Infantil](#perfil_infantil)
 - L05 - [*Streaming*](#streaming)
-- L06 - [Faz *Download*](#download)
+- L06 - [*Download*](#download)
 - L07 - [Série](#série)
 - L08 - [Catálogo](#catalogo)
 - L09 - [Conteúdo Personalizado](#conteudo_personalizado)
