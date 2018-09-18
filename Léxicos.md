@@ -71,6 +71,7 @@
 - L32 - [Sistema de Recomendação](#sistema_de_recomendacao)
 - L33 - [Reprodução Continuada](#reprodução_continuada)
 - L34 - [Renovação Automática](#renovacao_automatica)
+- L35 - [Audiodescrição](#Audiodescrição)
 
 
 
@@ -172,8 +173,8 @@
 ### **<a name="gerenciar_perfis">Gerenciar Perfis</a>**
 |  |  |
 -|-
-**Noção**| Alternar entre os [perfis](#perfil) criados.
-**Impacto**| O [usuário](#usuario) pode alternar entre os [perfis](#perfil) criados na [conta](#conta).
+**Noção**| Alternar entre os [perfis](#perfil) criados em uma mesma conta.
+**Impacto**| O [usuário](#usuario) pode alternar entre os [perfis](#perfil) criados na [conta](#conta), para usufruir das personalizações de perfil oferecidas pela plataforma.
 
 ### **<a name="pin">PIN</a>**
 |  |  |
@@ -251,16 +252,16 @@
 ### **<a name="web">Plataforma Web</a>**
 |  |  |
 -|-
-**Sinônimos**|  Plataforma para Computador </br>
-**Noção**| Plataforma desenvolvida para ser utilizada com total usabilidade em um navegador desktop.
-**Impacto**| Uma experiencia otimizada em um dispositivo não portátil.
+**Sinônimos**|  Plataforma para Computador, Plataforma Desktop </br>
+**Noção**| Plataforma desenvolvida com focada em um despositivo que possua um navegador web, para ser utilizada com perfeita usabilidade em um desktop.
+**Impacto**| Uma experiencia otimizada em um dispositivo não portátil, garantindo assim um maior aproveitamento da experiencia proporcionada pelo software, melhorando a experiencia do usuário especificamente em um computador ou notebook.
 
 ### **<a name="mobile">Plataforma Mobile</a>**
 |  |  |
 -|-
-**Sinônimos**|  Plataforma para Celular </br>
+**Sinônimos**|  Plataforma para Celular, Aplicativo </br>
 **Noção**| Plataforma desenvolvida para ser utilizada com total usabilidade em um dispositivo portatil, como o celular.
-**Impacto**| Uma experiencia otimizada em um dispositivo portátil.
+**Impacto**| Uma experiencia otimizada em um dispositivo portátil, garantindo uma utilização completa do software em um dispositivo móvel, como celular ou tablet, melhorando assim a experiencia do usuário.
 
 ### **<a name="pacote">Pacote de Assinatura </a>**
 |  |  |
@@ -289,7 +290,7 @@
 -|-
 **Sinônimos**| listagem de contéudos assistidos pelo perfil</br>
 **Noção**| controle parental 
-**Impacto**| lista com  historico de streaming.
+**Impacto**| lista com historico de streaming, oferece ao usuário uma rápida.
 
 ### **<a name="O_que_foi_assistido">O que foi assistido </a>**
 |  |  |
@@ -325,3 +326,10 @@
 **Sinônimos**| Pagamento automático</br>
 **Noção**| Renovação da [assinatura](#assinatura) feita de maneira automática
 **Impacto**| Salvar método de pagamento para que o [usuário](#usuario) não tenha que reinformar o método toda vez em que é necessário o pagamento
+
+### **<a name="Audiodescrição">Audiodescrição</a>**
+|  |  |
+-|-
+**Sinônimos**| Descrição por audio</br>
+**Noção**| Audiodescrição é uma faixa narrativa adicional para deficientes visuais consumidores de meios de comunicação visual.
+**Impacto**| Gerar o consumo dos meios de [Filmes](#filme), [Séries](#serie), sendo eles [Produções Originais](producoes_originais) ou não, por pessoas que possuem deficiencia visual parcial ou completa.

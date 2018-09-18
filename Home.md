@@ -8,10 +8,10 @@ Wiki da matéria <b>Requisitos de Software</b> da Universidade de Brasília - Fa
 |Guilherme Aguiar|16/0123119|[@Guilherme-Aguiar](https://github.com/Guilherme-Aguiar)|gui9627oli@gmail.com|
 |Felipe Campos|16/0119553|[@fepas](https://github.com/fepas) |fepas.unb@gmail.com|
 |Gabriela Guedes|16/0121612|[@gabibguedes](https://github.com/gabibguedes)|gabrielabguedes@gmail.com|
-|Guilherme Deusdará||[gdeusdara](https://github.com/gdeusdara)|guibanci@gmail.com|
+|Guilherme Deusdará|16/0122996|[gdeusdara](https://github.com/gdeusdara)|guibanci@gmail.com|
 |Vitor Leal|16/0148375|[vitorl-s](https://github.com/vitorl-s)|vitinho2201@gmail.com|
 |Bruno Rodrigues|16/0114934|[@BRZangado](https://github.com/BRZangado)|bruesmanbruesman@hotmail.com|
-|Ezequiel de Oliveira||[@EzequielDeOliveira](https://github.com/EzequielDeOliveira)|ezequiel1de1oliveira@gmail.com|
+|Ezequiel de Oliveira|16/0119316|[@EzequielDeOliveira](https://github.com/EzequielDeOliveira)|ezequiel1de1oliveira@gmail.com|
 |Djorkaeff Alexandre||[@djorkaeffalexandre](https://github.com/djorkaeffalexandre)|djorkaeff7@icloud.com|
 |Guilherme Siqueira|16/0007763| [@guilhermesiqueira](https://github.com/guilhermesiqueira)|guilhersiqueira@gmail.com|
 | Gabriel Carvalho|16/0120918 | [@GabrielOak](https://github.com/GabrielOak)|gabriel315df@gmail.com|
