@@ -112,7 +112,7 @@
 **Noção**|Tecnologia que permite ao [usuário](#usuario) reproduzir o vídeo disponível na plataforma Netflix de forma instântanea via rede.<br/>
 **Impacto**|O [usuário](#usuario) assiste um [Filme](#filme)/[série](#serie)/documentário via *streaming*;<br/>O [usuário](#usuario) tem a opção de assistir o conteúdo do Netflix via *streaming* ou fazer o [*download*](#download) do vídeo;
 
-### **<a name="download">Faz *Download*</a>**
+### **<a name="download">*Download*</a>**
 |  |  |
 -|-
 **Sinônimos**|Baixar vídeo, baixado, realiza *download*, fazer *download*.
@@ -298,7 +298,7 @@
 **Noção**| controle 
 **Impacto**| seção com  historico de streaming.
 
-### **<a name="controle_dos_pais">controle dos pais </a>**
+### **<a name="controle_dos_pais">Controle dos pais </a>**
 |  |  |
 -|-
 **Sinônimos**| seção destinada a restrição de conteúdo</br>
