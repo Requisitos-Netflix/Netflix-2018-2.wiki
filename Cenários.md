@@ -31,6 +31,7 @@
 |16/09/2018|   2.7   |  Adicionando cenário: Renovar assinatura|  Bruno Rodrigues|
 |17/09/2018|   2.8   |  Adicionando indice dos cenarios|  Felipe Campos|
 |17/09/2018|   2.9   |  Adicionando cenário de Streaming com Chrome Cast|  Guilherme Antonio|
+|17/09/2018|   2.9.1   | Linkando com Léxicos | Bruno Rodrigues |
 
 # Sumário
 ----------------
@@ -332,12 +333,12 @@
 
 **Título**| Renovar assinatura |  
 -|-
-**Objetivo**| Renovar assinatura para pode continuar utilizando o serviço
+**Objetivo**| Renovar [assinatura.](https://github.com/Requisitos-Netflix/Netflix-2018-2/wiki/L%C3%A9xicos#assinatura) para pode continuar utilizando o serviço
 **Ator(es)**| [Usuário.](https://github.com/Requisitos-Netflix/Netflix-2018-2/wiki/L%C3%A9xicos#usuario)
 **Recursos**| Dispositivo que possibilite a utilização da plataforma web ou mobile, cartão de crédito
 **Pré-condições**| Cartão de crédito válido, dispositivo que tenha Netflix instalado
 **Pós-condições**| [Usuário](https://github.com/Requisitos-Netflix/Netflix-2018-2/wiki/L%C3%A9xicos#usuario) poderá continuar utilizando o serviço |
-**Episódios**|Renovação automática:<br/>[Usuário](https://github.com/Requisitos-Netflix/Netflix-2018-2/wiki/L%C3%A9xicos#usuario) salva método de pagamento válido<br/>É descontado do [Usuário.](https://github.com/Requisitos-Netflix/Netflix-2018-2/wiki/L%C3%A9xicos#usuario) o preço da assinatura automaticamente no tempo estipulado<br>[Usuário.](https://github.com/Requisitos-Netflix/Netflix-2018-2/wiki/L%C3%A9xicos#usuario) pode continuar utilizando o serviço<br/>Renovação manual:<br/>[Usuário](https://github.com/Requisitos-Netflix/Netflix-2018-2/wiki/L%C3%A9xicos#usuario) informa método de pagamento válido<br/>É descontado do [Usuário.](https://github.com/Requisitos-Netflix/Netflix-2018-2/wiki/L%C3%A9xicos#usuario) o preço da assinatura<br/>[Usuário.](https://github.com/Requisitos-Netflix/Netflix-2018-2/wiki/L%C3%A9xicos#usuario) pode continuar utilizando o serviço<br/>
+**Episódios**|Renovação automática:<br/>[Usuário](https://github.com/Requisitos-Netflix/Netflix-2018-2/wiki/L%C3%A9xicos#usuario) salva método de pagamento válido<br/>É descontado do [Usuário.](https://github.com/Requisitos-Netflix/Netflix-2018-2/wiki/L%C3%A9xicos#usuario) o preço da [assinatura.](https://github.com/Requisitos-Netflix/Netflix-2018-2/wiki/L%C3%A9xicos#assinatura) automaticamente no tempo estipulado<br>[Usuário.](https://github.com/Requisitos-Netflix/Netflix-2018-2/wiki/L%C3%A9xicos#usuario) pode continuar utilizando o serviço<br/>Renovação manual:<br/>[Usuário](https://github.com/Requisitos-Netflix/Netflix-2018-2/wiki/L%C3%A9xicos#usuario) informa método de pagamento válido<br/>É descontado do [Usuário.](https://github.com/Requisitos-Netflix/Netflix-2018-2/wiki/L%C3%A9xicos#usuario) o preço da [assinatura.](https://github.com/Requisitos-Netflix/Netflix-2018-2/wiki/L%C3%A9xicos#assinatura)<br/>[Usuário.](https://github.com/Requisitos-Netflix/Netflix-2018-2/wiki/L%C3%A9xicos#usuario) pode continuar utilizando o serviço<br/>
 ---
 
 **Título**| Assistir video no Chrome Cast |  
