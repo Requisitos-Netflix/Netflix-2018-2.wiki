@@ -336,3 +336,11 @@
 **Sinônimos**| Descrição por audio</br>
 **Noção**| Audiodescrição é uma faixa narrativa adicional para deficientes visuais consumidores de meios de comunicação visual.
 **Impacto**| Gerar o consumo dos meios de [Filmes](#filme), [Séries](#serie), sendo eles [Produções Originais](producoes_originais) ou não, por pessoas que possuem deficiencia visual parcial ou completa.
+
+### **<a name="player">Player de Video</a>**
+|  |  |
+-|-
+**Sinônimos**| Reprodutor de Video</br>
+**Noção**| Reproduz o conteudo existente de [Filmes](#filme) e [Séries](#serie) nas Plataformas [web](#web) e [mobile](#mobile).
+**Impacto**| Possibilita ao [usuário](#usuario) assistir aos [conteudos](#conteudo) existentes no [catalogo](#catalogo) Netflix.
+
