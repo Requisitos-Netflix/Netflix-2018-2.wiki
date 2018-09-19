@@ -95,6 +95,9 @@
 - L45 - [Netflix](#netflix)
 - L46 - [Documentário](#documentario)
 - L47 - [Episódio](#episodio)
+- L48 - [Sinopse](#sinopse)
+- L49 - [Elenco](#elenco)
+- L50 - [Pesquisar](#barrapesquisa)
 
 
 ### **<a name="usuario">Usuário</a>**
