@@ -18,6 +18,8 @@
 |18/09/2018|   1.4    | Corrigindo e Adicionando Léxicos | Felipe Campos|
 |18/09/2018|   1.5    | Corrigindo Léxicos  | Gabriela Guedes|
 |18/09/2018|   1.6    | Adicionando Léxicos  | Guilherme Aguiar|
+|16/09/2018|   1.7    | Adicionando léxicos: Tela Cheia, Populares na Netflix, Em alta, Lançamentos, Sugestões | Guilherme Antonio |
+
 
 # Sumário
 ----------------
@@ -79,6 +81,13 @@
 - L36 - [Audiodescrição](#Audiodescrição)
 - L37 - [Cobrança](#cobranca)
 - L38 - [Cartão pré-pago](#cartaoprepago)
+- L39 - [Populares na Netflix](#populares)
+- L40 - [Tela Cheia](#telacheia)
+- L41 - [Em Alta](#alta)
+- L42 - [Lançamentos](#lancamentos)
+- L43 - [Sugestões](#sugestoes)
+
+
 
 
 
@@ -103,7 +112,7 @@
 |  |  |
 -|-
 **Sinônimos**|Perfis
-**Noção**|Onde o usuário acessa painel com [catálogo](#catalogo) de [Filmes](#filme), [séries](#serie) do Netflix <br/>Ocorre quando há a necessidade de separação de [conteúdo personalizado](#conteudo_personalizado) a um usuário da [conta](#conta)<br/>
+**Noção**|Onde o [Usuário](#usuario) acessa painel com [catálogo](#catalogo) de [Filmes](#filme), [séries](#serie) do Netflix <br/>Ocorre quando há a necessidade de separação de [conteúdo personalizado](#conteudo_personalizado) a um [Usuário](#usuario) da [conta](#conta)<br/>
 **Impacto**|O [usuário](#usuario) pode criar um perfil do tipo [perfil infantil](#perfil_infantil);<br/>O [usuário](#usuario) pode criar até 5 perfis, podendo alternar entre perfil padrão e [perfil infantil](#perfil_infantil);<br/>O [usuário](#usuario) pode modificar/excluir qualquer perfil vinculado à [conta](#conta)
 
 ### **<a name="perfil_infantil">Perfil Infantil</a>**
@@ -361,3 +370,45 @@
 **Sinônimos**| Dinheiro, Crédito</br>
 **Noção**| É possível comprar um cartão pré-pago Netflix em diversas lojas e usá-los para fazer a [cobrança](#cobranca) de uma [conta](#conta) Netflix nova ou já existente.
 **Impacto**| O valor da mensalidade será deduzido do saldo do cartão pré-pago, conforme o [plano](#pacote) escolhido.
+
+### **<a name="populares">Populares na Netflix</a>**
+
+|  |  |
+-|-
+**Sinônimos**|admirados, adorados, amados, queridos, estimados.
+**Noção**|[*streamings*](#streaming) mais assistindos em geral;<br/>[Filmes](#filme), [séries](#serie) e documentários que estão fazendo mais sucesso entre os assinantes<br/>[Filmes](#filme), [séries](#serie) e documentários mais bem votados<br>Uma Categoria no [catálogo](#catalogo)
+**Impacto**|O [usuário](#usuario) pode ver [Filmes](#filme), [séries](#serie) e documentários que o publico em geral se agrada<br/>Mais uma Categoria útil no  [catalogo](#catalogo) para achar bons filmes <br>O [usuário](#usuario) visualiza os [*streamings*](#streaming) [populares](#populares) na pagina inicial
+<br>Pode diminuir tempo de navegação do [Usuário](#usuario)
+
+
+### **<a name="alta">Em alta</a>**
+
+|  |  |
+-|-
+**Sinônimos**|destacado, muitas visualizações
+**Noção**|tem como base nos [Filmes](#filme), [séries](#serie) e documentários  que estão repercutindo recentemente;<br/>Normalmente possui os [Lançamentos](#lancamentos) mais visualizados <br>Uma Categoria no [catálogo](#catalogo)
+**Impacto**|O [usuário](#usuario) pode ver [Filmes](#filme), [séries](#serie) e documentários que publico em geral tem visto ultimamente<br/>[usuário](#usuario) encontra facilmente as recomendações de amigos e familiares<br>Mais uma Categoria útil no  [catalogo](#catalogo) para achar bons filmes;<br/>O [usuário](#usuario) visualiza os [*streamings*](#streaming) [Em Alta](#alta) na pagina inicial; <br>Pode diminuir tempo de navegação do [Usuário](#usuario)
+
+### **<a name="telacheia">Tela Cheia</a>**
+
+|  |  |
+-|-
+**Sinônimos**|*fullscreen*
+**Noção**|A opção Tela cheia ativa e desativa a exibição da janela do [*streaming*](#streaming) em toda a extensão da tela<br/>Pode ser ativada ou desativada pelo atalho na barra de opções ou com 2 clicks na tela.
+**Impacto**| Quando o [Usuário](#usuario) ativa o modo tela cheia, a barra de menu fica escondida enquando o ponteiro do *mouse* estiver parado.<br>O [Usuário](#usuario) Consegue visualizar [Filmes](#filme), [séries](#serie) e documentários sem distrações na tela
+
+### **<a name="lancamentos">Lançamentos</a>**
+
+|  |  |
+-|-
+**Sinônimos**|estreias, novos, [Novidades](#novidade)
+**Noção**| [Filmes](#filme), [séries](#serie) e documentários recentemente adicionados ao Netflix<br>Uma Categoria no [catálogo](#catalogo).
+**Impacto**|O [Usuário](#usuario) pode visalizar novos [*streaming*](#streaming) na página inicial<br/>Pode diminuir tempo de navegação do [Usuário](#usuario)
+
+### **<a name="sugestoes">Sugestões</a>**
+
+|  |  |
+-|-
+**Sinônimos**|propostas, recomendações, orientações, conselhos
+**Noção**|listas de [*streaming*](#streaming) de acordo com os padrões de consumo de um [Usuário](#usuario) específico<br/>Lista feita a partir dos [*streaming*](#streaming) já assistidos<br/>Uma Categoria no [catálogo](#catalogo)
+**Impacto**|a pagina inicial de cada [Usuário](#usuario) se torna extremamente personalizada.<br/> O [Usuário](#usuario) possui mais chances de encontrar [Filmes](#filme), [séries](#serie) e documentários desejados<br>Pode diminuir tempo de navegação do [Usuário](#usuario)
