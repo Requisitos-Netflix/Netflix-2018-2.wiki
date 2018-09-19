@@ -21,6 +21,7 @@
 |16/09/2018|   1.7    | Adicionando léxicos: Tela Cheia, Populares na Netflix, Em alta, Lançamentos, Sugestões | Guilherme Antonio |
 |18/09/2018|   1.8    | Adicionando Léxicos  | Ezequiel de oliveira|
 |18/09/2018|   1.9    | Adicionando Léxico  | Vitor Leal|
+|19/09/2018|   2.0    | Adicionando Léxico de netflix  | Ezequiel de oliveira|
 
 # Sumário
 ----------------
@@ -88,6 +89,7 @@
 - L42 - [Sugestões](#sugestoes)
 - L43 - [Login](#login)
 - L44 - [Trailer](#trailer)
+- L45 - [Netflix](#netflix)
 
 
 
@@ -425,3 +427,10 @@
 **Sinônimos**| Prévia, trailers</br>
 **Noção**| Ação de se visualizar pequenos pedaços de [filmes](#filme), [séries](#serie) e documentários disponíveis no [catálogo](#catalogo). Útil principalmente para [títulos](#titulo) que são [lançamentos](#lancamentos)
 **Impacto**| [Usuario](#usuario) terá acesso ao resumo do que será visto no [título](#titulo) desejado.
+
+### **<a name="netflix">Netflix</a>**
+|  |  |
+-|-
+**Sinônimos**| [filmes](#filme), [trailer](#trailer),[séries](#série) </br>
+**Noção**| [Netflix](#netflix) é uma provedora global de [filmes](#filme) e [séries](#série) de televisão via [streaming](#streaming) ou [download](#download), atualmente com mais de 100 milhões de [assinantes](#assinante). Fundada em 1997 nos Estados Unidos, a empresa surgiu como um serviço de entrega de DVD pelo correio, atualmente disponivel para [web](#web) e [mobile](#mobile).
+**Impacto**| grande quantidade de [filmes](#filme) e [séries](#série) populares e até [conteudo original produzido pela própria netflix](#producao_original), disponiveis via [streaming](#streaming) e [download](#download) para [usuarios](#usuario) que possuem [conta](#conta) e sao [assinantes](#assinante) do serviço
