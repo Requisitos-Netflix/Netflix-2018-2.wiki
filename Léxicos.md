@@ -19,7 +19,7 @@
 |18/09/2018|   1.5    | Corrigindo Léxicos  | Gabriela Guedes|
 |18/09/2018|   1.6    | Adicionando Léxicos  | Guilherme Aguiar|
 |16/09/2018|   1.7    | Adicionando léxicos: Tela Cheia, Populares na Netflix, Em alta, Lançamentos, Sugestões | Guilherme Antonio |
-
+|18/09/2018|   1.8    | Adicionando Léxicos  | Ezequiel de oliveira|
 
 # Sumário
 ----------------
@@ -86,8 +86,7 @@
 - L41 - [Em Alta](#alta)
 - L42 - [Lançamentos](#lancamentos)
 - L43 - [Sugestões](#sugestoes)
-
-
+- L44 - [Login](#login)
 
 
 
@@ -298,29 +297,29 @@
 |  |  |
 -|-
 **Sinônimos**| seção da netflix destinada a contéudo de crianças </br>
-**Noção**| tipo de acesso a contéudo
-**Impacto**| Contéudo infantil.
+**Noção**| tipo de acesso a contéudo pré determinado para usuários abaixo de certa [faixa etária](#faixa_etaria)
+**Impacto**| Contéudo destinado a crianças com grande variedade porém com contéudo iqualmente destinada a uma [faixa etária](#faixa_etaria).
 
 ### **<a name="Historico_de_reproducao">Historico de reprodução</a>**
 |  |  |
 -|-
 **Sinônimos**| listagem de contéudos assistidos pelo perfil</br>
-**Noção**| controle parental
-**Impacto**| lista com historico de streaming, oferece ao usuário uma rápida.
+**Noção**| controle parental ou simplesmente para informar o [usuário](#usuario) quando ele precisar saber oque viu e não se lembrar
+**Impacto**| lista com historico de [streaming](#streaming), oferece ao [usuário](#usuario) uma rápida.
 
 ### **<a name="O_que_foi_assistido">O que foi assistido </a>**
 |  |  |
 -|-
-**Sinônimos**| seção da listagem de historico</br>
-**Noção**| controle
-**Impacto**| seção com  historico de streaming.
+**Sinônimos**| seção destinada a listagem de historico de reprodução</br>
+**Noção**| controle e informação ao usuário
+**Impacto**| seção com [historico](#Historico_de_reproducao) de [streaming](#streaming).
 
 ### **<a name="controle_dos_pais">Controle dos pais </a>**
 |  |  |
 -|-
-**Sinônimos**| seção destinada a restrição de conteúdo</br>
-**Noção**| controle parental
-**Impacto**| controle de conteúdo visto.
+**Sinônimos**| seção destinada a restrição de conteúdo aos [perfis](#perfil) vinculados a [conta](#conta)</br>
+**Noção**| controle parental de acordo com o uso e administração do [cliente](#cliente)
+**Impacto**| controle de conteúdo liberado de acordo com [faixa etária escolhida](#faixa_etaria).
 
 ### **<a name="sistema_de_recomendacao">Sistema de Recomendação</a>**
 |  |  |
@@ -377,8 +376,7 @@
 -|-
 **Sinônimos**|admirados, adorados, amados, queridos, estimados.
 **Noção**|[*streamings*](#streaming) mais assistindos em geral;<br/>[Filmes](#filme), [séries](#serie) e documentários que estão fazendo mais sucesso entre os assinantes<br/>[Filmes](#filme), [séries](#serie) e documentários mais bem votados<br>Uma Categoria no [catálogo](#catalogo)
-**Impacto**|O [usuário](#usuario) pode ver [Filmes](#filme), [séries](#serie) e documentários que o publico em geral se agrada<br/>Mais uma Categoria útil no  [catalogo](#catalogo) para achar bons filmes <br>O [usuário](#usuario) visualiza os [*streamings*](#streaming) [populares](#populares) na pagina inicial
-<br>Pode diminuir tempo de navegação do [Usuário](#usuario)
+**Impacto**|O [usuário](#usuario) pode ver [Filmes](#filme), [séries](#serie) e documentários que o publico em geral se agrada<br/>Mais uma Categoria útil no  [catalogo](#catalogo) para achar bons filmes <br>O [usuário](#usuario) visualiza os [*streamings*](#streaming) [populares](#populares) na pagina inicial<br>Pode diminuir tempo de navegação do [Usuário](#usuario)
 
 
 ### **<a name="alta">Em alta</a>**
@@ -412,3 +410,10 @@
 **Sinônimos**|propostas, recomendações, orientações, conselhos
 **Noção**|listas de [*streaming*](#streaming) de acordo com os padrões de consumo de um [Usuário](#usuario) específico<br/>Lista feita a partir dos [*streaming*](#streaming) já assistidos<br/>Uma Categoria no [catálogo](#catalogo)
 **Impacto**|a pagina inicial de cada [Usuário](#usuario) se torna extremamente personalizada.<br/> O [Usuário](#usuario) possui mais chances de encontrar [Filmes](#filme), [séries](#serie) e documentários desejados<br>Pode diminuir tempo de navegação do [Usuário](#usuario)
+
+### **<a name="login">Login</a>**
+|  |  |
+-|-
+**Sinônimos**| Dautenticação, login, Entrar</br>
+**Noção**| ação de se registrar na plataforma netflix para conseguir acessar o contéudo
+**Impacto**| [Usuario](#usuario) terá acesso ao conteudo disponibilizado na plataforma
