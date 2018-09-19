@@ -32,8 +32,9 @@
 |17/09/2018|   2.8   |  Adicionando indice dos cenarios|  Felipe Campos|
 |17/09/2018|   2.9   |  Adicionando cenário de Streaming com Chrome Cast|  Guilherme Antonio|
 |17/09/2018|   2.9.1   | Linkando com Léxicos | Bruno Rodrigues |
-|18/09/2018|   3.0   |  Adicionando cenário de buscar por gênero |  Gabriela Guedes|
-|18/09/2018|   3.1   | Adicionando cenário de Audiodescrição | Felipe Campos |
+|18/09/2018|   3.0   | Corrigindo erros | Vitor Leal |
+|18/09/2018|   3.1   |  Adicionando cenário de buscar por gênero |  Gabriela Guedes|
+|18/09/2018|   3.2   | Adicionando cenário de Audiodescrição | Felipe Campos |
 
 # Sumário
 ----------------
@@ -69,7 +70,7 @@
 - C026 - [Renovar assinatura](#renovaras)
 - C027 - [Assistir video por ChromeCast](#chormecast)
 - C028 - [Buscar por Gênero](#buscar_genero)
-- C028 - [Utilizar a função de Audiodescrição](#audiodesc)
+- C029 - [Utilizar a função de Audiodescrição](#audiodesc)
 ## 1. <a name="1"> Introdução</a>
 
 ### 1.1 <a name="1_1">Finalidade</a>
