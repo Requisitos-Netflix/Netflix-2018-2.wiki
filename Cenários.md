@@ -333,7 +333,7 @@
 **Objetivo**| Restringir contéudo assistido pela conta
 **Ator(es)**| [Usuario](./Léxicos#usuario), [Netflix](./Léxicos#netflix).
 **Recursos**| Dispositivo que possibilite a utilização da plataforma web .
-**Pré-condições**| Acesso à internet, acesso ao [Netflix](./Léxicos#netflix)iki/L%C3%A9xicos#perfil) na [Conta](./Léxicos#conta).
+**Pré-condições**| Acesso à internet, acesso ao [Netflix](./Léxicos#netflix);<br>Estar logado na [Conta](./Léxicos#conta).
 **Pós-condições**| [Usuario](./Léxicos#usuario) responsavel tera um [PIN](./Léxicos#pin) que restringe as contas a assistirem alguns contéudos |
 **Episódios**|o [Usuario](./Léxicos#usuario) acessa o Netflix.<br/> o [Usuario](./Léxicos#usuario) entra em [Conta](./Léxicos#conta) <br/>o [Usuario](./Léxicos#usuario) entra em ["Controle dos pais"](./Léxicos#controle_dos_pais).<br/>o [Usuario](./Léxicos#usuario) digita sua senha .<br/>o [Usuario](./Léxicos#usuario) defini um código [PIN](./Léxicos#pin).<br/>o [Usuario](./Léxicos#usuario) seleciona uma [faixa etária de contéudo a ser restringido](./Léxicos#faixa_etaria) ou na barra de busca digita um contéudo em especifico.
 ---
