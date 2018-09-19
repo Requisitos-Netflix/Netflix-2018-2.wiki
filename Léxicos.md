@@ -15,7 +15,7 @@
 |16/09/2018|   1.1    | Adicionando léxicos: Sistema de recomendação, Continuação programada, Renovação automática | Bruno Rodrigues|
 |16/09/2018|   1.2    | Linkando léxicos | Bruno Rodrigues|
 |18/09/2018|   1.3    | Arrumando Léxicos já feitos | Gabriela Guedes|
-|18/09/2018|   1.4    | Corrigindo e Adicionando Léxicos | Gabriela Guedes|
+|18/09/2018|   1.4    | Corrigindo e Adicionando Léxicos | Felipe Campos|
 
 
 # Sumário
