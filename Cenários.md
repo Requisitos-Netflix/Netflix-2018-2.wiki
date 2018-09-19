@@ -400,7 +400,7 @@
 
 **Título**| <a name='assistir_trailer'>Assistir [Trailer](./Léxicos#trailer) de um [filme](./Léxicos#filme)</a> |  
 -|-
-**Objetivo**| Assistir [trailer](./Léxicos#trailer) de um [filme](./Léxicos#filme) pela plataforma de [streaming](./Léxicos/streaming).
+**Objetivo**| Assistir [trailer](./Léxicos#trailer) de um [filme](./Léxicos#filme) pela plataforma de [streaming](./Léxicos#streaming).
 **Ator(es)**| [Usuário.](./Léxicos#usuario)
 **Recursos**| Dispositivo que possibilite a utilização da plataforma web ou mobile
 **Pré-condições**| Acesso a internet, acesso a Netflix, estar logado na [conta](./Léxicos#conta).
@@ -410,7 +410,7 @@
 
 **Título**| <a name='ver_descricao'>Ver a descrição de um [título](./Léxicos#titulo)</a> |  
 -|-
-**Objetivo**| Ver a descrição de um [filme](./Léxicos#filme) ou [série](./Léxicos#série) pela plataforma de [streaming](./Léxicos/streaming).
+**Objetivo**| Ver a descrição de um [filme](./Léxicos#filme) ou [série](./Léxicos#série) pela plataforma de [streaming](./Léxicos#streaming).
 **Ator(es)**| [Usuário.](./Léxicos#usuario)
 **Recursos**| Dispositivo que possibilite a utilização da plataforma web ou mobile
 **Pré-condições**| Acesso a internet, acesso a Netflix, estar logado na [conta](./Léxicos#conta).
