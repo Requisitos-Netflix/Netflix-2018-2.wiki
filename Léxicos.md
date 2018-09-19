@@ -20,6 +20,7 @@
 |18/09/2018|   1.6    | Adicionando Léxicos  | Guilherme Aguiar|
 |16/09/2018|   1.7    | Adicionando léxicos: Tela Cheia, Populares na Netflix, Em alta, Lançamentos, Sugestões | Guilherme Antonio |
 |18/09/2018|   1.8    | Adicionando Léxicos  | Ezequiel de oliveira|
+|18/09/2018|   1.9    | Adicionando Léxico  | Vitor Leal|
 
 # Sumário
 ----------------
@@ -78,15 +79,15 @@
 - L33 - [Reprodução Continuada](#reprodução_continuada)
 - L34 - [Renovação Automática](#renovacao_automatica)
 - L35 - [Audiodescrição](#Audiodescrição)
-- L36 - [Audiodescrição](#Audiodescrição)
-- L37 - [Cobrança](#cobranca)
-- L38 - [Cartão pré-pago](#cartaoprepago)
-- L39 - [Populares na Netflix](#populares)
-- L40 - [Tela Cheia](#telacheia)
-- L41 - [Em Alta](#alta)
-- L42 - [Lançamentos](#lancamentos)
-- L43 - [Sugestões](#sugestoes)
-- L44 - [Login](#login)
+- L36 - [Cobrança](#cobranca)
+- L37 - [Cartão pré-pago](#cartaoprepago)
+- L38 - [Populares na Netflix](#populares)
+- L39 - [Tela Cheia](#telacheia)
+- L40 - [Em Alta](#alta)
+- L41 - [Lançamentos](#lancamentos)
+- L42 - [Sugestões](#sugestoes)
+- L43 - [Login](#login)
+- L44 - [Trailer](#trailer)
 
 
 
@@ -407,13 +408,20 @@
 
 |  |  |
 -|-
-**Sinônimos**|propostas, recomendações, orientações, conselhos
-**Noção**|listas de [*streaming*](#streaming) de acordo com os padrões de consumo de um [Usuário](#usuario) específico<br/>Lista feita a partir dos [*streaming*](#streaming) já assistidos<br/>Uma Categoria no [catálogo](#catalogo)
-**Impacto**|a pagina inicial de cada [Usuário](#usuario) se torna extremamente personalizada.<br/> O [Usuário](#usuario) possui mais chances de encontrar [Filmes](#filme), [séries](#serie) e documentários desejados<br>Pode diminuir tempo de navegação do [Usuário](#usuario)
+**Sinônimos**|Propostas, recomendações, orientações, conselhos
+**Noção**|Listas de [*streaming*](#streaming) de acordo com os padrões de consumo de um [Usuário](#usuario) específico<br/>Lista feita a partir dos [*streaming*](#streaming) já assistidos<br/>Uma Categoria no [catálogo](#catalogo)
+**Impacto**|A pagina inicial de cada [Usuário](#usuario) se torna extremamente personalizada.<br/> O [Usuário](#usuario) possui mais chances de encontrar [Filmes](#filme), [séries](#serie) e documentários desejados<br>Pode diminuir tempo de navegação do [Usuário](#usuario)
 
 ### **<a name="login">Login</a>**
 |  |  |
 -|-
-**Sinônimos**| Dautenticação, login, Entrar</br>
-**Noção**| ação de se registrar na plataforma netflix para conseguir acessar o contéudo
-**Impacto**| [Usuario](#usuario) terá acesso ao conteudo disponibilizado na plataforma
+**Sinônimos**| Autenticação, login, Entrar</br>
+**Noção**| Ação de se registrar na plataforma netflix para conseguir acessar o contéudo
+**Impacto**| [Usuario](#usuario) terá acesso ao [conteúdo](#conteudo) disponibilizado na plataforma
+
+### **<a name="trailer">Trailer</a>**
+|  |  |
+-|-
+**Sinônimos**| Prévia, trailers</br>
+**Noção**| Ação de se visualizar pequenos pedaços de [filmes](#filme), [séries](#serie) e documentários disponíveis no [catálogo](#catalogo). Útil principalmente para [títulos](#titulo) que são [lançamentos](#lancamentos)
+**Impacto**| [Usuario](#usuario) terá acesso ao resumo do que será visto no [título](#titulo) desejado.
