@@ -160,7 +160,7 @@
 
 **Título**| <a name='assistir'>Assistir vídeo por [*streaming*](https://github.com/Requisitos-Netflix/Netflix-2018-2/wiki/L%C3%A9xicos#streaming)</a>|  
 -|-
-**Objetivo**| Descrever o processo realizado por um [usuário](https://github.com/Requisitos-Netflix/Netflix-2018-2/wiki/L%C3%A9xicos#usuario) do Netflix que deseja assistir determinado [filme](https://github.com/Requisitos-Netflix/Netflix-2018-2/wiki/L%C3%A9xicos#filme), [série](https://github.com/Requisitos-Netflix/Netflix-2018-2/wiki/L%C3%A9xicos#serie) ou documentário.
+**Objetivo**| Descrever o processo realizado por um [usuário](https://github.com/Requisitos-Netflix/Netflix-2018-2/wiki/L%C3%A9xicos#usuario) do Netflix que deseja assistir determinado [filme](https://github.com/Requisitos-Netflix/Netflix-2018-2/wiki/L%C3%A9xicos#filme), [série](https://github.com/Requisitos-Netflix/Netflix-2018-2/wiki/L%C3%A9xicos#serie) ou [documentário](./Léxicos#documentario).
 **Ator(es)**| [Usuário](https://github.com/Requisitos-Netflix/Netflix-2018-2/wiki/L%C3%A9xicos#usuario).
 **Recursos**| Dispositivo que possibilite a utilização da plataforma web ou mobile;
 **Pré-condições**| Acesso à internet, acesso ao Netflix, estar logado, possuir um [perfil](https://github.com/Requisitos-Netflix/Netflix-2018-2/wiki/L%C3%A9xicos#perfil) na [conta](https://github.com/Requisitos-Netflix/Netflix-2018-2/wiki/L%C3%A9xicos#conta).
@@ -170,7 +170,7 @@
 
 **Título**|<a name='download'> [Fazer *download*](https://github.com/Requisitos-Netflix/Netflix-2018-2/wiki/L%C3%A9xicos#download) do vídeo</a>|  
 -|-
-**Objetivo**| Descrever o processo realizado por um [usuário](https://github.com/Requisitos-Netflix/Netflix-2018-2/wiki/L%C3%A9xicos#usuario) do [Netflix](./Léxico#netflix) que deseja [fazer *download*](https://github.com/Requisitos-Netflix/Netflix-2018-2/wiki/L%C3%A9xicos#download) de determinado [filme](https://github.com/Requisitos-Netflix/Netflix-2018-2/wiki/L%C3%A9xicos#filme), [série](https://github.com/Requisitos-Netflix/Netflix-2018-2/wiki/L%C3%A9xicos#serie) ou documentário para assistir quando desejar sem haver a necessidade de ter conexão com a internet.
+**Objetivo**| Descrever o processo realizado por um [usuário](https://github.com/Requisitos-Netflix/Netflix-2018-2/wiki/L%C3%A9xicos#usuario) do [Netflix](./Léxico#netflix) que deseja [fazer *download*](https://github.com/Requisitos-Netflix/Netflix-2018-2/wiki/L%C3%A9xicos#download) de determinado [filme](https://github.com/Requisitos-Netflix/Netflix-2018-2/wiki/L%C3%A9xicos#filme), [série](https://github.com/Requisitos-Netflix/Netflix-2018-2/wiki/L%C3%A9xicos#serie) ou [documentário](./Léxicos#documentario) para assistir quando desejar sem haver a necessidade de ter conexão com a internet.
 **Ator(es)**| [Usuário](https://github.com/Requisitos-Netflix/Netflix-2018-2/wiki/L%C3%A9xicos#usuario).
 **Recursos**| Dispositivo que possibilite a utilização da plataforma web ou mobile;<br/>Espaço de armazenamento no dispositivo suficiente para armazenamento do video.
 **Pré-condições**| Acesso à internet (no momento do [*download*](https://github.com/Requisitos-Netflix/Netflix-2018-2/wiki/L%C3%A9xicos#download)), acesso ao [Netflix](./Léxico#netflix), estar logado, possuir um [perfil](https://github.com/Requisitos-Netflix/Netflix-2018-2/wiki/L%C3%A9xicos#perfil) na [conta](https://github.com/Requisitos-Netflix/Netflix-2018-2/wiki/L%C3%A9xicos#conta) e possuir espaço suficiente de armazenamento no dispositivo para armazenamento do vídeo.
@@ -180,7 +180,7 @@
 
 **Título**| <a name='minhalista'> Criar ['Minha Lista'](https://github.com/Requisitos-Netflix/Netflix-2018-2/wiki/L%C3%A9xicos#minha_lista)</a>|  
 -|-
-**Objetivo**| Descrever o processo realizado por um [usuário](https://github.com/Requisitos-Netflix/Netflix-2018-2/wiki/L%C3%A9xicos#usuario) do [Netflix](./Léxico#netflix) para criar uma lista de [filmes](https://github.com/Requisitos-Netflix/Netflix-2018-2/wiki/L%C3%A9xicos#filme), [séries](https://github.com/Requisitos-Netflix/Netflix-2018-2/wiki/L%C3%A9xicos#serie) ou documentários que deseja assistir posteriormente.
+**Objetivo**| Descrever o processo realizado por um [usuário](https://github.com/Requisitos-Netflix/Netflix-2018-2/wiki/L%C3%A9xicos#usuario) do [Netflix](./Léxico#netflix) para criar uma lista de [filmes](https://github.com/Requisitos-Netflix/Netflix-2018-2/wiki/L%C3%A9xicos#filme), [séries](https://github.com/Requisitos-Netflix/Netflix-2018-2/wiki/L%C3%A9xicos#serie) ou [documentário](./Léxicos#documentario)s que deseja assistir posteriormente.
 **Ator(es)**| [Usuário](https://github.com/Requisitos-Netflix/Netflix-2018-2/wiki/L%C3%A9xicos#usuario).
 **Recursos**| Dispositivo que possibilite a utilização da plataforma web ou mobile;
 **Pré-condições**| Acesso à internet, acesso ao [Netflix](./Léxico#netflix), estar logado, possuir um [perfil](https://github.com/Requisitos-Netflix/Netflix-2018-2/wiki/L%C3%A9xicos#perfil) na [conta](https://github.com/Requisitos-Netflix/Netflix-2018-2/wiki/L%C3%A9xicos#conta).
@@ -240,7 +240,7 @@
 
 **Título**| <a name='excluirdownload'>Excluir [*download*](https://github.com/Requisitos-Netflix/Netflix-2018-2/wiki/L%C3%A9xicos#download) do vídeo</a>|  
 -|-
-**Objetivo**| Descrever o processo realizado por um [usuário](https://github.com/Requisitos-Netflix/Netflix-2018-2/wiki/L%C3%A9xicos#usuario) do [Netflix](./Léxico#netflix) que deseja excluir [*download*](https://github.com/Requisitos-Netflix/Netflix-2018-2/wiki/L%C3%A9xicos#download) de determinado [filme](https://github.com/Requisitos-Netflix/Netflix-2018-2/wiki/L%C3%A9xicos#filme), [série](https://github.com/Requisitos-Netflix/Netflix-2018-2/wiki/L%C3%A9xicos#serie) ou documentário que seu [*download*](https://github.com/Requisitos-Netflix/Netflix-2018-2/wiki/L%C3%A9xicos#download) foi feito anteriormente.
+**Objetivo**| Descrever o processo realizado por um [usuário](https://github.com/Requisitos-Netflix/Netflix-2018-2/wiki/L%C3%A9xicos#usuario) do [Netflix](./Léxico#netflix) que deseja excluir [*download*](https://github.com/Requisitos-Netflix/Netflix-2018-2/wiki/L%C3%A9xicos#download) de determinado [filme](https://github.com/Requisitos-Netflix/Netflix-2018-2/wiki/L%C3%A9xicos#filme), [série](https://github.com/Requisitos-Netflix/Netflix-2018-2/wiki/L%C3%A9xicos#serie) ou [documentário](./Léxicos#documentario) que seu [*download*](https://github.com/Requisitos-Netflix/Netflix-2018-2/wiki/L%C3%A9xicos#download) foi feito anteriormente.
 **Ator(es)**| [Usuário](https://github.com/Requisitos-Netflix/Netflix-2018-2/wiki/L%C3%A9xicos#usuario).
 **Recursos**| Dispositivo que possibilite a utilização da plataforma web ou mobile do Netflix.<br/>
 **Pré-condições**| Acesso à internet (no momento do [login](./Léxicos#login)), acesso ao [Netflix](./Léxico#netflix), estar logado, possuir um [perfil](https://github.com/Requisitos-Netflix/Netflix-2018-2/wiki/L%C3%A9xicos#perfil) na [conta](https://github.com/Requisitos-Netflix/Netflix-2018-2/wiki/L%C3%A9xicos#conta) e ter selecionado um [perfil](https://github.com/Requisitos-Netflix/Netflix-2018-2/wiki/L%C3%A9xicos#perfil).
@@ -250,7 +250,7 @@
 
 **Título**| <a name='classificartitulo'>Classificar título</a>|  
 -|-
-**Objetivo**| Descrever o processo realizado por um [usuário](https://github.com/Requisitos-Netflix/Netflix-2018-2/wiki/L%C3%A9xicos#usuario) do [Netflix](./Léxico#netflix) que deseja avaliar determinado [filme](https://github.com/Requisitos-Netflix/Netflix-2018-2/wiki/L%C3%A9xicos#filme), [série](https://github.com/Requisitos-Netflix/Netflix-2018-2/wiki/L%C3%A9xicos#serie) ou documentário que se encontra no catálogo.
+**Objetivo**| Descrever o processo realizado por um [usuário](https://github.com/Requisitos-Netflix/Netflix-2018-2/wiki/L%C3%A9xicos#usuario) do [Netflix](./Léxico#netflix) que deseja avaliar determinado [filme](https://github.com/Requisitos-Netflix/Netflix-2018-2/wiki/L%C3%A9xicos#filme), [série](https://github.com/Requisitos-Netflix/Netflix-2018-2/wiki/L%C3%A9xicos#serie) ou [documentário](./Léxicos#documentario) que se encontra no catálogo.
 **Ator(es)**| [Usuário](https://github.com/Requisitos-Netflix/Netflix-2018-2/wiki/L%C3%A9xicos#usuario).
 **Recursos**| Dispositivo que possibilite a utilização da plataforma web ou mobile do Netflix.<br/>
 **Pré-condições**| Acesso à internet (no momento do [login](./Léxicos#login)), acesso ao [Netflix](./Léxico#netflix), estar logado, possuir um [perfil](https://github.com/Requisitos-Netflix/Netflix-2018-2/wiki/L%C3%A9xicos#perfil) na [conta](https://github.com/Requisitos-Netflix/Netflix-2018-2/wiki/L%C3%A9xicos#conta) e ter selecionado um [perfil](https://github.com/Requisitos-Netflix/Netflix-2018-2/wiki/L%C3%A9xicos#perfil).
@@ -280,7 +280,7 @@
 
 **Título**| <a name='compartilhart'>Compartilhar título</a>|  
 -|-
-**Objetivo**| Descrever o processo realizado por um [usuário](https://github.com/Requisitos-Netflix/Netflix-2018-2/wiki/L%C3%A9xicos#usuario) do [Netflix](./Léxico#netflix) que deseja compartilhar determinado [filme](https://github.com/Requisitos-Netflix/Netflix-2018-2/wiki/L%C3%A9xicos#filme), [série](https://github.com/Requisitos-Netflix/Netflix-2018-2/wiki/L%C3%A9xicos#serie) ou documentário que se encontra no catálogo.
+**Objetivo**| Descrever o processo realizado por um [usuário](https://github.com/Requisitos-Netflix/Netflix-2018-2/wiki/L%C3%A9xicos#usuario) do [Netflix](./Léxico#netflix) que deseja compartilhar determinado [filme](https://github.com/Requisitos-Netflix/Netflix-2018-2/wiki/L%C3%A9xicos#filme), [série](https://github.com/Requisitos-Netflix/Netflix-2018-2/wiki/L%C3%A9xicos#serie) ou [documentário](./Léxicos#documentario) que se encontra no catálogo.
 **Ator(es)**| [Usuário](https://github.com/Requisitos-Netflix/Netflix-2018-2/wiki/L%C3%A9xicos#usuario).
 **Recursos**| Dispositivo que possibilite a utilização da plataforma mobile do [Netflix](./Léxico#netflix).<br/>
 **Pré-condições**| Acesso à internet (no momento do [login](./Léxicos#login)), acesso ao [Netflix](./Léxico#netflix), estar logado, possuir um [perfil](https://github.com/Requisitos-Netflix/Netflix-2018-2/wiki/L%C3%A9xicos#perfil) na [conta](https://github.com/Requisitos-Netflix/Netflix-2018-2/wiki/L%C3%A9xicos#conta) e ter selecionado um [perfil](https://github.com/Requisitos-Netflix/Netflix-2018-2/wiki/L%C3%A9xicos#perfil).

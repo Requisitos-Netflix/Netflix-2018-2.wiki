@@ -18,10 +18,11 @@
 |18/09/2018|   1.4    | Corrigindo e Adicionando Léxicos | Felipe Campos|
 |18/09/2018|   1.5    | Corrigindo Léxicos  | Gabriela Guedes|
 |18/09/2018|   1.6    | Adicionando Léxicos  | Guilherme Aguiar|
-|16/09/2018|   1.7    | Adicionando léxicos: Tela Cheia, Populares na Netflix, Em alta, Lançamentos, Sugestões | Guilherme Antonio |
+|18/09/2018|   1.7    | Adicionando léxicos: Tela Cheia, Populares na Netflix, Em alta, Lançamentos, Sugestões | Guilherme Antonio |
 |18/09/2018|   1.8    | Adicionando Léxicos  | Ezequiel de oliveira|
 |18/09/2018|   1.9    | Adicionando Léxico  | Vitor Leal|
 |19/09/2018|   2.0    | Adicionando Léxico de netflix  | Ezequiel de oliveira|
+|19/09/2018|   2.1    | Adicionando léxicos| Guilherme Antonio |
 
 # Sumário
 ----------------
@@ -90,6 +91,7 @@
 - L43 - [Login](#login)
 - L44 - [Trailer](#trailer)
 - L45 - [Netflix](#netflix)
+- L45 - [Documentário](#documentario)
 
 
 
@@ -98,7 +100,7 @@
 |  |  |
 -|-
 **Sinônimos**|Usuários
-**Noção**|Pessoa que utiliza o Netflix;<br/>  Quem acessa uma [conta](#conta) no Netflix para assistir [Filmes](#filme), [séries](#serie) e documentários via [*streaming*](#streaming), ou realiza [*download*](#download);<br/>  Pessoa que pode fazer o gerenciamento dos [perfis](#perfil).
+**Noção**|Pessoa que utiliza o Netflix;<br/>  Quem acessa uma [conta](#conta) no Netflix para assistir [Filmes](#filme), [séries](#serie) e [documentários](#documentario) via [*streaming*](#streaming), ou realiza [*download*](#download);<br/>  Pessoa que pode fazer o gerenciamento dos [perfis](#perfil).
 **Impacto**|O usuário pode acessar uma [conta](#conta);<br/> O usuário pode assistir um vídeo via [*streaming*](#streaming);<br/> O usuário pode fazer o [*download*](#download) de um vídeo;<br/> O usuário pode [Gerenciar Perfis](#gerenciar_perfis) da [conta](#conta).
 
 ### **<a name="conta">Conta</a>**
@@ -150,7 +152,7 @@
 -|-
 **Sinônimos**|[Títulos](#titulo) Disponíveis.
 **Noção**|Relação de todos os [Filme](#filme)/[séries](#serie) disponíveis para *streaming* e *download*.<br/>
-**Impacto**|O [usuário](#usuario) pesquisa no catálogo da plataforma [Filmes](#filme)/[séries](#série)/documentários para assistir;<br/> Os [Títulos](#titulo) disponíveis no catálogo que não são produções originais do Netflix ficam disponíveis na plataforma por tempo limitado, firmado por contrato com as produtoras dos mesmos.
+**Impacto**|O [usuário](#usuario) pesquisa no catálogo da plataforma [Filmes](#filme)/[séries](#série)/[documentários](#documentario) para assistir;<br/> Os [Títulos](#titulo) disponíveis no catálogo que não são produções originais do Netflix ficam disponíveis na plataforma por tempo limitado, firmado por contrato com as produtoras dos mesmos.
 
 ### **<a name="conteudo_personalizado">Conteúdo Personalizado</a>**
 |  |  |
@@ -199,7 +201,7 @@
 -|-
 **Sinônimos**| Código, senha </br>
 **Noção**| Código que bloqueia uma funcionalidade.
-**Impacto**| [Filmes](#filme)/[séries](#série)/documentários são bloqueados pelo [usuário](#usuario) com um PIN de acordo com a [faixa etária](#faixa_etaria) dos mesmos.
+**Impacto**| [Filmes](#filme)/[séries](#série)/[documentários](#documentario) são bloqueados pelo [usuário](#usuario) com um PIN de acordo com a [faixa etária](#faixa_etaria) dos mesmos.
 
 ### **<a name="temporada">Temporada</a>**
 |  |  |
@@ -378,8 +380,8 @@
 |  |  |
 -|-
 **Sinônimos**|admirados, adorados, amados, queridos, estimados.
-**Noção**|[*streamings*](#streaming) mais assistindos em geral;<br/>[Filmes](#filme), [séries](#serie) e documentários que estão fazendo mais sucesso entre os assinantes<br/>[Filmes](#filme), [séries](#serie) e documentários mais bem votados<br>Uma Categoria no [catálogo](#catalogo)
-**Impacto**|O [usuário](#usuario) pode ver [Filmes](#filme), [séries](#serie) e documentários que o publico em geral se agrada<br/>Mais uma Categoria útil no  [catalogo](#catalogo) para achar bons filmes <br>O [usuário](#usuario) visualiza os [*streamings*](#streaming) [populares](#populares) na pagina inicial<br>Pode diminuir tempo de navegação do [Usuário](#usuario)
+**Noção**|[*streamings*](#streaming) mais assistindos em geral;<br/>[Filmes](#filme), [séries](#serie) e [documentários](#documentario) que estão fazendo mais sucesso entre os assinantes<br/>[Filmes](#filme), [séries](#serie) e [documentários](#documentario) mais bem votados<br>Uma Categoria no [catálogo](#catalogo)
+**Impacto**|O [usuário](#usuario) pode ver [Filmes](#filme), [séries](#serie) e [documentários](#documentario) que o publico em geral se agrada<br/>Mais uma Categoria útil no  [catalogo](#catalogo) para achar bons filmes <br>O [usuário](#usuario) visualiza os [*streamings*](#streaming) [populares](#populares) na pagina inicial<br>Pode diminuir tempo de navegação do [Usuário](#usuario)
 
 
 ### **<a name="alta">Em alta</a>**
@@ -387,8 +389,8 @@
 |  |  |
 -|-
 **Sinônimos**|destacado, muitas visualizações
-**Noção**|tem como base nos [Filmes](#filme), [séries](#serie) e documentários  que estão repercutindo recentemente;<br/>Normalmente possui os [Lançamentos](#lancamentos) mais visualizados <br>Uma Categoria no [catálogo](#catalogo)
-**Impacto**|O [usuário](#usuario) pode ver [Filmes](#filme), [séries](#serie) e documentários que publico em geral tem visto ultimamente<br/>[usuário](#usuario) encontra facilmente as recomendações de amigos e familiares<br>Mais uma Categoria útil no  [catalogo](#catalogo) para achar bons filmes;<br/>O [usuário](#usuario) visualiza os [*streamings*](#streaming) [Em Alta](#alta) na pagina inicial; <br>Pode diminuir tempo de navegação do [Usuário](#usuario)
+**Noção**|tem como base nos [Filmes](#filme), [séries](#serie) e [documentários](#documentario)  que estão repercutindo recentemente;<br/>Normalmente possui os [Lançamentos](#lancamentos) mais visualizados <br>Uma Categoria no [catálogo](#catalogo)
+**Impacto**|O [usuário](#usuario) pode ver [Filmes](#filme), [séries](#serie) e [documentários](#documentario) que publico em geral tem visto ultimamente<br/>[usuário](#usuario) encontra facilmente as recomendações de amigos e familiares<br>Mais uma Categoria útil no  [catalogo](#catalogo) para achar bons filmes;<br/>O [usuário](#usuario) visualiza os [*streamings*](#streaming) [Em Alta](#alta) na pagina inicial; <br>Pode diminuir tempo de navegação do [Usuário](#usuario)
 
 ### **<a name="telacheia">Tela Cheia</a>**
 
@@ -396,14 +398,14 @@
 -|-
 **Sinônimos**|*fullscreen*
 **Noção**|A opção Tela cheia ativa e desativa a exibição da janela do [*streaming*](#streaming) em toda a extensão da tela<br/>Pode ser ativada ou desativada pelo atalho na barra de opções ou com 2 clicks na tela.
-**Impacto**| Quando o [Usuário](#usuario) ativa o modo tela cheia, a barra de menu fica escondida enquando o ponteiro do *mouse* estiver parado.<br>O [Usuário](#usuario) Consegue visualizar [Filmes](#filme), [séries](#serie) e documentários sem distrações na tela
+**Impacto**| Quando o [Usuário](#usuario) ativa o modo tela cheia, a barra de menu fica escondida enquando o ponteiro do *mouse* estiver parado.<br>O [Usuário](#usuario) Consegue visualizar [Filmes](#filme), [séries](#serie) e [documentários](#documentario) sem distrações na tela
 
 ### **<a name="lancamentos">Lançamentos</a>**
 
 |  |  |
 -|-
 **Sinônimos**|estreias, novos, [Novidades](#novidade)
-**Noção**| [Filmes](#filme), [séries](#serie) e documentários recentemente adicionados ao Netflix<br>Uma Categoria no [catálogo](#catalogo).
+**Noção**| [Filmes](#filme), [séries](#serie) e [documentários](#documentario) recentemente adicionados ao Netflix<br>Uma Categoria no [catálogo](#catalogo).
 **Impacto**|O [Usuário](#usuario) pode visalizar novos [*streaming*](#streaming) na página inicial<br/>Pode diminuir tempo de navegação do [Usuário](#usuario)
 
 ### **<a name="sugestoes">Sugestões</a>**
@@ -412,7 +414,7 @@
 -|-
 **Sinônimos**|Propostas, recomendações, orientações, conselhos
 **Noção**|Listas de [*streaming*](#streaming) de acordo com os padrões de consumo de um [Usuário](#usuario) específico<br/>Lista feita a partir dos [*streaming*](#streaming) já assistidos<br/>Uma Categoria no [catálogo](#catalogo)
-**Impacto**|A pagina inicial de cada [Usuário](#usuario) se torna extremamente personalizada.<br/> O [Usuário](#usuario) possui mais chances de encontrar [Filmes](#filme), [séries](#serie) e documentários desejados<br>Pode diminuir tempo de navegação do [Usuário](#usuario)
+**Impacto**|A pagina inicial de cada [Usuário](#usuario) se torna extremamente [personalizada](#conteudo_personalizado).<br/> O [Usuário](#usuario) possui mais chances de encontrar [Filmes](#filme), [séries](#serie) e [documentários](#documentario) desejados<br>Pode diminuir tempo de navegação do [Usuário](#usuario)
 
 ### **<a name="login">Login</a>**
 |  |  |
@@ -425,12 +427,19 @@
 |  |  |
 -|-
 **Sinônimos**| Prévia, trailers</br>
-**Noção**| Ação de se visualizar pequenos pedaços de [filmes](#filme), [séries](#serie) e documentários disponíveis no [catálogo](#catalogo). Útil principalmente para [títulos](#titulo) que são [lançamentos](#lancamentos)
+**Noção**| Ação de se visualizar pequenos pedaços de [filmes](#filme), [séries](#serie) e [documentários](#documentario) disponíveis no [catálogo](#catalogo). Útil principalmente para [títulos](#titulo) que são [lançamentos](#lancamentos)
 **Impacto**| [Usuario](#usuario) terá acesso ao resumo do que será visto no [título](#titulo) desejado.
 
 ### **<a name="netflix">Netflix</a>**
 |  |  |
 -|-
-**Sinônimos**| [filmes](#filme), [trailer](#trailer),[séries](#série) </br>
+**Sinônimos**| [filmes](#filme), [trailer](#trailer),[séries](#série), plataforma de [streaming](#streaming)  </br>
 **Noção**| [Netflix](#netflix) é uma provedora global de [filmes](#filme) e [séries](#série) de televisão via [streaming](#streaming) ou [download](#download), atualmente com mais de 100 milhões de [assinantes](#assinante). Fundada em 1997 nos Estados Unidos, a empresa surgiu como um serviço de entrega de DVD pelo correio, atualmente disponivel para [web](#web) e [mobile](#mobile).
 **Impacto**| grande quantidade de [filmes](#filme) e [séries](#série) populares e até [conteudo original produzido pela própria netflix](#producao_original), disponiveis via [streaming](#streaming) e [download](#download) para [usuarios](#usuario) que possuem [conta](#conta) e sao [assinantes](#assinante) do serviço
+
+### **<a name="documentario">Documentário</a>**
+|  |  |
+-|-
+**Sinônimos**| Documentários </br>
+**Noção**| Documentário é o nome que se dá a uma produção artística, via de regra um [filme](#filme) ou [série](#série), não-ficcional e que se caracteriza principalmente pelo compromisso da exploração da realidade.<br>Um dos [streaming](#streaming) Netflix
+**Impacto**| Maior diversidade de conteúdo para o [Usuario](#usuario)
