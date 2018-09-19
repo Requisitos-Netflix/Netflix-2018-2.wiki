@@ -79,6 +79,7 @@
 - L36 - [Audiodescrição](#Audiodescrição)
 - L37 - [Cobrança](#cobranca)
 - L38 - [Cartão pré-pago](#cartaoprepago)
+- L39 - [Login](#login)
 
 
 
@@ -361,3 +362,10 @@
 **Sinônimos**| Dinheiro, Crédito</br>
 **Noção**| É possível comprar um cartão pré-pago Netflix em diversas lojas e usá-los para fazer a [cobrança](#cobranca) de uma [conta](#conta) Netflix nova ou já existente.
 **Impacto**| O valor da mensalidade será deduzido do saldo do cartão pré-pago, conforme o [plano](#pacote) escolhido.
+
+### **<a name="login">Login</a>**
+|  |  |
+-|-
+**Sinônimos**| Dautenticação, login, Entrar</br>
+**Noção**| ação de se registrar na plataforma netflix para conseguir acessar o contéudo
+**Impacto**| [Usuario](#usuario) terá acesso ao conteudo disponibilizado na plataforma
