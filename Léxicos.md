@@ -17,6 +17,7 @@
 |18/09/2018|   1.3    | Arrumando Léxicos já feitos | Gabriela Guedes|
 |18/09/2018|   1.4    | Corrigindo e Adicionando Léxicos | Felipe Campos|
 |18/09/2018|   1.5    | Corrigindo Léxicos  | Gabriela Guedes|
+|18/09/2018|   1.6    | Adicionando Léxico  | Guilherme Aguiar|
 
 # Sumário
 ----------------
@@ -285,21 +286,21 @@
 |  |  |
 -|-
 **Sinônimos**| seção da netflix destinada a contéudo de crianças </br>
-**Noção**| tipo de acesso a contéudo 
+**Noção**| tipo de acesso a contéudo
 **Impacto**| Contéudo infantil.
 
 ### **<a name="Historico_de_reproducao">Historico de reprodução</a>**
 |  |  |
 -|-
 **Sinônimos**| listagem de contéudos assistidos pelo perfil</br>
-**Noção**| controle parental 
+**Noção**| controle parental
 **Impacto**| lista com historico de streaming, oferece ao usuário uma rápida.
 
 ### **<a name="O_que_foi_assistido">O que foi assistido </a>**
 |  |  |
 -|-
 **Sinônimos**| seção da listagem de historico</br>
-**Noção**| controle 
+**Noção**| controle
 **Impacto**| seção com  historico de streaming.
 
 ### **<a name="controle_dos_pais">Controle dos pais </a>**
@@ -326,9 +327,9 @@
 ### **<a name="renovacao_automatica">Renovação automática</a>**
 |  |  |
 -|-
-**Sinônimos**| Pagamento automático</br>
+**Sinônimos**| [Cobrança](#cobranca) automática</br>
 **Noção**| Renovação da [assinatura](#assinatura) feita de maneira automática
-**Impacto**| Salvar método de pagamento para que o [usuário](#usuario) não tenha que reinformar o método toda vez em que é necessário o pagamento
+**Impacto**| Salvar método de [cobrança](#cobranca) para que o [usuário](#usuario) não tenha que reinformar o método toda vez em que é necessário a [cobrança](#cobranca).
 
 ### **<a name="Audiodescrição">Audiodescrição</a>**
 |  |  |
@@ -344,3 +345,9 @@
 **Noção**| Reproduz o conteudo existente de [Filmes](#filme) e [Séries](#serie) nas Plataformas [web](#web) e [mobile](#mobile).
 **Impacto**| Possibilita ao [usuário](#usuario) assistir aos [conteudos](#conteudo) existentes no [catalogo](#catalogo) Netflix.
 
+### **<a name="cobranca">Cobrança</a>**
+|  |  |
+-|-
+**Sinônimos**| Pagamento, Cobranças</br>
+**Noção**| Quantia de dinheiro coletada pelo netflix mensalmente, valor varia de acordo com o [pacote](#pacote) de [assinatura](#assinatura).
+**Impacto**| Garante acesso aos serviços do Netflix.
