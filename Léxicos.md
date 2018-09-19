@@ -17,7 +17,7 @@
 |18/09/2018|   1.3    | Arrumando Léxicos já feitos | Gabriela Guedes|
 |18/09/2018|   1.4    | Corrigindo e Adicionando Léxicos | Felipe Campos|
 |18/09/2018|   1.5    | Corrigindo Léxicos  | Gabriela Guedes|
-|18/09/2018|   1.6    | Adicionando Léxico  | Guilherme Aguiar|
+|18/09/2018|   1.6    | Adicionando Léxicos  | Guilherme Aguiar|
 
 # Sumário
 ----------------
@@ -76,6 +76,9 @@
 - L33 - [Reprodução Continuada](#reprodução_continuada)
 - L34 - [Renovação Automática](#renovacao_automatica)
 - L35 - [Audiodescrição](#Audiodescrição)
+- L36 - [Audiodescrição](#Audiodescrição)
+- L37 - [Cobrança](#cobranca)
+- L38 - [Cartão pré-pago](#cartaoprepago)
 
 
 
@@ -351,3 +354,10 @@
 **Sinônimos**| Pagamento, Cobranças</br>
 **Noção**| Quantia de dinheiro coletada pelo netflix mensalmente, valor varia de acordo com o [pacote](#pacote) de [assinatura](#assinatura).
 **Impacto**| Garante acesso aos serviços do Netflix.
+
+### **<a name="cartaoprepago">Cartão pré-pago</a>**
+|  |  |
+-|-
+**Sinônimos**| Dinheiro, Crédito</br>
+**Noção**| É possível comprar um cartão pré-pago Netflix em diversas lojas e usá-los para fazer a [cobrança](#cobranca) de uma [conta](#conta) Netflix nova ou já existente.
+**Impacto**| O valor da mensalidade será deduzido do saldo do cartão pré-pago, conforme o [plano](#pacote) escolhido.
