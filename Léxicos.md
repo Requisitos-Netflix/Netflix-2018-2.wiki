@@ -16,7 +16,7 @@
 |16/09/2018|   1.2    | Linkando léxicos | Bruno Rodrigues|
 |18/09/2018|   1.3    | Arrumando Léxicos já feitos | Gabriela Guedes|
 |18/09/2018|   1.4    | Corrigindo e Adicionando Léxicos | Felipe Campos|
-
+|18/09/2018|   1.5    | Corrigindo Léxicos  | Gabriela Guedes|
 
 # Sumário
 ----------------
@@ -123,7 +123,7 @@
 **Noção**|Tecnologia que permite ao [usuário](#usuario) armazenar o vídeo disponível na plataforma Netflix em seu dispositivo de forma a poder reproduzí-lo mais tarde, quando não possuir conexão com a internet.<br/>
 **Impacto**|O [usuário](#usuario) faz o *download* do [Filme](#filme)/[série](#serie)/documentário para assistir quando lhe convém;<br/>O [Títulos](#titulo) baixado pelo [usuário](#usuario) fica armazenado no dispositivo por um período de tempo limitado;
 
-### **<a name="serie">Série</a>**
+### **<a name="série">Série</a>**
 |  |  |
 -|-
 **Sinônimos**|Seriado, séries.
@@ -224,33 +224,33 @@
 ### **<a name="conteudo">Conteúdo</a>**
 |  |  |
 -|-
-**Sinônimos**|  [Títulos](#titulo), [filmes](#filmes), [séries](#série) </br>
-**Noção**| Conjunto dos títulos oferecidos pela plataforma.
-**Impacto**| Os [clientes](#cliente) da Netflix têm acesso instantâneo ao melhor conteúdo.
+**Sinônimos**|  [Títulos](#titulo), [filmes](#filme), [séries](#série), Conteúdos </br>
+**Noção**| Conjunto dos [títulos](#titulo) oferecidos pela plataforma.
+**Impacto**| Os [clientes](#cliente) da Netflix têm acesso instantâneo ao conteúdo;<br>O [usuário](#usuario) pode fazer [_download_](#download) de parte do conteúdo da plataforma de [_streaming_](#streaming);<br>O conteúdo é dividido em vários [gêneros](#generos).
 
 
 ### **<a name="cliente">Cliente</a>**
 |  |  |
 -|-
-**Sinônimos**|  [Usuário](#usuário) </br>
-**Noção**| Pessoas que utilizam o serviço da Netflix.
-**Impacto**| Os [clientes](#cliente) da Netflix têm acesso a plataforma de [streaming](#streaming).
+**Sinônimos**|  [Usuário](#usuario), [Assinante](#assinante), Clientes </br>
+**Noção**| Pessoas que pagam pelo serviço da Netflix;<br>[Assinantes](#assinante) da Netflix.
+**Impacto**| Os clientes da Netflix têm acesso a plataforma de [streaming](#streaming);<br>O cliente tem uma [conta](#conta) na plataforma;<br>O cliente pode criar vários [perfis](#perfil);<br>O cliente tem acesso ao [catalogo](#catalogo).
 
 
 ### **<a name="assinante">Assinante</a>**
 |  |  |
 -|-
-**Sinônimos**|  [Cliente](#cliente) </br>
-**Noção**| Pessoa que possui uma [assinatura](#assinatura) da Netflix.
-**Impacto**| o assinante da Netflix paga pelo serviço todo mês.
+**Sinônimos**|  [Cliente](#cliente), Assinantes </br>
+**Noção**| Pessoa que possui uma [assinatura](#assinatura) da Netflix;<br>[Usuário](#usuario) que paga pelo serviço.
+**Impacto**| O assinante da Netflix paga pelo serviço todo mês para ter acesso ao [conteúdo](#conteudo);<br>O assinante escolhe o [pacote de assinatura](#pacote);<br>O assinante é um [usuário](#usuario) que possui uma [conta](#conta) que pode ter vários [perfis](#perfil).
 
 
 ### **<a name="assinatura">Assinatura</a>**
 |  |  |
 -|-
-**Sinônimos**|  Contrato </br>
-**Noção**| Contrato com a empresa para receber o serviço pagando mensalmente.
-**Impacto**| Para ter acesso ao [catalogo](#catalogo) é necessario ter assinatura da Netflix.
+**Sinônimos**|  Contrato, Assinaturas </br>
+**Noção**| Contrato com a empresa para receber o serviço pagando mensalmente;<br>Contrato que permite que o [usuário](#usuario) tenha acesso a plataforma de [_streaming_](#streaming).
+**Impacto**| Para ter acesso ao [catalogo](#catalogo) é necessario ter assinatura da Netflix;<br>Para fazer uma assinatura na Netflix é necessário, primeiro escolher o [pacote de assinatura](#pacote);<br>Com a assinatura da Netflix o [cliente](#cliente) pode ter uma conta.
 
 ### **<a name="web">Plataforma Web</a>**
 |  |  |
