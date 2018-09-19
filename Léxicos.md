@@ -11,7 +11,7 @@
 |16/09/2018|   0.7    | Adicionando léxicos de Gênero, Novidades, Conteúdo, Cliente, Assinante e Assinatura | Gabriela Guedes|
 |16/09/2018|   0.8    | Atualizando impacto de léxicos | Djorkaeff Alexandre|
 |16/09/2018|   0.9    | Adicionando léxicos de Plataforma Web, Plataforma Mobile e Pacote de Assinatura | Felipe Campos|
-|16/09/2018|   1.0    | Adicionando léxicos de menu sanduiche, seção kids,historico, controle dos pais | Felipe Campos|
+|16/09/2018|   1.0    | Adicionando léxicos de menu sanduiche, seção kids,historico, controle dos pais | Ezequiel de oliveira|
 |16/09/2018|   1.1    | Adicionando léxicos: Sistema de recomendação, Continuação programada, Renovação automática | Bruno Rodrigues|
 |16/09/2018|   1.2    | Linkando léxicos | Bruno Rodrigues|
 |18/09/2018|   1.3    | Arrumando Léxicos já feitos | Gabriela Guedes|
