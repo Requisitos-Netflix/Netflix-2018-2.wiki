@@ -43,6 +43,7 @@
 |19/09/2018|   3.8    |  Adição de exceções nos cenários de assistir vídeo por streaming, fazer download, cadastrar usuário e fazer login |  Guilherme Siqueira|
 |19/09/2018| 3.9 | Adição de exceções nos cenários de excluir perfil, excluir download, compartilhar titulo, alterar email. Linkando Léxicos.| Vitor Leal|
 |19/09/2018| 4.0 | Mudando links do github para links de arquivo | Gabriela Guedes|
+|19/09/2018| 4.1 | Refatorando exceções | Guilherme Aguiar|
 
 # Sumário
 ----------------
@@ -194,6 +195,7 @@
 **Pré-condições**| Acesso à internet, acesso ao [Netflix](./Léxicos#netflix), estar logado, possuir um [perfil](./Léxicos#perfil) na [conta](./Léxicos#conta).
 **Pós-condições**| [Usuario](./Léxicos#usuario) usando o [perfil](./Léxicos#perfil) escolhido ver a [sua lista](./Léxicos#minha_lista).
 **Episódios**| [Usuario](./Léxicos#usuario) acessa o Netflix;<br/>[Usuario](./Léxicos#usuario) escolhe o [perfil](./Léxicos#perfil) a ser utilizado;<br/>[Usuario](./Léxicos#usuario) é redirecionado à página principal do [perfil](./Léxicos#perfil) escolhido;<br/>[Usuario](./Léxicos#usuario) seleciona o [título](./Léxicos#titulo) a ser colocado na [sua lista](./Léxicos#minha_lista);<br/>
+**Exceções**| Não possuir interesse por nenhum [filme](./Léxicos#filme) ou [série](./Léxicos#serie).
 ---
 
 **Título**| <a name='pesquisartitulo'>Pesquisar [título](./Léxicos#titulo) por nome</a>|  
@@ -204,6 +206,7 @@
 **Pré-condições**| Acesso à internet, acesso ao Netflix, estar logado, possuir um [perfil](./Léxicos#perfil) na [conta](./Léxicos#conta).
 **Pós-condições**| [Usuario](./Léxicos#usuario) usando o [perfil](./Léxicos#perfil) escolhido ver os resultados da pesquisa referente ao que foi digitado.
 **Episódios**| [Usuario](./Léxicos#usuario) acessa o [Netflix](./Léxicos#netflix);<br/>[Usuario](./Léxicos#usuario) escolhe o [perfil](./Léxicos#perfil) a ser utilizado;<br/>[Usuario](./Léxicos#usuario) é redirecionado à página principal do [perfil](./Léxicos#perfil) escolhido;<br/>[Usuario](./Léxicos#usuario) clica no botão em formato de lupa no canto superior direito e digita o nome do [título](./Léxicos#titulo) a ser pesquisado;<br/>[Usuario](./Léxicos#usuario) seleciona na lista de resultados o [título](./Léxicos#titulo) desejado.
+**Exceções**| Não saber o [nome](./Léxicos#titulo) , [gênero](./Léxicos#generos) ou [elenco](./Léxicos#elenco) do [filme](./Léxicos#filme) ou [série](./Léxicos#serie).
 ---
 
 **Título**| <a name='dub'>Alterar dublagem do [Streaming](./Léxicos#streaming)</a>|  
@@ -214,6 +217,7 @@
 **Pré-condições**| Acesso à internet, acesso ao [Netflix](./Léxicos#netflix), estar logado e possuir um [Perfil](./Léxicos#perfil) na [Conta](./Léxicos#conta), estar assistindo a algum [Conteúdo](./Léxicos#conteudo).
 **Pós-condições**| [Usuario](./Léxicos#usuario) ouve a dublagem com a língua selecionada.
 **Episódios**| [Usuario](./Léxicos#usuario) acessa o Netflix.<br/>Usuário seleciona um [Título](./Léxicos#titulo).<br/>[Usuario](./Léxicos#usuario) clica em alterar linguagem.<br/>O [streaming](./Léxicos#streaming) começa a ter aúdio com a linguagem escolhida.
+**Exceções**| Não existir a dublagem desejada para o [conteúdo](./Léxicos#titulo) desejado
 ---
 
 **Título**| <a name='leg'>Alterar legenda do [Streaming](./Léxicos#streaming)</a>|  
@@ -224,16 +228,18 @@
 **Pré-condições**| Acesso à internet, acesso ao [Netflix](./Léxicos#netflix), estar logado e possuir um [Perfil](./Léxicos#perfil) na [Conta](./Léxicos#conta), estar assistindo a algum [Conteúdo](./Léxicos#conteudo).
 **Pós-condições**| [Usuario](./Léxicos#usuario) verá a legenda com a língua selecionada.
 **Episódios**| [Usuario](./Léxicos#usuario) acessa o Netflix.<br/>[Usuario](./Léxicos#usuario) seleciona um [Título](./Léxicos#titulo).<br/>[Usuario](./Léxicos#usuario) clica em alterar linguagem da legenda.<br/>O [streaming](./Léxicos#streaming) começa a ter legenda com a linguagem escolhida.
+**Exceções**| Não existir a legenda desejada para o [conteúdo](./Léxicos#titulo) desejado
 ---
 
 **Título**| <a name='assinatura'>Alterar pacote da [Assinatura](./Léxicos#assinatura)</a>|  
 -|-
-**Objetivo**| Alterar o pacote da [assinatura](./Léxicos#assinatura) do [usuário](./Léxicos#usuario).
+**Objetivo**| Alterar o [pacote](./Léxicos#pacote) da [assinatura](./Léxicos#assinatura) do [usuário](./Léxicos#usuario).
 **Ator(es)**| [Usuario](./Léxicos#usuario), [Netflix](./Léxicos#netflix).
 **Recursos**| Dispositivo que possibilite a utilização da plataforma web ou mobile.
 **Pré-condições**| Acesso à internet, acesso ao [Netflix](./Léxicos#netflix), estar [logado](./Léxicos#login) e possuir um [Perfil](./Léxicos#perfil) na [Conta](./Léxicos#conta).
 **Pós-condições**| [Usuario](./Léxicos#usuario) terá novos privilégios na plataforma ou perderá alguns privilégios.
-**Episódios**| [Usuario](./Léxicos#usuario) acessa o Netflix.<br/>[Usuario](./Léxicos#usuario) entra nas configurações da [Conta](./Léxicos#conta).<br/> o [Usuario](./Léxicos#usuario) seleciona um novo pacote.<br/>O [Usuario](./Léxicos#usuario) confirma o novo pacote.
+**Episódios**| [Usuario](./Léxicos#usuario) acessa o Netflix.<br/>[Usuario](./Léxicos#usuario) entra nas configurações da [Conta](./Léxicos#conta).<br/> o [Usuario](./Léxicos#usuario) seleciona um novo [pacote](./Léxicos#pacote).<br/>O [Usuario](./Léxicos#usuario) confirma o novo [pacote](./Léxicos#pacote).
+**Exceções**| [Pacote](./Léxicos#pacote) pode estar associado a alguma promoção restrita a uma certa condição, por exemplo, promoção disponível apenas para novos [usuários](./Léxicos#usuario).
 ---
 
 **Título**| <a name='excluir'>Excluir [Perfil](./Léxicos#perfil)</a>|  
