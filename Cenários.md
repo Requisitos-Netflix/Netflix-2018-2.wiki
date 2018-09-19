@@ -36,6 +36,7 @@
 |18/09/2018|   3.1   |  Adicionando cenário de buscar por gênero |  Gabriela Guedes|
 |18/09/2018|   3.2   | Adicionando cenário de Audiodescrição | Felipe Campos |
 |18/09/2018|   3.3   | Arrumando links para os cenários | Gabriela Guedes|
+|18/09/2018|   3.4   | Adicionando cenários de assistir o trailer e ver a descrição | Gabriela Guedes|
 
 # Sumário
 ----------------
@@ -72,6 +73,9 @@
 - C027 - [Assistir video por ChromeCast](#chromecast)
 - C028 - [Buscar por Gênero](#buscar_genero)
 - C029 - [Utilizar a função de Audiodescrição](#audiodesc)
+- C030 - [Assistir Trailer](#assistir_trailer)
+- C031 - [Ver a descrição do título](#ver_descricao)
+
 ## 1. <a name="1"> Introdução</a>
 
 ### 1.1 <a name="1_1">Finalidade</a>
@@ -375,4 +379,24 @@
 **Pré-condições**| Dispositivo que tenha Netflix instalado, conteudo com audiodescrição disponivel.
 **Pós-condições**| [Usuário](https://github.com/Requisitos-Netflix/Netflix-2018-2/wiki/L%C3%A9xicos#usuario) poderá utilizar a ferramenta de audiodescrição.
 **Episódios**| [Usuário](https://github.com/Requisitos-Netflix/Netflix-2018-2/wiki/L%C3%A9xicos#usuario) seleciona um video streaming para assistir <br>Caso haja opção de Audiodescrição para o conteudo selecionado, [Usuário](https://github.com/Requisitos-Netflix/Netflix-2018-2/wiki/L%C3%A9xicos#usuario) Seleciona a opção de utilizar a audiodescrição no menu do *player* de video.<br/>[Usuário](https://github.com/Requisitos-Netflix/Netflix-2018-2/wiki/L%C3%A9xicos#usuario) utiliza a audiodescrição.<br/>
+---
+
+**Título**| <a name='assistir_trailer'>Assistir [Trailer](./Léxicos#trailer) de um [filme](./Léxicos#filme)</a> |  
+-|-
+**Objetivo**| Assistir [trailer](./Léxicos#trailer) de um [filme](./Léxicos#filme) pela plataforma de [streaming](./Léxicos/streaming).
+**Ator(es)**| [Usuário.](./Léxicos#usuario)
+**Recursos**| Dispositivo que possibilite a utilização da plataforma web ou mobile
+**Pré-condições**| Acesso a internet, acesso a Netflix, estar logado na [conta](./Léxicos#conta).
+**Pós-condições**| [Usuário](./Léxicos#usuario) poderá assistir ao trailer do filme.
+**Episódios**| [Usuário](./Léxicos#usuario) escolhe um video [streaming](./Léxicos#streaming);<br>Seleciona para ver a descrição;<br>Caso haja opção de "Trailers e mais", o [usuário](./Léxicos#usuario) deve selecionar essa opção;<br>O [usuário](./Léxicos#usuario) então seleciona o [trailer](./Léxicos#trailer) para assistir.
+---
+
+**Título**| <a name='ver_descricao'>Ver a descrição de um [título](./Léxicos#titulo)</a> |  
+-|-
+**Objetivo**| Ver a descrição de um [filme](./Léxicos#filme) ou [série](./Léxicos#série) pela plataforma de [streaming](./Léxicos/streaming).
+**Ator(es)**| [Usuário.](./Léxicos#usuario)
+**Recursos**| Dispositivo que possibilite a utilização da plataforma web ou mobile
+**Pré-condições**| Acesso a internet, acesso a Netflix, estar logado na [conta](./Léxicos#conta).
+**Pós-condições**| [Usuário](./Léxicos#usuario) poderá ver a descrição do [titulo](./Léxicos#titulo).
+**Episódios**| [Usuário](./Léxicos#usuario) acessa a plataforma de [streaming](./Léxicos#streaming) da Netflix;<br>Escolhe o [filme](./Léxicos#filme) ou [série](./Léxicos#série) desejado;<br>Clica na seta para baixo que fica visível ao passar o mouse na imagem do [título](./Léxico#titulo);<br>
 ---
