@@ -33,6 +33,7 @@
 |17/09/2018|   2.9   |  Adicionando cenário de Streaming com Chrome Cast|  Guilherme Antonio|
 |17/09/2018|   2.9.1   | Linkando com Léxicos | Bruno Rodrigues |
 |18/09/2018|   3.0   |  Adicionando cenário de buscar por gênero |  Gabriela Guedes|
+|18/09/2018|   3.1   | Adicionando cenário de Audiodescrição | Felipe Campos |
 
 # Sumário
 ----------------
@@ -67,8 +68,12 @@
 - C025 - [Solicitar séries e filmes](#solicit)
 - C026 - [Renovar assinatura](#renovaras)
 - C027 - [Assistir video por ChromeCast](#chormecast)
+<<<<<<< HEAD
 - C028 - [Buscar por Gênero](#buscar_genero)
 
+=======
+- C028 - [Utilizar a função de Audiodescrição](#audiodesc)
+>>>>>>> a630364f74493de4918cb745431c82bbd0167bf8
 ## 1. <a name="1"> Introdução</a>
 
 ### 1.1 <a name="1_1">Finalidade</a>
@@ -363,3 +368,13 @@
 **Pós-condições**| [Usuário](./Léxicos#usuario) poderá escolher o filme para ver de acordo com o [gênero](./Léxicos#generos)
 **Episódios**| [Usuário](./Léxicos#usuario) acessa a Netflix;<br>Escolhe o [perfil](./Léxicos#perfil) a ser utilizado; <br>[Usuário](./Léxicos#usuario), pelo catalogo, vai até o [gênero](./Léxicos#generos) de sua preferência e passa o mouse em cima do título da categoria e clica em "Ver tudo" ou clica na lupa no canto superior direito e escreve o nome do [gênero](./Léxicos#genero) a ser procurado.
 --
+
+**Título**| Utilizar a função de Audiodescrição |  
+-|-
+**Objetivo**| Ativar a Audiodescrição de uma atração do Netflix.
+**Ator(es)**| [Usuário.](https://github.com/Requisitos-Netflix/Netflix-2018-2/wiki/L%C3%A9xicos#usuario)
+**Recursos**| Dispositivo que possibilite a utilização da plataforma web ou mobile
+**Pré-condições**| Dispositivo que tenha Netflix instalado, conteudo com audiodescrição disponivel.
+**Pós-condições**| [Usuário](https://github.com/Requisitos-Netflix/Netflix-2018-2/wiki/L%C3%A9xicos#usuario) poderá utilizar a ferramenta de audiodescrição.
+**Episódios**| [Usuário](https://github.com/Requisitos-Netflix/Netflix-2018-2/wiki/L%C3%A9xicos#usuario) seleciona um video streaming para assistir <br>Caso haja opção de Audiodescrição para o conteudo selecionado, [Usuário](https://github.com/Requisitos-Netflix/Netflix-2018-2/wiki/L%C3%A9xicos#usuario) Seleciona a opção de utilizar a audiodescrição no menu do *player* de video.<br/>[Usuário](https://github.com/Requisitos-Netflix/Netflix-2018-2/wiki/L%C3%A9xicos#usuario) utiliza a audiodescrição.<br/>
+---
