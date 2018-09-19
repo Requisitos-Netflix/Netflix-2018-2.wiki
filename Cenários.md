@@ -68,12 +68,8 @@
 - C025 - [Solicitar séries e filmes](#solicit)
 - C026 - [Renovar assinatura](#renovaras)
 - C027 - [Assistir video por ChromeCast](#chormecast)
-<<<<<<< HEAD
 - C028 - [Buscar por Gênero](#buscar_genero)
-
-=======
 - C028 - [Utilizar a função de Audiodescrição](#audiodesc)
->>>>>>> a630364f74493de4918cb745431c82bbd0167bf8
 ## 1. <a name="1"> Introdução</a>
 
 ### 1.1 <a name="1_1">Finalidade</a>
