@@ -12,7 +12,7 @@ Wiki da matéria <b>Requisitos de Software</b> da Universidade de Brasília - Fa
 |Vitor Leal|16/0148375|[vitorl-s](https://github.com/vitorl-s)|vitinho2201@gmail.com|
 |Bruno Rodrigues|16/0114934|[@BRZangado](https://github.com/BRZangado)|bruesmanbruesman@hotmail.com|
 |Ezequiel de Oliveira|16/0119316|[@EzequielDeOliveira](https://github.com/EzequielDeOliveira)|ezequiel1de1oliveira@gmail.com|
-|Djorkaeff Alexandre||[@djorkaeffalexandre](https://github.com/djorkaeffalexandre)|djorkaeff7@icloud.com|
+|Djorkaeff Alexandre|16/0026822|[@djorkaeffalexandre](https://github.com/djorkaeffalexandre)|djorkaeff7@icloud.com|
 |Guilherme Siqueira|16/0007763| [@guilhermesiqueira](https://github.com/guilhermesiqueira)|guilhersiqueira@gmail.com|
 | Gabriel Carvalho|16/0120918 | [@GabrielOak](https://github.com/GabrielOak)|gabriel315df@gmail.com|
 
