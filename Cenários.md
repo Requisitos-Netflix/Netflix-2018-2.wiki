@@ -100,7 +100,7 @@
 
 **Título**| <a name='cadastrar'>Cadastrar [Conta](https://github.com/Requisitos-Netflix/Netflix-2018-2/wiki/L%C3%A9xicos#conta) no [Netflix](./Léxico#netflix)</a>|  
 -|-
-**Objetivo**| Descrever o processo realizado por um não [Usuario](./Léxico#usuario) do [Netflix](./Léxico#netflix), que quer se cadastrar no sistema.
+**Objetivo**| Descrever o processo realizado por um não [Usuario](./Léxico#usuario) do [Netflix](./Léxicos#netflix), que quer se cadastrar no sistema.
 **Ator(es)**| Não [Usuario](./Léxico#usuario), [Netflix](./Léxico#netflix).
 **Recursos**| Dispositivo que possibilite a utilização da plataforma [web](./Léxicos#web) ou [mobile](./Léxicos#mobile).
 **Pré-condições**| Acesso à internet, acesso ao [Netflix](./Léxico#netflix) e não pode ter o email já vinculado à uma [Conta](https://github.com/Requisitos-Netflix/Netflix-2018-2/wiki/L%C3%A9xicos#conta) do [Netflix](./Léxico#netflix).
