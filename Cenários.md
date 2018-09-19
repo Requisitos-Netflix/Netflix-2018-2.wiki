@@ -32,6 +32,7 @@
 |17/09/2018|   2.8   |  Adicionando indice dos cenarios|  Felipe Campos|
 |17/09/2018|   2.9   |  Adicionando cenário de Streaming com Chrome Cast|  Guilherme Antonio|
 |17/09/2018|   2.9.1   | Linkando com Léxicos | Bruno Rodrigues |
+|18/09/2018|   3.0   |  Adicionando cenário de buscar por gênero |  Gabriela Guedes|
 
 # Sumário
 ----------------
@@ -66,6 +67,8 @@
 - C025 - [Solicitar séries e filmes](#solicit)
 - C026 - [Renovar assinatura](#renovaras)
 - C027 - [Assistir video por ChromeCast](#chormecast)
+- C028 - [Buscar por Gênero](#buscar_genero)
+
 ## 1. <a name="1"> Introdução</a>
 
 ### 1.1 <a name="1_1">Finalidade</a>
@@ -350,3 +353,13 @@
 **Pós-condições**| [Usuário](https://github.com/Requisitos-Netflix/Netflix-2018-2/wiki/L%C3%A9xicos#usuario) poderá assistir streaming na tv através do chrome Cast
 **Episódios**| [Usuário](https://github.com/Requisitos-Netflix/Netflix-2018-2/wiki/L%C3%A9xicos#usuario) seleciona um video streaming para assistir <br>Se um Chrome Cast estiver disponivel, aparecerá a opção de conectar na tela de streaming<br/>[Usuário](https://github.com/Requisitos-Netflix/Netflix-2018-2/wiki/L%C3%A9xicos#usuario) Seleciona a opção de assistir via Chorme Cast<br/> [Usuário.](https://github.com/Requisitos-Netflix/Netflix-2018-2/wiki/L%C3%A9xicos#usuario) Seleciona Chrome Cast desejado<br/>[Usuário.](https://github.com/Requisitos-Netflix/Netflix-2018-2/wiki/L%C3%A9xicos#usuario) Assite via Chrome Cast<br/>
 ---
+
+**Título**| <a name='buscar_genero'>Buscar por [Gênero](./Léxicos#generos)</a> |  
+-|-
+**Objetivo**| Buscar [filmes](./Léxicos#filme) de determinado [gênero](./Léxicos#generos)
+**Ator(es)**| [Usuário.](./Léxicos#usuario)
+**Recursos**| Dispositivo que possibilite a utilização da plataforma web ou mobile.
+**Pré-condições**| Acesso a internet, acesso a Netflix, estar logado na [conta](./Léxicos#conta)
+**Pós-condições**| [Usuário](./Léxicos#usuario) poderá escolher o filme para ver de acordo com o [gênero](./Léxicos#generos)
+**Episódios**| [Usuário](./Léxicos#usuario) acessa a Netflix;<br>Escolhe o [perfil](./Léxicos#perfil) a ser utilizado; <br>[Usuário](./Léxicos#usuario), pelo catalogo, vai até o [gênero](./Léxicos#generos) de sua preferência e passa o mouse em cima do título da categoria e clica em "Ver tudo" ou clica na lupa no canto superior direito e escreve o nome do [gênero](./Léxicos#genero) a ser procurado.
+--
