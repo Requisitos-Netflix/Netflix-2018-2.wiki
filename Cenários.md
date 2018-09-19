@@ -42,6 +42,7 @@
 |19/09/2018| 3.7 | linkando com lexicos | Ezequiel de oliveira |
 |19/09/2018|   3.8    |  Adição de exceções nos cenários de assistir vídeo por streaming, fazer download, cadastrar usuário e fazer login |  Guilherme Siqueira|
 |19/09/2018| 3.9 | Adição de exceções nos cenários de excluir perfil, excluir download, compartilhar titulo, alterar email. Linkando Léxicos.| Vitor Leal|
+|19/09/2018| 4.0 | Mudando links do github para links de arquivo | Gabriela Guedes|
 
 # Sumário
 ----------------
@@ -98,13 +99,13 @@
 
 ### **<a name="usuario"></a>**
 
-**Título**| <a name='cadastrar'>Cadastrar [Conta](https://github.com/Requisitos-Netflix/Netflix-2018-2/wiki/L%C3%A9xicos#conta) no [Netflix](./Léxicos#netflix)</a>|  
+**Título**| <a name='cadastrar'>Cadastrar [Conta](./Léxicos#conta) no [Netflix](./Léxicos#netflix)</a>|  
 -|-
 **Objetivo**| Descrever o processo realizado por um não [Usuario](./Léxicos#usuario) do [Netflix](./Léxicos#netflix), que quer se cadastrar no sistema.
 **Ator(es)**| Não [Usuario](./Léxicos#usuario), [Netflix](./Léxicos#netflix).
 **Recursos**| Dispositivo que possibilite a utilização da plataforma [web](./Léxicos#web) ou [mobile](./Léxicos#mobile).
-**Pré-condições**| Acesso à internet, acesso ao [Netflix](./Léxicos#netflix) e não pode ter o email já vinculado à uma [Conta](https://github.com/Requisitos-Netflix/Netflix-2018-2/wiki/L%C3%A9xicos#conta) do [Netflix](./Léxicos#netflix).
-**Pós-condições**| A [Conta](https://github.com/Requisitos-Netflix/Netflix-2018-2/wiki/L%C3%A9xicos#conta) do não [Usuario](./Léxicos#usuario) é cadastrada e ele se torna um [Usuario](./Léxicos#usuario) do [Netflix](./Léxicos#netflix).
+**Pré-condições**| Acesso à internet, acesso ao [Netflix](./Léxicos#netflix) e não pode ter o email já vinculado à uma [Conta](./Léxicos#conta) do [Netflix](./Léxicos#netflix).
+**Pós-condições**| A [Conta](./Léxicos#conta) do não [Usuario](./Léxicos#usuario) é cadastrada e ele se torna um [Usuario](./Léxicos#usuario) do [Netflix](./Léxicos#netflix).
 **Episódios**| Não [Usuario](./Léxicos#usuario) clica no botão "Assista um mês grátis".<br/> Não [Usuario](./Léxicos#usuario) escolhe um plano.<br/>Não [Usuario](./Léxicos#usuario) se cadastra com email e senha.<br/>Não [Usuario](./Léxicos#usuario) pode escolher cadastrar-se com o facebook.<br/> Não [Usuario](./Léxicos#usuario) insere uma forma de pagamento.<br/> [Usuario](./Léxicos#usuario) é redirecionado para a página principal.
 **Exceções**| Cartão de crédito ou débito ser recusado no cadastro.
 
@@ -121,160 +122,160 @@
 **Exceções**| Esquecer a senha da [conta](./Léxicos#conta) e não ter acesso ao e-mail usado no [cadastro](#cadastrar).
 ---
 
-**Título**| <a name='perfil'>Criar um [Perfil](https://github.com/Requisitos-Netflix/Netflix-2018-2/wiki/L%C3%A9xicos#perfil)</a>|  
+**Título**| <a name='perfil'>Criar um [Perfil](./Léxicos#perfil)</a>|  
 -|-
-**Objetivo**| Descrever o processo realizado por um usuário do [Netflix](./Léxicos#netflix), que quer criar um [Perfil](https://github.com/Requisitos-Netflix/Netflix-2018-2/wiki/L%C3%A9xicos#perfil).
+**Objetivo**| Descrever o processo realizado por um usuário do [Netflix](./Léxicos#netflix), que quer criar um [Perfil](./Léxicos#perfil).
 **Ator(es)**| [Usuario](./Léxicos#usuario), [Netflix](./Léxicos#netflix).
 **Recursos**| Dispositivo que possibilite a utilização da plataforma [web](./Léxicos#web) ou [mobile](./Léxicos#mobile).
-**Pré-condições**| Acesso à internet, acesso ao [Netflix](./Léxicos#netflix), estar [logado](./Léxicos#login) no [Netflix](./Léxicos#netflix) e haver no máximo 5 [Perfis](https://github.com/Requisitos-Netflix/Netflix-2018-2/wiki/L%C3%A9xicos#perfil) já cadastrados na [Conta](https://github.com/Requisitos-Netflix/Netflix-2018-2/wiki/L%C3%A9xicos#conta).
-**Pós-condições**| [Usuario](./Léxicos#usuario) com [Perfil](https://github.com/Requisitos-Netflix/Netflix-2018-2/wiki/L%C3%A9xicos#perfil) criado com êxito.
-**Episódios**| [Usuario](./Léxicos#usuario) acessa o Netflix.<br/>[Usuario](./Léxicos#usuario) clica em "Gerenciar [Perfis](https://github.com/Requisitos-Netflix/Netflix-2018-2/wiki/L%C3%A9xicos#perfil)".<br/>[Usuario](./Léxicos#usuario) insere um nome e clica em continuar.<br/> [Usuario](./Léxicos#usuario) é redirecionado à página principal do novo [Perfil](https://github.com/Requisitos-Netflix/Netflix-2018-2/wiki/L%C3%A9xicos#perfil) criado.
+**Pré-condições**| Acesso à internet, acesso ao [Netflix](./Léxicos#netflix), estar [logado](./Léxicos#login) no [Netflix](./Léxicos#netflix) e haver no máximo 5 [Perfis](./Léxicos#perfil) já cadastrados na [Conta](./Léxicos#conta).
+**Pós-condições**| [Usuario](./Léxicos#usuario) com [Perfil](./Léxicos#perfil) criado com êxito.
+**Episódios**| [Usuario](./Léxicos#usuario) acessa o Netflix.<br/>[Usuario](./Léxicos#usuario) clica em "Gerenciar [Perfis](./Léxicos#perfil)".<br/>[Usuario](./Léxicos#usuario) insere um nome e clica em continuar.<br/> [Usuario](./Léxicos#usuario) é redirecionado à página principal do novo [Perfil](./Léxicos#perfil) criado.
 **Exceções**| Ter mais de 5 [perfis](#perfil) cadastrados na [conta](./Léxicos#conta).
 ---
 
-**Título**| <a name='sperfil'>Selecionar [Perfil](https://github.com/Requisitos-Netflix/Netflix-2018-2/wiki/L%C3%A9xicos#perfil)</a>|  
+**Título**| <a name='sperfil'>Selecionar [Perfil](./Léxicos#perfil)</a>|  
 -|-
-**Objetivo**| Descrever o processo realizado por um [Usuario](./Léxicos#usuario) do [Netflix](./Léxicos#netflix), que quer escolher o [Perfil](https://github.com/Requisitos-Netflix/Netflix-2018-2/wiki/L%C3%A9xicos#perfil) que vai ser usado na sessão.
+**Objetivo**| Descrever o processo realizado por um [Usuario](./Léxicos#usuario) do [Netflix](./Léxicos#netflix), que quer escolher o [Perfil](./Léxicos#perfil) que vai ser usado na sessão.
 **Ator(es)**| [Usuario](./Léxicos#usuario), [Netflix](./Léxicos#netflix).
 **Recursos**| Dispositivo que possibilite a utilização da plataforma [web](./Léxicos#web) ou [mobile](./Léxicos#mobile).
-**Pré-condições**| Acesso à internet, acesso ao [Netflix](./Léxicos#netflix), estar logado e possuir um [Perfil](https://github.com/Requisitos-Netflix/Netflix-2018-2/wiki/L%C3%A9xicos#perfil) na [Conta](https://github.com/Requisitos-Netflix/Netflix-2018-2/wiki/L%C3%A9xicos#conta).
-**Pós-condições**| [Usuario](./Léxicos#usuario) usando o [Perfil](https://github.com/Requisitos-Netflix/Netflix-2018-2/wiki/L%C3%A9xicos#perfil) escolhido.
+**Pré-condições**| Acesso à internet, acesso ao [Netflix](./Léxicos#netflix), estar logado e possuir um [Perfil](./Léxicos#perfil) na [Conta](./Léxicos#conta).
+**Pós-condições**| [Usuario](./Léxicos#usuario) usando o [Perfil](./Léxicos#perfil) escolhido.
 **Episódios**| [Usuario](./Léxicos#usuario) acessa o [Netflix](./Léxicos#netflix).<br/>[Usuario](./Léxicos#usuario) escolhe o perfil a ser utilizado.<br/>[Usuario](./Léxicos#usuario) é redirecionado a página principal do perfil escolhido.
 ---
 
-**Título**| <a name='eperfil'>Editar [Perfil](https://github.com/Requisitos-Netflix/Netflix-2018-2/wiki/L%C3%A9xicos#perfil)</a>|  
+**Título**| <a name='eperfil'>Editar [Perfil](./Léxicos#perfil)</a>|  
 -|-
-**Objetivo**| Descrever o processo realizado por um usuário do [Netflix](./Léxicos#netflix), que quer editar um [Perfil](https://github.com/Requisitos-Netflix/Netflix-2018-2/wiki/L%C3%A9xicos#perfil) no [Netflix](./Léxicos#netflix).
+**Objetivo**| Descrever o processo realizado por um usuário do [Netflix](./Léxicos#netflix), que quer editar um [Perfil](./Léxicos#perfil) no [Netflix](./Léxicos#netflix).
 **Ator(es)**| [Usuario](./Léxicos#usuario), [Netflix](./Léxicos#netflix).
 **Recursos**| Dispositivo que possibilite a utilização da plataforma web ou mobile.
-**Pré-condições**| Acesso à internet, acesso ao [Netflix](./Léxicos#netflix), estar logado e possuir um [Perfil](https://github.com/Requisitos-Netflix/Netflix-2018-2/wiki/L%C3%A9xicos#perfil) na [Conta](https://github.com/Requisitos-Netflix/Netflix-2018-2/wiki/L%C3%A9xicos#conta).
-**Pós-condições**| [Usuario](./Léxicos#usuario) edita o [Perfil](https://github.com/Requisitos-Netflix/Netflix-2018-2/wiki/L%C3%A9xicos#perfil)  com ẽxito.
-**Episódios**| [Usuario](./Léxicos#usuario) acessa o Netflix.<br/>[Usuario](./Léxicos#usuario) clica em "Gerenciar [Perfis](https://github.com/Requisitos-Netflix/Netflix-2018-2/wiki/L%C3%A9xicos#perfil)".<br/>[Usuario](./Léxicos#usuario) clica em um avatar de um [Perfil](https://github.com/Requisitos-Netflix/Netflix-2018-2/wiki/L%C3%A9xicos#perfil) existente.<br/>[Usuario](./Léxicos#usuario) é redirecionado à página de editar [Perfil](https://github.com/Requisitos-Netflix/Netflix-2018-2/wiki/L%C3%A9xicos#perfil).<br/>[Usuario](./Léxicos#usuario) pode alterar o avatar.<br/>[Usuario](./Léxicos#usuario) pode alterar o nome de usuário.<br/>[Usuario](./Léxicos#usuario) pode acionar a opção de [Perfil](https://github.com/Requisitos-Netflix/Netflix-2018-2/wiki/L%C3%A9xicos#perfil) infantil.<br/>[Usuario](./Léxicos#usuario) pode alterar o idioma.<br/> [Usuario](./Léxicos#usuario) pode alterar o escopo de [séries](https://github.com/Requisitos-Netflix/Netflix-2018-2/wiki/L%C3%A9xicos#serie) e [filmes](https://github.com/Requisitos-Netflix/Netflix-2018-2/wiki/L%C3%A9xicos#filme) permitidos.<br/>[Usuario](./Léxicos#usuario) pode excluir o [Perfil](https://github.com/Requisitos-Netflix/Netflix-2018-2/wiki/L%C3%A9xicos#perfil).
+**Pré-condições**| Acesso à internet, acesso ao [Netflix](./Léxicos#netflix), estar logado e possuir um [Perfil](./Léxicos#perfil) na [Conta](./Léxicos#conta).
+**Pós-condições**| [Usuario](./Léxicos#usuario) edita o [Perfil](./Léxicos#perfil)  com ẽxito.
+**Episódios**| [Usuario](./Léxicos#usuario) acessa o Netflix.<br/>[Usuario](./Léxicos#usuario) clica em "Gerenciar [Perfis](./Léxicos#perfil)".<br/>[Usuario](./Léxicos#usuario) clica em um avatar de um [Perfil](./Léxicos#perfil) existente.<br/>[Usuario](./Léxicos#usuario) é redirecionado à página de editar [Perfil](./Léxicos#perfil).<br/>[Usuario](./Léxicos#usuario) pode alterar o avatar.<br/>[Usuario](./Léxicos#usuario) pode alterar o nome de usuário.<br/>[Usuario](./Léxicos#usuario) pode acionar a opção de [Perfil](./Léxicos#perfil) infantil.<br/>[Usuario](./Léxicos#usuario) pode alterar o idioma.<br/> [Usuario](./Léxicos#usuario) pode alterar o escopo de [séries](./Léxicos#serie) e [filmes](./Léxicos#filme) permitidos.<br/>[Usuario](./Léxicos#usuario) pode excluir o [Perfil](./Léxicos#perfil).
 ---
 
 **Título**| <a name='cancelar'>Cancelar conta</a>|  
 -|-
-**Objetivo**| [Usuario](./Léxicos#usuario) deseja cancelar sua [Conta](https://github.com/Requisitos-Netflix/Netflix-2018-2/wiki/L%C3%A9xicos#conta) no netflix.
+**Objetivo**| [Usuario](./Léxicos#usuario) deseja cancelar sua [Conta](./Léxicos#conta) no netflix.
 **Ator(es)**| [Usuario](./Léxicos#usuario), Netflix.
 **Recursos**| Dispositivo que possibilite a utilização da plataforma web ou mobile.
-**Pré-condições**| Acesso à internet, acesso ao Netflix, estar logado e possuir um [Perfil](https://github.com/Requisitos-Netflix/Netflix-2018-2/wiki/L%C3%A9xicos#perfil) na [Conta](https://github.com/Requisitos-Netflix/Netflix-2018-2/wiki/L%C3%A9xicos#conta).
+**Pré-condições**| Acesso à internet, acesso ao Netflix, estar logado e possuir um [Perfil](./Léxicos#perfil) na [Conta](./Léxicos#conta).
 **Pós-condições**| A conta do [Usuario](./Léxicos#usuario) será cancelada.
-**Episódios**| [Usuario](./Léxicos#usuario) acessa o Netflix.<br/>[Usuario](./Léxicos#usuario) acessa as configurações da [Conta](https://github.com/Requisitos-Netflix/Netflix-2018-2/wiki/L%C3%A9xicos#conta).<br/>[Usuario](./Léxicos#usuario) seleciona a opção de 'Cancelar [Conta](https://github.com/Requisitos-Netflix/Netflix-2018-2/wiki/L%C3%A9xicos#conta)'.<br/>[Usuario](./Léxicos#usuario) confirma o cancelamento.
+**Episódios**| [Usuario](./Léxicos#usuario) acessa o Netflix.<br/>[Usuario](./Léxicos#usuario) acessa as configurações da [Conta](./Léxicos#conta).<br/>[Usuario](./Léxicos#usuario) seleciona a opção de 'Cancelar [Conta](./Léxicos#conta)'.<br/>[Usuario](./Léxicos#usuario) confirma o cancelamento.
 **Exceções**| [Usuário](./Léxicos#usuario) não ter acesso à internet.
 ---
 
-**Título**| <a name='assistir'>Assistir vídeo por [*streaming*](https://github.com/Requisitos-Netflix/Netflix-2018-2/wiki/L%C3%A9xicos#streaming)</a>|  
+**Título**| <a name='assistir'>Assistir vídeo por [*streaming*](./Léxicos#streaming)</a>|  
 -|-
-**Objetivo**| Descrever o processo realizado por um [usuário](https://github.com/Requisitos-Netflix/Netflix-2018-2/wiki/L%C3%A9xicos#usuario) do Netflix que deseja assistir determinado [filme](https://github.com/Requisitos-Netflix/Netflix-2018-2/wiki/L%C3%A9xicos#filme), [série](https://github.com/Requisitos-Netflix/Netflix-2018-2/wiki/L%C3%A9xicos#serie) ou [documentário](./Léxicos#documentario).
+**Objetivo**| Descrever o processo realizado por um [usuário](./Léxicos#usuario) do Netflix que deseja assistir determinado [filme](./Léxicos#filme), [série](./Léxicos#serie) ou [documentário](./Léxicos#documentario).
 **Ator(es)**| [Usuario](./Léxicos#usuario).
 **Recursos**| Dispositivo que possibilite a utilização da plataforma web ou mobile;
-**Pré-condições**| Acesso à internet, acesso ao Netflix, estar logado, possuir um [perfil](https://github.com/Requisitos-Netflix/Netflix-2018-2/wiki/L%C3%A9xicos#perfil) na [conta](https://github.com/Requisitos-Netflix/Netflix-2018-2/wiki/L%C3%A9xicos#conta).
-**Pós-condições**| [Usuario](./Léxicos#usuario) usando o [perfil](https://github.com/Requisitos-Netflix/Netflix-2018-2/wiki/L%C3%A9xicos#perfil) escolhido.
-**Episódios**| [Usuario](./Léxicos#usuario) acessa o [Netflix](./Léxicos#netflix);<br/>[Usuario](./Léxicos#usuario) escolhe o [perfil](https://github.com/Requisitos-Netflix/Netflix-2018-2/wiki/L%C3%A9xicos#perfil) a ser utilizado;<br/>[Usuario](./Léxicos#usuario) é redirecionado a página principal do [perfil](https://github.com/Requisitos-Netflix/Netflix-2018-2/wiki/L%C3%A9xicos#perfil) escolhido;<br/>[Usuario](./Léxicos#usuario) seleciona o [título](https://github.com/Requisitos-Netflix/Netflix-2018-2/wiki/L%C3%A9xicos#titulo) a ser assistido;<br/>Se for um [filme](https://github.com/Requisitos-Netflix/Netflix-2018-2/wiki/L%C3%A9xicos#filme), o vídeo será reproduzido automaticamente;<br/>Se for uma [série](https://github.com/Requisitos-Netflix/Netflix-2018-2/wiki/L%C3%A9xicos#serie), o [usuário](https://github.com/Requisitos-Netflix/Netflix-2018-2/wiki/L%C3%A9xicos#usuario) deverá selecionar o episódio a ser assistido, após isso o vídeo será reproduzido.
+**Pré-condições**| Acesso à internet, acesso ao Netflix, estar logado, possuir um [perfil](./Léxicos#perfil) na [conta](./Léxicos#conta).
+**Pós-condições**| [Usuario](./Léxicos#usuario) usando o [perfil](./Léxicos#perfil) escolhido.
+**Episódios**| [Usuario](./Léxicos#usuario) acessa o [Netflix](./Léxicos#netflix);<br/>[Usuario](./Léxicos#usuario) escolhe o [perfil](./Léxicos#perfil) a ser utilizado;<br/>[Usuario](./Léxicos#usuario) é redirecionado a página principal do [perfil](./Léxicos#perfil) escolhido;<br/>[Usuario](./Léxicos#usuario) seleciona o [título](./Léxicos#titulo) a ser assistido;<br/>Se for um [filme](./Léxicos#filme), o vídeo será reproduzido automaticamente;<br/>Se for uma [série](./Léxicos#serie), o [usuário](./Léxicos#usuario) deverá selecionar o episódio a ser assistido, após isso o vídeo será reproduzido.
 **Exceções**| Rede utilizada restringir a reprodução do vídeo por [*streaming*](./Léxicos#streaming);<br/>Vídeo restrito por [controle parental](./Léxicos#controle_dos_pais) que so pode ser acessado via [PIN](./Léxicos#PIN).
 ---
 
-**Título**|<a name='download'> [Fazer *download*](https://github.com/Requisitos-Netflix/Netflix-2018-2/wiki/L%C3%A9xicos#download) do vídeo</a>|  
+**Título**|<a name='download'> [Fazer *download*](./Léxicos#download) do vídeo</a>|  
 -|-
-**Objetivo**| Descrever o processo realizado por um [usuário](https://github.com/Requisitos-Netflix/Netflix-2018-2/wiki/L%C3%A9xicos#usuario) do [Netflix](./Léxicos#netflix) que deseja [fazer *download*](https://github.com/Requisitos-Netflix/Netflix-2018-2/wiki/L%C3%A9xicos#download) de determinado [filme](https://github.com/Requisitos-Netflix/Netflix-2018-2/wiki/L%C3%A9xicos#filme), [série](https://github.com/Requisitos-Netflix/Netflix-2018-2/wiki/L%C3%A9xicos#serie) ou [documentário](./Léxicos#documentario) para assistir quando desejar sem haver a necessidade de ter conexão com a internet.
+**Objetivo**| Descrever o processo realizado por um [usuário](./Léxicos#usuario) do [Netflix](./Léxicos#netflix) que deseja [fazer *download*](./Léxicos#download) de determinado [filme](./Léxicos#filme), [série](./Léxicos#serie) ou [documentário](./Léxicos#documentario) para assistir quando desejar sem haver a necessidade de ter conexão com a internet.
 **Ator(es)**| [Usuario](./Léxicos#usuario).
 **Recursos**| Dispositivo que possibilite a utilização da plataforma web ou mobile;<br/>Espaço de armazenamento no dispositivo suficiente para armazenamento do video.
-**Pré-condições**| Acesso à internet (no momento do [*download*](https://github.com/Requisitos-Netflix/Netflix-2018-2/wiki/L%C3%A9xicos#download)), acesso ao [Netflix](./Léxicos#netflix), estar logado, possuir um [perfil](https://github.com/Requisitos-Netflix/Netflix-2018-2/wiki/L%C3%A9xicos#perfil) na [conta](https://github.com/Requisitos-Netflix/Netflix-2018-2/wiki/L%C3%A9xicos#conta) e possuir espaço suficiente de armazenamento no dispositivo para armazenamento do vídeo.
-**Pós-condições**| [Usuario](./Léxicos#usuario) usando o [perfil](https://github.com/Requisitos-Netflix/Netflix-2018-2/wiki/L%C3%A9xicos#perfil) escolhido para assistir o conteúdo armazenado.
-**Episódios**| [Usuario](./Léxicos#usuario) acessa o [Netflix](./Léxicos#netflix);<br/>[Usuario](./Léxicos#usuario) escolhe o [perfil](https://github.com/Requisitos-Netflix/Netflix-2018-2/wiki/L%C3%A9xicos#perfil) a ser utilizado;<br/>[Usuario](./Léxicos#usuario) é redirecionado à página principal do [perfil](https://github.com/Requisitos-Netflix/Netflix-2018-2/wiki/L%C3%A9xicos#perfil) escolhido;<br/>[Usuario](./Léxicos#usuario) seleciona o [título](https://github.com/Requisitos-Netflix/Netflix-2018-2/wiki/L%C3%A9xicos#titulo) a ser armazenado no seu dispositivo;<br/>O [download](https://github.com/Requisitos-Netflix/Netflix-2018-2/wiki/L%C3%A9xicos#download) do vídeo é realizado de acordo com o tamanho do arquivo e com a velocidade da conexão com a internet e está pronto para ser reproduzido.
+**Pré-condições**| Acesso à internet (no momento do [*download*](./Léxicos#download)), acesso ao [Netflix](./Léxicos#netflix), estar logado, possuir um [perfil](./Léxicos#perfil) na [conta](./Léxicos#conta) e possuir espaço suficiente de armazenamento no dispositivo para armazenamento do vídeo.
+**Pós-condições**| [Usuario](./Léxicos#usuario) usando o [perfil](./Léxicos#perfil) escolhido para assistir o conteúdo armazenado.
+**Episódios**| [Usuario](./Léxicos#usuario) acessa o [Netflix](./Léxicos#netflix);<br/>[Usuario](./Léxicos#usuario) escolhe o [perfil](./Léxicos#perfil) a ser utilizado;<br/>[Usuario](./Léxicos#usuario) é redirecionado à página principal do [perfil](./Léxicos#perfil) escolhido;<br/>[Usuario](./Léxicos#usuario) seleciona o [título](./Léxicos#titulo) a ser armazenado no seu dispositivo;<br/>O [download](./Léxicos#download) do vídeo é realizado de acordo com o tamanho do arquivo e com a velocidade da conexão com a internet e está pronto para ser reproduzido.
 **Exceções**| Rede utilizada restringir o [*download*](./Léxicos#streaming);<br/>Vídeo restrito por [controle parental](./Léxicos#controle_dos_pais) que so pode ser acessado via [PIN](./Léxicos#PIN).
 ---
 
-**Título**| <a name='minhalista'> Criar ['Minha Lista'](https://github.com/Requisitos-Netflix/Netflix-2018-2/wiki/L%C3%A9xicos#minha_lista)</a>|  
+**Título**| <a name='minhalista'> Criar ['Minha Lista'](./Léxicos#minha_lista)</a>|  
 -|-
-**Objetivo**| Descrever o processo realizado por um [usuário](https://github.com/Requisitos-Netflix/Netflix-2018-2/wiki/L%C3%A9xicos#usuario) do [Netflix](./Léxicos#netflix) para criar uma lista de [filmes](https://github.com/Requisitos-Netflix/Netflix-2018-2/wiki/L%C3%A9xicos#filme), [séries](https://github.com/Requisitos-Netflix/Netflix-2018-2/wiki/L%C3%A9xicos#serie) ou [documentário](./Léxicos#documentario)s que deseja assistir posteriormente.
+**Objetivo**| Descrever o processo realizado por um [usuário](./Léxicos#usuario) do [Netflix](./Léxicos#netflix) para criar uma lista de [filmes](./Léxicos#filme), [séries](./Léxicos#serie) ou [documentário](./Léxicos#documentario)s que deseja assistir posteriormente.
 **Ator(es)**| [Usuario](./Léxicos#usuario).
 **Recursos**| Dispositivo que possibilite a utilização da plataforma web ou mobile;
-**Pré-condições**| Acesso à internet, acesso ao [Netflix](./Léxicos#netflix), estar logado, possuir um [perfil](https://github.com/Requisitos-Netflix/Netflix-2018-2/wiki/L%C3%A9xicos#perfil) na [conta](https://github.com/Requisitos-Netflix/Netflix-2018-2/wiki/L%C3%A9xicos#conta).
-**Pós-condições**| [Usuario](./Léxicos#usuario) usando o [perfil](https://github.com/Requisitos-Netflix/Netflix-2018-2/wiki/L%C3%A9xicos#perfil) escolhido ver a [sua lista](https://github.com/Requisitos-Netflix/Netflix-2018-2/wiki/L%C3%A9xicos#minha_lista).
-**Episódios**| [Usuario](./Léxicos#usuario) acessa o Netflix;<br/>[Usuario](./Léxicos#usuario) escolhe o [perfil](https://github.com/Requisitos-Netflix/Netflix-2018-2/wiki/L%C3%A9xicos#perfil) a ser utilizado;<br/>[Usuario](./Léxicos#usuario) é redirecionado à página principal do [perfil](https://github.com/Requisitos-Netflix/Netflix-2018-2/wiki/L%C3%A9xicos#perfil) escolhido;<br/>[Usuario](./Léxicos#usuario) seleciona o [título](https://github.com/Requisitos-Netflix/Netflix-2018-2/wiki/L%C3%A9xicos#titulo) a ser colocado na [sua lista](https://github.com/Requisitos-Netflix/Netflix-2018-2/wiki/L%C3%A9xicos#minha_lista);<br/>
+**Pré-condições**| Acesso à internet, acesso ao [Netflix](./Léxicos#netflix), estar logado, possuir um [perfil](./Léxicos#perfil) na [conta](./Léxicos#conta).
+**Pós-condições**| [Usuario](./Léxicos#usuario) usando o [perfil](./Léxicos#perfil) escolhido ver a [sua lista](./Léxicos#minha_lista).
+**Episódios**| [Usuario](./Léxicos#usuario) acessa o Netflix;<br/>[Usuario](./Léxicos#usuario) escolhe o [perfil](./Léxicos#perfil) a ser utilizado;<br/>[Usuario](./Léxicos#usuario) é redirecionado à página principal do [perfil](./Léxicos#perfil) escolhido;<br/>[Usuario](./Léxicos#usuario) seleciona o [título](./Léxicos#titulo) a ser colocado na [sua lista](./Léxicos#minha_lista);<br/>
 ---
 
-**Título**| <a name='pesquisartitulo'>Pesquisar [título](https://github.com/Requisitos-Netflix/Netflix-2018-2/wiki/L%C3%A9xicos#titulo) por nome</a>|  
+**Título**| <a name='pesquisartitulo'>Pesquisar [título](./Léxicos#titulo) por nome</a>|  
 -|-
-**Objetivo**| Descrever o processo realizado por um [usuário](https://github.com/Requisitos-Netflix/Netflix-2018-2/wiki/L%C3%A9xicos#usuario) do [Netflix](./Léxicos#netflix) para pesquisar um [título](https://github.com/Requisitos-Netflix/Netflix-2018-2/wiki/L%C3%A9xicos#titulo) no [catálogo](https://github.com/Requisitos-Netflix/Netflix-2018-2/wiki/L%C3%A9xicos#catalogo) digitando o nome do [conteúdo](https://github.com/Requisitos-Netflix/Netflix-2018-2/wiki/L%C3%A9xicos#conteudo) desejado.
+**Objetivo**| Descrever o processo realizado por um [usuário](./Léxicos#usuario) do [Netflix](./Léxicos#netflix) para pesquisar um [título](./Léxicos#titulo) no [catálogo](./Léxicos#catalogo) digitando o nome do [conteúdo](./Léxicos#conteudo) desejado.
 **Ator(es)**| [Usuario](./Léxicos#usuario).
 **Recursos**| Dispositivo que possibilite a utilização da plataforma web ou mobile;
-**Pré-condições**| Acesso à internet, acesso ao Netflix, estar logado, possuir um [perfil](https://github.com/Requisitos-Netflix/Netflix-2018-2/wiki/L%C3%A9xicos#perfil) na [conta](https://github.com/Requisitos-Netflix/Netflix-2018-2/wiki/L%C3%A9xicos#conta).
-**Pós-condições**| [Usuario](./Léxicos#usuario) usando o [perfil](https://github.com/Requisitos-Netflix/Netflix-2018-2/wiki/L%C3%A9xicos#perfil) escolhido ver os resultados da pesquisa referente ao que foi digitado.
-**Episódios**| [Usuario](./Léxicos#usuario) acessa o [Netflix](./Léxicos#netflix);<br/>[Usuario](./Léxicos#usuario) escolhe o [perfil](https://github.com/Requisitos-Netflix/Netflix-2018-2/wiki/L%C3%A9xicos#perfil) a ser utilizado;<br/>[Usuario](./Léxicos#usuario) é redirecionado à página principal do [perfil](https://github.com/Requisitos-Netflix/Netflix-2018-2/wiki/L%C3%A9xicos#perfil) escolhido;<br/>[Usuario](./Léxicos#usuario) clica no botão em formato de lupa no canto superior direito e digita o nome do [título](https://github.com/Requisitos-Netflix/Netflix-2018-2/wiki/L%C3%A9xicos#titulo) a ser pesquisado;<br/>[Usuario](./Léxicos#usuario) seleciona na lista de resultados o [título](https://github.com/Requisitos-Netflix/Netflix-2018-2/wiki/L%C3%A9xicos#titulo) desejado.
+**Pré-condições**| Acesso à internet, acesso ao Netflix, estar logado, possuir um [perfil](./Léxicos#perfil) na [conta](./Léxicos#conta).
+**Pós-condições**| [Usuario](./Léxicos#usuario) usando o [perfil](./Léxicos#perfil) escolhido ver os resultados da pesquisa referente ao que foi digitado.
+**Episódios**| [Usuario](./Léxicos#usuario) acessa o [Netflix](./Léxicos#netflix);<br/>[Usuario](./Léxicos#usuario) escolhe o [perfil](./Léxicos#perfil) a ser utilizado;<br/>[Usuario](./Léxicos#usuario) é redirecionado à página principal do [perfil](./Léxicos#perfil) escolhido;<br/>[Usuario](./Léxicos#usuario) clica no botão em formato de lupa no canto superior direito e digita o nome do [título](./Léxicos#titulo) a ser pesquisado;<br/>[Usuario](./Léxicos#usuario) seleciona na lista de resultados o [título](./Léxicos#titulo) desejado.
 ---
 
-**Título**| <a name='dub'>Alterar dublagem do [Streaming](https://github.com/Requisitos-Netflix/Netflix-2018-2/wiki/L%C3%A9xicos#streaming)</a>|  
+**Título**| <a name='dub'>Alterar dublagem do [Streaming](./Léxicos#streaming)</a>|  
 -|-
-**Objetivo**| Alterar a língua da dublagem do [conteúdo](https://github.com/Requisitos-Netflix/Netflix-2018-2/wiki/L%C3%A9xicos#conteudo) que está sendo assistido.
+**Objetivo**| Alterar a língua da dublagem do [conteúdo](./Léxicos#conteudo) que está sendo assistido.
 **Ator(es)**| [Usuario](./Léxicos#usuario), Netflix.
 **Recursos**| Dispositivo que possibilite a utilização da plataforma web ou mobile.
-**Pré-condições**| Acesso à internet, acesso ao [Netflix](./Léxicos#netflix), estar logado e possuir um [Perfil](https://github.com/Requisitos-Netflix/Netflix-2018-2/wiki/L%C3%A9xicos#perfil) na [Conta](https://github.com/Requisitos-Netflix/Netflix-2018-2/wiki/L%C3%A9xicos#conta), estar assistindo a algum [Conteúdo](https://github.com/Requisitos-Netflix/Netflix-2018-2/wiki/L%C3%A9xicos#conteudo).
+**Pré-condições**| Acesso à internet, acesso ao [Netflix](./Léxicos#netflix), estar logado e possuir um [Perfil](./Léxicos#perfil) na [Conta](./Léxicos#conta), estar assistindo a algum [Conteúdo](./Léxicos#conteudo).
 **Pós-condições**| [Usuario](./Léxicos#usuario) ouve a dublagem com a língua selecionada.
-**Episódios**| [Usuario](./Léxicos#usuario) acessa o Netflix.<br/>Usuário seleciona um [Título](https://github.com/Requisitos-Netflix/Netflix-2018-2/wiki/L%C3%A9xicos#titulo).<br/>[Usuario](./Léxicos#usuario) clica em alterar linguagem.<br/>O [streaming](https://github.com/Requisitos-Netflix/Netflix-2018-2/wiki/L%C3%A9xicos#streaming) começa a ter aúdio com a linguagem escolhida.
+**Episódios**| [Usuario](./Léxicos#usuario) acessa o Netflix.<br/>Usuário seleciona um [Título](./Léxicos#titulo).<br/>[Usuario](./Léxicos#usuario) clica em alterar linguagem.<br/>O [streaming](./Léxicos#streaming) começa a ter aúdio com a linguagem escolhida.
 ---
 
-**Título**| <a name='leg'>Alterar legenda do [Streaming](https://github.com/Requisitos-Netflix/Netflix-2018-2/wiki/L%C3%A9xicos#streaming)</a>|  
+**Título**| <a name='leg'>Alterar legenda do [Streaming](./Léxicos#streaming)</a>|  
 -|-
-**Objetivo**| Alterar a língua da legenda do [conteúdo](https://github.com/Requisitos-Netflix/Netflix-2018-2/wiki/L%C3%A9xicos#conteudo) que está sendo assistido.
+**Objetivo**| Alterar a língua da legenda do [conteúdo](./Léxicos#conteudo) que está sendo assistido.
 **Ator(es)**| [Usuario](./Léxicos#usuario),[Netflix](./Léxicos#netflix).
 **Recursos**| Dispositivo que possibilite a utilização da plataforma web ou mobile.
-**Pré-condições**| Acesso à internet, acesso ao [Netflix](./Léxicos#netflix), estar logado e possuir um [Perfil](https://github.com/Requisitos-Netflix/Netflix-2018-2/wiki/L%C3%A9xicos#perfil) na [Conta](https://github.com/Requisitos-Netflix/Netflix-2018-2/wiki/L%C3%A9xicos#conta), estar assistindo a algum [Conteúdo](https://github.com/Requisitos-Netflix/Netflix-2018-2/wiki/L%C3%A9xicos#conteudo).
+**Pré-condições**| Acesso à internet, acesso ao [Netflix](./Léxicos#netflix), estar logado e possuir um [Perfil](./Léxicos#perfil) na [Conta](./Léxicos#conta), estar assistindo a algum [Conteúdo](./Léxicos#conteudo).
 **Pós-condições**| [Usuario](./Léxicos#usuario) verá a legenda com a língua selecionada.
-**Episódios**| [Usuario](./Léxicos#usuario) acessa o Netflix.<br/>[Usuario](./Léxicos#usuario) seleciona um [Título](https://github.com/Requisitos-Netflix/Netflix-2018-2/wiki/L%C3%A9xicos#titulo).<br/>[Usuario](./Léxicos#usuario) clica em alterar linguagem da legenda.<br/>O [streaming](https://github.com/Requisitos-Netflix/Netflix-2018-2/wiki/L%C3%A9xicos#streaming) começa a ter legenda com a linguagem escolhida.
+**Episódios**| [Usuario](./Léxicos#usuario) acessa o Netflix.<br/>[Usuario](./Léxicos#usuario) seleciona um [Título](./Léxicos#titulo).<br/>[Usuario](./Léxicos#usuario) clica em alterar linguagem da legenda.<br/>O [streaming](./Léxicos#streaming) começa a ter legenda com a linguagem escolhida.
 ---
 
-**Título**| <a name='assinatura'>Alterar pacote da [Assinatura](https://github.com/Requisitos-Netflix/Netflix-2018-2/wiki/L%C3%A9xicos#assinatura)</a>|  
+**Título**| <a name='assinatura'>Alterar pacote da [Assinatura](./Léxicos#assinatura)</a>|  
 -|-
-**Objetivo**| Alterar o pacote da [assinatura](https://github.com/Requisitos-Netflix/Netflix-2018-2/wiki/L%C3%A9xicos#assinatura) do [usuário](https://github.com/Requisitos-Netflix/Netflix-2018-2/wiki/L%C3%A9xicos#usuario).
+**Objetivo**| Alterar o pacote da [assinatura](./Léxicos#assinatura) do [usuário](./Léxicos#usuario).
 **Ator(es)**| [Usuario](./Léxicos#usuario), [Netflix](./Léxicos#netflix).
 **Recursos**| Dispositivo que possibilite a utilização da plataforma web ou mobile.
-**Pré-condições**| Acesso à internet, acesso ao [Netflix](./Léxicos#netflix), estar [logado](./Léxicos#login) e possuir um [Perfil](https://github.com/Requisitos-Netflix/Netflix-2018-2/wiki/L%C3%A9xicos#perfil) na [Conta](https://github.com/Requisitos-Netflix/Netflix-2018-2/wiki/L%C3%A9xicos#conta).
+**Pré-condições**| Acesso à internet, acesso ao [Netflix](./Léxicos#netflix), estar [logado](./Léxicos#login) e possuir um [Perfil](./Léxicos#perfil) na [Conta](./Léxicos#conta).
 **Pós-condições**| [Usuario](./Léxicos#usuario) terá novos privilégios na plataforma ou perderá alguns privilégios.
-**Episódios**| [Usuario](./Léxicos#usuario) acessa o Netflix.<br/>[Usuario](./Léxicos#usuario) entra nas configurações da [Conta](https://github.com/Requisitos-Netflix/Netflix-2018-2/wiki/L%C3%A9xicos#conta).<br/> o [Usuario](./Léxicos#usuario) seleciona um novo pacote.<br/>O [Usuario](./Léxicos#usuario) confirma o novo pacote.
+**Episódios**| [Usuario](./Léxicos#usuario) acessa o Netflix.<br/>[Usuario](./Léxicos#usuario) entra nas configurações da [Conta](./Léxicos#conta).<br/> o [Usuario](./Léxicos#usuario) seleciona um novo pacote.<br/>O [Usuario](./Léxicos#usuario) confirma o novo pacote.
 ---
 
-**Título**| <a name='excluir'>Excluir [Perfil](https://github.com/Requisitos-Netflix/Netflix-2018-2/wiki/L%C3%A9xicos#perfil)</a>|  
+**Título**| <a name='excluir'>Excluir [Perfil](./Léxicos#perfil)</a>|  
 -|-
-**Objetivo**| Descrever o processo realizado por um [Usuario](./Léxicos#usuario) do [Netflix](./Léxicos#netflix), que quer excluir um [perfil](https://github.com/Requisitos-Netflix/Netflix-2018-2/wiki/L%C3%A9xicos#perfil) no [Netflix](./Léxicos#netflix).
+**Objetivo**| Descrever o processo realizado por um [Usuario](./Léxicos#usuario) do [Netflix](./Léxicos#netflix), que quer excluir um [perfil](./Léxicos#perfil) no [Netflix](./Léxicos#netflix).
 **Ator(es)**| [Usuario](./Léxicos#usuario), [Netflix](./Léxicos#netflix).
 **Recursos**| Dispositivo que possibilite a utilização da plataforma web ou mobile.
-**Pré-condições**| Acesso à internet, acesso ao [Netflix](./Léxicos#netflix), estar logado e possuir mais de um [perfil](https://github.com/Requisitos-Netflix/Netflix-2018-2/wiki/L%C3%A9xicos#perfil) na conta.
-**Pós-condições**| [Usuario](./Léxicos#usuario) [exclui](#) o [perfil](https://github.com/Requisitos-Netflix/Netflix-2018-2/wiki/L%C3%A9xicos#perfil)  com êxito.
-**Episódios**| [Usuario](./Léxicos#usuario) acessa o Netflix.<br/>[Usuario](./Léxicos#usuario) clica em "Gerenciar Perfis".<br/>[Usuario](./Léxicos#usuario) clica em um avatar diferente do [perfil](https://github.com/Requisitos-Netflix/Netflix-2018-2/wiki/L%C3%A9xicos#perfil) principal.<br/>[Usuario](./Léxicos#usuario) clica em excluir.<br/>[Usuario](./Léxicos#usuario) confirma a exclusão.
+**Pré-condições**| Acesso à internet, acesso ao [Netflix](./Léxicos#netflix), estar logado e possuir mais de um [perfil](./Léxicos#perfil) na conta.
+**Pós-condições**| [Usuario](./Léxicos#usuario) [exclui](#) o [perfil](./Léxicos#perfil)  com êxito.
+**Episódios**| [Usuario](./Léxicos#usuario) acessa o Netflix.<br/>[Usuario](./Léxicos#usuario) clica em "Gerenciar Perfis".<br/>[Usuario](./Léxicos#usuario) clica em um avatar diferente do [perfil](./Léxicos#perfil) principal.<br/>[Usuario](./Léxicos#usuario) clica em excluir.<br/>[Usuario](./Léxicos#usuario) confirma a exclusão.
 **Exceções**| [Usuario](./Léxicos#usuario) não ter mais [perfis](./Léxicos#perfil) para excluir.
 ---
 
-**Título**| <a name='excluirdownload'>Excluir [*download*](https://github.com/Requisitos-Netflix/Netflix-2018-2/wiki/L%C3%A9xicos#download) do vídeo</a>|  
+**Título**| <a name='excluirdownload'>Excluir [*download*](./Léxicos#download) do vídeo</a>|  
 -|-
-**Objetivo**| Descrever o processo realizado por um [usuário](https://github.com/Requisitos-Netflix/Netflix-2018-2/wiki/L%C3%A9xicos#usuario) do [Netflix](./Léxicos#netflix) que deseja excluir [*download*](https://github.com/Requisitos-Netflix/Netflix-2018-2/wiki/L%C3%A9xicos#download) de determinado [filme](https://github.com/Requisitos-Netflix/Netflix-2018-2/wiki/L%C3%A9xicos#filme), [série](https://github.com/Requisitos-Netflix/Netflix-2018-2/wiki/L%C3%A9xicos#serie) ou [documentário](./Léxicos#documentario) que seu [*download*](https://github.com/Requisitos-Netflix/Netflix-2018-2/wiki/L%C3%A9xicos#download) foi feito anteriormente.
+**Objetivo**| Descrever o processo realizado por um [usuário](./Léxicos#usuario) do [Netflix](./Léxicos#netflix) que deseja excluir [*download*](./Léxicos#download) de determinado [filme](./Léxicos#filme), [série](./Léxicos#serie) ou [documentário](./Léxicos#documentario) que seu [*download*](./Léxicos#download) foi feito anteriormente.
 **Ator(es)**| [Usuario](./Léxicos#usuario).
 **Recursos**| Dispositivo que possibilite a utilização da plataforma web ou mobile do Netflix.<br/>
-**Pré-condições**| Acesso à internet (no momento do [login](./Léxicos#login)), acesso ao [Netflix](./Léxicos#netflix), estar logado, possuir um [perfil](https://github.com/Requisitos-Netflix/Netflix-2018-2/wiki/L%C3%A9xicos#perfil) na [conta](https://github.com/Requisitos-Netflix/Netflix-2018-2/wiki/L%C3%A9xicos#conta) e ter selecionado um [perfil](https://github.com/Requisitos-Netflix/Netflix-2018-2/wiki/L%C3%A9xicos#perfil).
-**Pós-condições**| [Usuario](./Léxicos#usuario) usando o [perfil](https://github.com/Requisitos-Netflix/Netflix-2018-2/wiki/L%C3%A9xicos#perfil) escolhido para excluir o conteúdo armazenado.
-**Episódios**| [Usuario](./Léxicos#usuario) acessa o Netflix.<br/>[Usuario](./Léxicos#usuario) escolhe o [perfil](https://github.com/Requisitos-Netflix/Netflix-2018-2/wiki/L%C3%A9xicos#perfil) a ser utilizado.<br/>[Usuario](./Léxicos#usuario) é redirecionado à página principal do [perfil](https://github.com/Requisitos-Netflix/Netflix-2018-2/wiki/L%C3%A9xicos#perfil) escolhido.<br/>[Usuario](./Léxicos#usuario) seleciona a aba [Meus *downloads*](https://github.com/Requisitos-Netflix/Netflix-2018-2/wiki/L%C3%A9xicos#download). <br/> [Usuario](./Léxicos#usuario) seleciona o titulo que deseja excluir. <br/> [Usuario](./Léxicos#usuario) seleciona opção de excluir download.
+**Pré-condições**| Acesso à internet (no momento do [login](./Léxicos#login)), acesso ao [Netflix](./Léxicos#netflix), estar logado, possuir um [perfil](./Léxicos#perfil) na [conta](./Léxicos#conta) e ter selecionado um [perfil](./Léxicos#perfil).
+**Pós-condições**| [Usuario](./Léxicos#usuario) usando o [perfil](./Léxicos#perfil) escolhido para excluir o conteúdo armazenado.
+**Episódios**| [Usuario](./Léxicos#usuario) acessa o Netflix.<br/>[Usuario](./Léxicos#usuario) escolhe o [perfil](./Léxicos#perfil) a ser utilizado.<br/>[Usuario](./Léxicos#usuario) é redirecionado à página principal do [perfil](./Léxicos#perfil) escolhido.<br/>[Usuario](./Léxicos#usuario) seleciona a aba [Meus *downloads*](./Léxicos#download). <br/> [Usuario](./Léxicos#usuario) seleciona o titulo que deseja excluir. <br/> [Usuario](./Léxicos#usuario) seleciona opção de excluir download.
 **Exceções**| [Usuario](./Léxicos#usuario) não ter mais [downloads](./Léxicos#download) para excluir.
 ---
 
 **Título**| <a name='classificartitulo'>Classificar título</a>|  
 -|-
-**Objetivo**| Descrever o processo realizado por um [usuário](https://github.com/Requisitos-Netflix/Netflix-2018-2/wiki/L%C3%A9xicos#usuario) do [Netflix](./Léxicos#netflix) que deseja avaliar determinado [filme](https://github.com/Requisitos-Netflix/Netflix-2018-2/wiki/L%C3%A9xicos#filme), [série](https://github.com/Requisitos-Netflix/Netflix-2018-2/wiki/L%C3%A9xicos#serie) ou [documentário](./Léxicos#documentario) que se encontra no catálogo.
+**Objetivo**| Descrever o processo realizado por um [usuário](./Léxicos#usuario) do [Netflix](./Léxicos#netflix) que deseja avaliar determinado [filme](./Léxicos#filme), [série](./Léxicos#serie) ou [documentário](./Léxicos#documentario) que se encontra no catálogo.
 **Ator(es)**| [Usuario](./Léxicos#usuario).
 **Recursos**| Dispositivo que possibilite a utilização da plataforma web ou mobile do Netflix.<br/>
-**Pré-condições**| Acesso à internet (no momento do [login](./Léxicos#login)), acesso ao [Netflix](./Léxicos#netflix), estar logado, possuir um [perfil](https://github.com/Requisitos-Netflix/Netflix-2018-2/wiki/L%C3%A9xicos#perfil) na [conta](https://github.com/Requisitos-Netflix/Netflix-2018-2/wiki/L%C3%A9xicos#conta) e ter selecionado um [perfil](https://github.com/Requisitos-Netflix/Netflix-2018-2/wiki/L%C3%A9xicos#perfil).
+**Pré-condições**| Acesso à internet (no momento do [login](./Léxicos#login)), acesso ao [Netflix](./Léxicos#netflix), estar logado, possuir um [perfil](./Léxicos#perfil) na [conta](./Léxicos#conta) e ter selecionado um [perfil](./Léxicos#perfil).
 **Pós-condições**| [Usuario](./Léxicos#usuario) avaliando o título com êxito.
-**Episódios**| [Usuario](./Léxicos#usuario) acessa o Netflix.<br/>[Usuario](./Léxicos#usuario) escolhe o [perfil](https://github.com/Requisitos-Netflix/Netflix-2018-2/wiki/L%C3%A9xicos#perfil) a ser utilizado.<br/>[Usuario](./Léxicos#usuario) é redirecionado à página principal do [perfil](https://github.com/Requisitos-Netflix/Netflix-2018-2/wiki/L%C3%A9xicos#perfil) escolhido.<br/>[Usuario](./Léxicos#usuario) seleciona o título que deseja avaliar. <br/>[Usuario](./Léxicos#usuario) seleciona a opção classifique.<br/>[Usuario](./Léxicos#usuario) avalia o título.
+**Episódios**| [Usuario](./Léxicos#usuario) acessa o Netflix.<br/>[Usuario](./Léxicos#usuario) escolhe o [perfil](./Léxicos#perfil) a ser utilizado.<br/>[Usuario](./Léxicos#usuario) é redirecionado à página principal do [perfil](./Léxicos#perfil) escolhido.<br/>[Usuario](./Léxicos#usuario) seleciona o título que deseja avaliar. <br/>[Usuario](./Léxicos#usuario) seleciona a opção classifique.<br/>[Usuario](./Léxicos#usuario) avalia o título.
 ---
 
 **Título**| <a name='alterarqualidade'>Alterar qualidade do [player](./Léxicos#player) na plataforma web</a> |  
 -|-
-**Objetivo**| Alterar a qualidade de video no [player](./Léxicos#player) através da [plataforma web](https://github.com/Requisitos-Netflix/Netflix-2018-2/wiki/L%C3%A9xicos#web)
+**Objetivo**| Alterar a qualidade de video no [player](./Léxicos#player) através da [plataforma web](./Léxicos#web)
 **Ator(es)**| [Usuario](./Léxicos#usuario), [Netflix](./Léxicos#netflix).
 **Recursos**| Dispositivo que possibilite a utilização da plataforma web .
-**Pré-condições**| Acesso à internet, acesso ao Netflix, estar logado e possuir um [Perfil](https://github.com/Requisitos-Netflix/Netflix-2018-2/wiki/L%C3%A9xicos#perfil) na [Conta](https://github.com/Requisitos-Netflix/Netflix-2018-2/wiki/L%C3%A9xicos#conta).
-**Pós-condições**| [Usuario](./Léxicos#usuario) terá a qualidade do [Streaming](https://github.com/Requisitos-Netflix/Netflix-2018-2/wiki/L%C3%A9xicos#streaming) estará pré-definida.|
-**Episódios**| [Usuario](./Léxicos#usuario) acessa o Netflix.<br/>[Usuario](./Léxicos#usuario) entra nas configurações da [Conta](https://github.com/Requisitos-Netflix/Netflix-2018-2/wiki/L%C3%A9xicos#conta).<br/> o [Usuario](./Léxicos#usuario) entra em configurações de reprodução.<br/>O [Usuario](./Léxicos#usuario) seleciona entre qualidade automática, baixa, média e alta.<br/>O [Usuario](./Léxicos#usuario) clica em salvar.
+**Pré-condições**| Acesso à internet, acesso ao Netflix, estar logado e possuir um [Perfil](./Léxicos#perfil) na [Conta](./Léxicos#conta).
+**Pós-condições**| [Usuario](./Léxicos#usuario) terá a qualidade do [Streaming](./Léxicos#streaming) estará pré-definida.|
+**Episódios**| [Usuario](./Léxicos#usuario) acessa o Netflix.<br/>[Usuario](./Léxicos#usuario) entra nas configurações da [Conta](./Léxicos#conta).<br/> o [Usuario](./Léxicos#usuario) entra em configurações de reprodução.<br/>O [Usuario](./Léxicos#usuario) seleciona entre qualidade automática, baixa, média e alta.<br/>O [Usuario](./Léxicos#usuario) clica em salvar.
 ---
 
 **Título**| <a name='alterarqualidadem'>Alterar qualiade do [player](./Léxicos#player) na plataforma mobile</a> |  
@@ -282,40 +283,40 @@
 **Objetivo**| Alterar a qualidade de video no [player](./Léxicos#player) através da plataforma mobile
 **Ator(es)**| [Usuario](./Léxicos#usuario), [Netflix](./Léxicos#netflix).
 **Recursos**| Dispositivo que possibilite a utilização da plataforma mobile .
-**Pré-condições**| Acesso à internet, acesso ao Netflix, estar logado e possuir um [Perfil](https://github.com/Requisitos-Netflix/Netflix-2018-2/wiki/L%C3%A9xicos#perfil) na [Conta](https://github.com/Requisitos-Netflix/Netflix-2018-2/wiki/L%C3%A9xicos#conta).
-**Pós-condições**| [Usuario](./Léxicos#usuario) terá a qualidade do [Streaming](https://github.com/Requisitos-Netflix/Netflix-2018-2/wiki/L%C3%A9xicos#streaming) estará pré-definida.|
-**Episódios**| [Usuario](./Léxicos#usuario) acessa o Netflix.<br/>[Usuario](./Léxicos#usuario) entra no [menu "mais"](./Léxicos#Menu_mais) do app.<br/> o [Usuario](./Léxicos#usuario) entra em [Conta](https://github.com/Requisitos-Netflix/Netflix-2018-2/wiki/L%C3%A9xicos#conta) no app<br/>o [Usuario](./Léxicos#usuario) entra em configurações de reprodução.<br/>O [Usuario](./Léxicos#usuario) seleciona entre qualidade automática, baixa, média e alta.<br/>O [Usuario](./Léxicos#usuario) clica em salvar.
+**Pré-condições**| Acesso à internet, acesso ao Netflix, estar logado e possuir um [Perfil](./Léxicos#perfil) na [Conta](./Léxicos#conta).
+**Pós-condições**| [Usuario](./Léxicos#usuario) terá a qualidade do [Streaming](./Léxicos#streaming) estará pré-definida.|
+**Episódios**| [Usuario](./Léxicos#usuario) acessa o Netflix.<br/>[Usuario](./Léxicos#usuario) entra no [menu "mais"](./Léxicos#Menu_mais) do app.<br/> o [Usuario](./Léxicos#usuario) entra em [Conta](./Léxicos#conta) no app<br/>o [Usuario](./Léxicos#usuario) entra em configurações de reprodução.<br/>O [Usuario](./Léxicos#usuario) seleciona entre qualidade automática, baixa, média e alta.<br/>O [Usuario](./Léxicos#usuario) clica em salvar.
 ---
 
 **Título**| <a name='compartilhart'>Compartilhar título</a>|  
 -|-
-**Objetivo**| Descrever o processo realizado por um [usuário](https://github.com/Requisitos-Netflix/Netflix-2018-2/wiki/L%C3%A9xicos#usuario) do [Netflix](./Léxicos#netflix) que deseja compartilhar determinado [filme](https://github.com/Requisitos-Netflix/Netflix-2018-2/wiki/L%C3%A9xicos#filme), [série](https://github.com/Requisitos-Netflix/Netflix-2018-2/wiki/L%C3%A9xicos#serie) ou [documentário](./Léxicos#documentario) que se encontra no catálogo.
+**Objetivo**| Descrever o processo realizado por um [usuário](./Léxicos#usuario) do [Netflix](./Léxicos#netflix) que deseja compartilhar determinado [filme](./Léxicos#filme), [série](./Léxicos#serie) ou [documentário](./Léxicos#documentario) que se encontra no catálogo.
 **Ator(es)**| [Usuario](./Léxicos#usuario).
 **Recursos**| Dispositivo que possibilite a utilização da plataforma mobile do [Netflix](./Léxicos#netflix).<br/>
-**Pré-condições**| Acesso à internet (no momento do [login](./Léxicos#login)), acesso ao [Netflix](./Léxicos#netflix), estar logado, possuir um [perfil](https://github.com/Requisitos-Netflix/Netflix-2018-2/wiki/L%C3%A9xicos#perfil) na [conta](https://github.com/Requisitos-Netflix/Netflix-2018-2/wiki/L%C3%A9xicos#conta) e ter selecionado um [perfil](https://github.com/Requisitos-Netflix/Netflix-2018-2/wiki/L%C3%A9xicos#perfil).
+**Pré-condições**| Acesso à internet (no momento do [login](./Léxicos#login)), acesso ao [Netflix](./Léxicos#netflix), estar logado, possuir um [perfil](./Léxicos#perfil) na [conta](./Léxicos#conta) e ter selecionado um [perfil](./Léxicos#perfil).
 **Pós-condições**| [Usuario](./Léxicos#usuario) compartilhando o título com êxito.
-**Episódios**| [Usuario](./Léxicos#usuario) acessa o Netflix.<br/>[Usuario](./Léxicos#usuario) escolhe o [perfil](https://github.com/Requisitos-Netflix/Netflix-2018-2/wiki/L%C3%A9xicos#perfil) a ser utilizado.<br/>[Usuario](./Léxicos#usuario) é redirecionado à página principal do [perfil](https://github.com/Requisitos-Netflix/Netflix-2018-2/wiki/L%C3%A9xicos#perfil) escolhido.<br/>[Usuario](./Léxicos#usuario) seleciona o título que deseja compartilhar. <br/>[Usuario](./Léxicos#usuario) seleciona a opção compartilhar.<br/>[Usuario](./Léxicos#usuario) compartilha o título.
+**Episódios**| [Usuario](./Léxicos#usuario) acessa o Netflix.<br/>[Usuario](./Léxicos#usuario) escolhe o [perfil](./Léxicos#perfil) a ser utilizado.<br/>[Usuario](./Léxicos#usuario) é redirecionado à página principal do [perfil](./Léxicos#perfil) escolhido.<br/>[Usuario](./Léxicos#usuario) seleciona o título que deseja compartilhar. <br/>[Usuario](./Léxicos#usuario) seleciona a opção compartilhar.<br/>[Usuario](./Léxicos#usuario) compartilha o título.
 **Exceções**| [Usuario](./Léxicos#usuario) não ter selecionado nenhum [título](./Léxicos#titulo).
 ---
 
 **Título**| <a name='akids'>Acessar seção kids</a>|  
 -|-
-**Objetivo**| Acessar a [seção destinada para crianças](https://github.com/Requisitos-Netflix/Netflix-2018-2/wiki/L%C3%A9xicos#Secao_kids) no [Netflix](./Léxicos#netflix)
+**Objetivo**| Acessar a [seção destinada para crianças](./Léxicos#Secao_kids) no [Netflix](./Léxicos#netflix)
 **Ator(es)**| [Usuario](./Léxicos#usuario), [Netflix](./Léxicos#netflix).
 **Recursos**| Dispositivo que possibilite a utilização da plataforma web ou mobile .
-**Pré-condições**| Acesso à internet, acesso ao [Netflix](./Léxicos#netflix), estar logado e possuir um [Perfil](https://github.com/Requisitos-Netflix/Netflix-2018-2/wiki/L%C3%A9xicos#perfil) na [Conta](https://github.com/Requisitos-Netflix/Netflix-2018-2/wiki/L%C3%A9xicos#conta).
+**Pré-condições**| Acesso à internet, acesso ao [Netflix](./Léxicos#netflix), estar logado e possuir um [Perfil](./Léxicos#perfil) na [Conta](./Léxicos#conta).
 **Pós-condições**| [Usuario](./Léxicos#usuario) estará na plataforma destinada a crianças, [um perfil apenas com contéudo infantil](./Léxicos#perfil_infantil) com [faixa etária](./Léxicos#faixa_etaria) controlada|
 **Episódios**| [Usuario](./Léxicos#usuario) acessa o Netflix..<br/>[Usuario](./Léxicos#usuario) [faz login](./Léxicos#login)<br/>[Usuario](./Léxicos#usuario) [seleciona o perfil Kids](./Léxicos#perfil_infantil) que já existe por padrão.
 ---
 
 **Título**| <a name='hist'>Historico de reprodução do perfil</a> |  
 -|-
-**Objetivo**| Acessar [historico](https://github.com/Requisitos-Netflix/Netflix-2018-2/wiki/L%C3%A9xicos#Historico_de_reproducao) de [streaming](https://github.com/Requisitos-Netflix/Netflix-2018-2/wiki/L%C3%A9xicos#streaming) de um determinado perfil
+**Objetivo**| Acessar [historico](./Léxicos#Historico_de_reproducao) de [streaming](./Léxicos#streaming) de um determinado perfil
 **Ator(es)**| [Usuario](./Léxicos#usuario), [Netflix](./Léxicos#netflix).
-**Recursos**| Dispositivo que possibilite a utilização da [plataforma web](https://github.com/Requisitos-Netflix/Netflix-2018-2/wiki/L%C3%A9xicos#web) .
-**Pré-condições**| Acesso à internet, acesso ao Netflix, estar [logado](./Léxicos#login) e possuir um [Perfil](https://github.com/Requisitos-Netflix/Netflix-2018-2/wiki/L%C3%A9xicos#perfil) na [Conta](https://github.com/Requisitos-Netflix/Netflix-2018-2/wiki/L%C3%A9xicos#conta).
+**Recursos**| Dispositivo que possibilite a utilização da [plataforma web](./Léxicos#web) .
+**Pré-condições**| Acesso à internet, acesso ao Netflix, estar [logado](./Léxicos#login) e possuir um [Perfil](./Léxicos#perfil) na [Conta](./Léxicos#conta).
 **Pós-condições**| [Usuario](./Léxicos#usuario) terá a [listagem do historico de reprodução](./Léxicos#Historico_de_reproducao)|
-**Episódios**| [Usuario](./Léxicos#usuario) acessa o [Netflix](./Léxicos#netflix)Netflix.<br/> o [Usuario](./Léxicos#usuario) entra em [Conta](https://github.com/Requisitos-Netflix/Netflix-2018-2/wiki/L%C3%A9xicos#conta) <br/>o [Usuario](./Léxicos#usuario) entra em ["O que foi assistido"](https://github.com/Requisitos-Netflix/Netflix-2018-2/wiki/L%C3%A9xicos#O_que_foi_assistido).
+**Episódios**| [Usuario](./Léxicos#usuario) acessa o [Netflix](./Léxicos#netflix)Netflix.<br/> o [Usuario](./Léxicos#usuario) entra em [Conta](./Léxicos#conta) <br/>o [Usuario](./Léxicos#usuario) entra em ["O que foi assistido"](./Léxicos#O_que_foi_assistido).
 ---
 
 **Título**| <a name='msenha'>Mudar senha</a> |  
@@ -323,18 +324,18 @@
 **Objetivo**| Alterar a senha da conta do Netflix
 **Ator(es)**| [Usuario](./Léxicos#usuario), Netflix.
 **Recursos**| Dispositivo que possibilite a utilização da plataforma web .
-**Pré-condições**| Acesso à internet, acesso ao Netflix, estar logado e possuir um [Perfil](https://github.com/Requisitos-Netflix/Netflix-2018-2/wiki/L%C3%A9xicos#perfil) na [Conta](https://github.com/Requisitos-Netflix/Netflix-2018-2/wiki/L%C3%A9xicos#conta).
+**Pré-condições**| Acesso à internet, acesso ao Netflix, estar logado e possuir um [Perfil](./Léxicos#perfil) na [Conta](./Léxicos#conta).
 **Pós-condições**| [Usuario](./Léxicos#usuario) terá a senha alterada|
-**Episódios**| [Usuario](./Léxicos#usuario) acessa o Netflix.<br/>  [Usuario](./Léxicos#usuario) entra em [Conta](https://github.com/Requisitos-Netflix/Netflix-2018-2/wiki/L%C3%A9xicos#conta) <br/> [Usuario](./Léxicos#usuario) entra em "Alterar senha". <br/> [Netflix](./Léxicos#netflix) altera a senha.
+**Episódios**| [Usuario](./Léxicos#usuario) acessa o Netflix.<br/>  [Usuario](./Léxicos#usuario) entra em [Conta](./Léxicos#conta) <br/> [Usuario](./Léxicos#usuario) entra em "Alterar senha". <br/> [Netflix](./Léxicos#netflix) altera a senha.
 ---
 **Título**| <a name='controlep'>Inicio de controle dos pais</a> |  
 -|-
 **Objetivo**| Restringir contéudo assistido pela conta
 **Ator(es)**| [Usuario](./Léxicos#usuario), [Netflix](./Léxicos#netflix).
 **Recursos**| Dispositivo que possibilite a utilização da plataforma web .
-**Pré-condições**| Acesso à internet, acesso ao [Netflix](./Léxicos#netflix)iki/L%C3%A9xicos#perfil) na [Conta](https://github.com/Requisitos-Netflix/Netflix-2018-2/wiki/L%C3%A9xicos#conta).
-**Pós-condições**| [Usuario](./Léxicos#usuario) responsavel tera um [PIN](https://github.com/Requisitos-Netflix/Netflix-2018-2/wiki/L%C3%A9xicos#pin) que restringe as contas a assistirem alguns contéudos |
-**Episódios**|o [Usuario](./Léxicos#usuario) acessa o Netflix.<br/> o [Usuario](./Léxicos#usuario) entra em [Conta](https://github.com/Requisitos-Netflix/Netflix-2018-2/wiki/L%C3%A9xicos#conta) <br/>o [Usuario](./Léxicos#usuario) entra em ["Controle dos pais"](https://github.com/Requisitos-Netflix/Netflix-2018-2/wiki/L%C3%A9xicos#controle_dos_pais).<br/>o [Usuario](./Léxicos#usuario) digita sua senha .<br/>o [Usuario](./Léxicos#usuario) defini um código [PIN](https://github.com/Requisitos-Netflix/Netflix-2018-2/wiki/L%C3%A9xicos#pin).<br/>o [Usuario](./Léxicos#usuario) seleciona uma [faixa etária de contéudo a ser restringido](./Léxicos#faixa_etaria) ou na barra de busca digita um contéudo em especifico.
+**Pré-condições**| Acesso à internet, acesso ao [Netflix](./Léxicos#netflix)iki/L%C3%A9xicos#perfil) na [Conta](./Léxicos#conta).
+**Pós-condições**| [Usuario](./Léxicos#usuario) responsavel tera um [PIN](./Léxicos#pin) que restringe as contas a assistirem alguns contéudos |
+**Episódios**|o [Usuario](./Léxicos#usuario) acessa o Netflix.<br/> o [Usuario](./Léxicos#usuario) entra em [Conta](./Léxicos#conta) <br/>o [Usuario](./Léxicos#usuario) entra em ["Controle dos pais"](./Léxicos#controle_dos_pais).<br/>o [Usuario](./Léxicos#usuario) digita sua senha .<br/>o [Usuario](./Léxicos#usuario) defini um código [PIN](./Léxicos#pin).<br/>o [Usuario](./Léxicos#usuario) seleciona uma [faixa etária de contéudo a ser restringido](./Léxicos#faixa_etaria) ou na barra de busca digita um contéudo em especifico.
 ---
 
 **Título**| <a name='email'>Alterar email</a> |  
@@ -342,40 +343,40 @@
 **Objetivo**| Alterar o email da conta do [Netflix](./Léxicos#netflix)
 **Ator(es)**| [Usuario](./Léxicos#usuario), [Netflix](./Léxicos#netflix).
 **Recursos**| Dispositivo que possibilite a utilização da plataforma web .
-**Pré-condições**| Acesso à internet, acesso ao [Netflix](./Léxicos#netflix), estar logado e possuir um [Perfil](https://github.com/Requisitos-Netflix/Netflix-2018-2/wiki/L%C3%A9xicos#perfil) na [Conta](https://github.com/Requisitos-Netflix/Netflix-2018-2/wiki/L%C3%A9xicos#conta).
+**Pré-condições**| Acesso à internet, acesso ao [Netflix](./Léxicos#netflix), estar logado e possuir um [Perfil](./Léxicos#perfil) na [Conta](./Léxicos#conta).
 **Pós-condições**| [Usuario](./Léxicos#usuario) terá o email alterado |
-**Episódios**| [Usuario](./Léxicos#usuario) acessa o Netflix.<br/>  [Usuario](./Léxicos#usuario) entra em [Conta](https://github.com/Requisitos-Netflix/Netflix-2018-2/wiki/L%C3%A9xicos#conta) <br/> [Usuario](./Léxicos#usuario) clica em "Alterar email". <br/> [Usuario](./Léxicos#usuario) insere o novo email. <br/> [Usuario](./Léxicos#usuario) clica em "Salvar".
+**Episódios**| [Usuario](./Léxicos#usuario) acessa o Netflix.<br/>  [Usuario](./Léxicos#usuario) entra em [Conta](./Léxicos#conta) <br/> [Usuario](./Léxicos#usuario) clica em "Alterar email". <br/> [Usuario](./Léxicos#usuario) insere o novo email. <br/> [Usuario](./Léxicos#usuario) clica em "Salvar".
 **Exceções**|[Usuario](./Léxicos#usuario) insere um email inválido.
 ---
 
 **Título**| <a name='solicit'>Solicitar séries e filmes</a> |  
 -|-
 **Objetivo**| Solicitar adição de conteúdo ao catálogo da [Netflix](./Léxicos#netflix).
-**Ator(es)**| [Usuário.](https://github.com/Requisitos-Netflix/Netflix-2018-2/wiki/L%C3%A9xicos#usuario), [Netflix](./Léxicos#netflix)
+**Ator(es)**| [Usuário.](./Léxicos#usuario), [Netflix](./Léxicos#netflix)
 **Recursos**| Dispositivo que possibilite a utilização da plataforma web ou mobile.
-**Pré-condições**| Acesso à internet, acesso ao Netflix e estar logado na [Conta](https://github.com/Requisitos-Netflix/Netflix-2018-2/wiki/L%C3%A9xicos#conta).
+**Pré-condições**| Acesso à internet, acesso ao Netflix e estar logado na [Conta](./Léxicos#conta).
 **Pós-condições**| [Usuario](./Léxicos#usuario) será notificado caso o conteúdo seja adicionado. |
-**Episódios**|[Usuario](./Léxicos#usuario) acessa o Netflix.<br/> [Usuario](./Léxicos#usuario) entra no seu [Perfil](https://github.com/Requisitos-Netflix/Netflix-2018-2/wiki/L%C3%A9xicos#perfil) <br/>[Usuario](./Léxicos#usuario) acessa a opção "Centro de ajuda".<br/>[Usuario](./Léxicos#usuario) clica em "Solicitação de séries de TV ou filmes" .<br/>[Usuario](./Léxicos#usuario) insere o título da série ou filme.<br/>[Usuario](./Léxicos#usuario) clica em "Enviar sugestão".
+**Episódios**|[Usuario](./Léxicos#usuario) acessa o Netflix.<br/> [Usuario](./Léxicos#usuario) entra no seu [Perfil](./Léxicos#perfil) <br/>[Usuario](./Léxicos#usuario) acessa a opção "Centro de ajuda".<br/>[Usuario](./Léxicos#usuario) clica em "Solicitação de séries de TV ou filmes" .<br/>[Usuario](./Léxicos#usuario) insere o título da série ou filme.<br/>[Usuario](./Léxicos#usuario) clica em "Enviar sugestão".
 ---
 
 **Título**| <a name='renovaras'>Renovar assinatura</a> |  
 -|-
-**Objetivo**| Renovar [assinatura.](https://github.com/Requisitos-Netflix/Netflix-2018-2/wiki/L%C3%A9xicos#assinatura) para pode continuar utilizando o serviço
-**Ator(es)**| [Usuário.](https://github.com/Requisitos-Netflix/Netflix-2018-2/wiki/L%C3%A9xicos#usuario)
+**Objetivo**| Renovar [assinatura.](./Léxicos#assinatura) para pode continuar utilizando o serviço
+**Ator(es)**| [Usuário.](./Léxicos#usuario)
 **Recursos**| Dispositivo que possibilite a utilização da plataforma web ou mobile, cartão de crédito
 **Pré-condições**| Cartão de crédito válido, dispositivo que tenha [Netflix](./Léxicos#netflix) instalado
 **Pós-condições**| [Usuario](./Léxicos#usuario) poderá continuar utilizando o serviço |
-**Episódios**|Renovação automática:<br/>[Usuario](./Léxicos#usuario) salva método de pagamento válido<br/>É descontado do [Usuário.](https://github.com/Requisitos-Netflix/Netflix-2018-2/wiki/L%C3%A9xicos#usuario) o preço da [assinatura.](https://github.com/Requisitos-Netflix/Netflix-2018-2/wiki/L%C3%A9xicos#assinatura) automaticamente no tempo estipulado<br>[Usuário.](https://github.com/Requisitos-Netflix/Netflix-2018-2/wiki/L%C3%A9xicos#usuario) pode continuar utilizando o serviço<br/>Renovação manual:<br/>[Usuario](./Léxicos#usuario) informa método de pagamento válido<br/>É descontado do [Usuário.](https://github.com/Requisitos-Netflix/Netflix-2018-2/wiki/L%C3%A9xicos#usuario) o preço da [assinatura.](https://github.com/Requisitos-Netflix/Netflix-2018-2/wiki/L%C3%A9xicos#assinatura)<br/>[Usuário.](https://github.com/Requisitos-Netflix/Netflix-2018-2/wiki/L%C3%A9xicos#usuario) pode continuar utilizando o serviço<br/>
+**Episódios**|Renovação automática:<br/>[Usuario](./Léxicos#usuario) salva método de pagamento válido<br/>É descontado do [Usuário.](./Léxicos#usuario) o preço da [assinatura.](./Léxicos#assinatura) automaticamente no tempo estipulado<br>[Usuário.](./Léxicos#usuario) pode continuar utilizando o serviço<br/>Renovação manual:<br/>[Usuario](./Léxicos#usuario) informa método de pagamento válido<br/>É descontado do [Usuário.](./Léxicos#usuario) o preço da [assinatura.](./Léxicos#assinatura)<br/>[Usuário.](./Léxicos#usuario) pode continuar utilizando o serviço<br/>
 ---
 
 **Título**| <a name='chromecast'>Assistir video no Chrome Cast</a> |  
 -|-
 **Objetivo**| Assistir video por streaming através transmitindo para o Chrome Cast
-**Ator(es)**| [Usuário.](https://github.com/Requisitos-Netflix/Netflix-2018-2/wiki/L%C3%A9xicos#usuario)
+**Ator(es)**| [Usuário.](./Léxicos#usuario)
 **Recursos**| Dispositivo que possibilite a utilização da plataforma web ou mobile, Chrome Cast
 **Pré-condições**| Dispositivo que tenha Netflix instalado,  Chrome Cast conectado ao mesmo Wifi do dispositivo
 **Pós-condições**| [Usuario](./Léxicos#usuario) poderá assistir streaming na tv através do chrome Cast
-**Episódios**| [Usuario](./Léxicos#usuario) seleciona um video streaming para assistir <br>Se um Chrome Cast estiver disponivel, aparecerá a opção de conectar na tela de streaming<br/>[Usuario](./Léxicos#usuario) Seleciona a opção de assistir via Chorme Cast<br/> [Usuário.](https://github.com/Requisitos-Netflix/Netflix-2018-2/wiki/L%C3%A9xicos#usuario) Seleciona Chrome Cast desejado<br/>[Usuário.](https://github.com/Requisitos-Netflix/Netflix-2018-2/wiki/L%C3%A9xicos#usuario) Assite via Chrome Cast<br/>
+**Episódios**| [Usuario](./Léxicos#usuario) seleciona um video streaming para assistir <br>Se um Chrome Cast estiver disponivel, aparecerá a opção de conectar na tela de streaming<br/>[Usuario](./Léxicos#usuario) Seleciona a opção de assistir via Chorme Cast<br/> [Usuário.](./Léxicos#usuario) Seleciona Chrome Cast desejado<br/>[Usuário.](./Léxicos#usuario) Assite via Chrome Cast<br/>
 ---
 
 **Título**| <a name='buscar_genero'>Buscar por [Gênero](./Léxicos#generos)</a> |  
@@ -391,7 +392,7 @@
 **Título**| <a name='audiodesc'>Utilizar a função de Audiodescrição</a> |  
 -|-
 **Objetivo**| Ativar a Audiodescrição de uma atração do [Netflix](./Léxicos#netflix).
-**Ator(es)**| [Usuário.](https://github.com/Requisitos-Netflix/Netflix-2018-2/wiki/L%C3%A9xicos#usuario)
+**Ator(es)**| [Usuário.](./Léxicos#usuario)
 **Recursos**| Dispositivo que possibilite a utilização da plataforma web ou mobile
 **Pré-condições**| Dispositivo que tenha [Netflix](./Léxicos#netflix) instalado, conteudo com audiodescrição disponivel.
 **Pós-condições**| [Usuario](./Léxicos#usuario) poderá utilizar a ferramenta de audiodescrição.
