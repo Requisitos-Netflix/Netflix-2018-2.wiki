@@ -38,7 +38,7 @@
 |18/09/2018|   3.3   | Arrumando links para os cenários | Gabriela Guedes|
 |18/09/2018|   3.4   | Adicionando cenários de assistir o trailer e ver a descrição | Gabriela Guedes|
 |18/09/2018|   3.5   | linkando com lexicos e melhorando cenario | Ezequiel de oliveira|
-|19/09/2018|   3.6   | Adicionando cenarios de Alterrar forma de pagamento e Atualizer informações de pagamento  | Gabriel Carvalho|
+|19/09/2018|   3.6   | Adicionando cenários de Alterar forma de pagamento e Atualizar informações de pagamento  | Gabriel Carvalho|
 
 # Sumário
 ----------------
