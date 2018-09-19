@@ -32,6 +32,7 @@
 |17/09/2018|   2.8   |  Adicionando indice dos cenarios|  Felipe Campos|
 |17/09/2018|   2.9   |  Adicionando cenário de Streaming com Chrome Cast|  Guilherme Antonio|
 |17/09/2018|   2.9.1   | Linkando com Léxicos | Bruno Rodrigues |
+|18/09/2018|   3.0   | Adicionando cenário de Audiodescrição | Felipe Campos |
 
 # Sumário
 ----------------
@@ -66,6 +67,7 @@
 - C025 - [Solicitar séries e filmes](#solicit)
 - C026 - [Renovar assinatura](#renovaras)
 - C027 - [Assistir video por ChromeCast](#chormecast)
+- C028 - [Utilizar a função de Audiodescrição](#audiodesc)
 ## 1. <a name="1"> Introdução</a>
 
 ### 1.1 <a name="1_1">Finalidade</a>
@@ -349,4 +351,14 @@
 **Pré-condições**| Dispositivo que tenha Netflix instalado,  Chrome Cast conectado ao mesmo Wifi do dispositivo
 **Pós-condições**| [Usuário](https://github.com/Requisitos-Netflix/Netflix-2018-2/wiki/L%C3%A9xicos#usuario) poderá assistir streaming na tv através do chrome Cast
 **Episódios**| [Usuário](https://github.com/Requisitos-Netflix/Netflix-2018-2/wiki/L%C3%A9xicos#usuario) seleciona um video streaming para assistir <br>Se um Chrome Cast estiver disponivel, aparecerá a opção de conectar na tela de streaming<br/>[Usuário](https://github.com/Requisitos-Netflix/Netflix-2018-2/wiki/L%C3%A9xicos#usuario) Seleciona a opção de assistir via Chorme Cast<br/> [Usuário.](https://github.com/Requisitos-Netflix/Netflix-2018-2/wiki/L%C3%A9xicos#usuario) Seleciona Chrome Cast desejado<br/>[Usuário.](https://github.com/Requisitos-Netflix/Netflix-2018-2/wiki/L%C3%A9xicos#usuario) Assite via Chrome Cast<br/>
+---
+
+**Título**| Utilizar a função de Audiodescrição |  
+-|-
+**Objetivo**| Ativar a Audiodescrição de uma atração do Netflix.
+**Ator(es)**| [Usuário.](https://github.com/Requisitos-Netflix/Netflix-2018-2/wiki/L%C3%A9xicos#usuario)
+**Recursos**| Dispositivo que possibilite a utilização da plataforma web ou mobile
+**Pré-condições**| Dispositivo que tenha Netflix instalado, conteudo com audiodescrição disponivel.
+**Pós-condições**| [Usuário](https://github.com/Requisitos-Netflix/Netflix-2018-2/wiki/L%C3%A9xicos#usuario) poderá utilizar a ferramenta de audiodescrição.
+**Episódios**| [Usuário](https://github.com/Requisitos-Netflix/Netflix-2018-2/wiki/L%C3%A9xicos#usuario) seleciona um video streaming para assistir <br>Caso haja opção de Audiodescrição para o conteudo selecionado, [Usuário](https://github.com/Requisitos-Netflix/Netflix-2018-2/wiki/L%C3%A9xicos#usuario) Seleciona a opção de utilizar a audiodescrição no menu do *player* de video.<br/>[Usuário.](https://github.com/Requisitos-Netflix/Netflix-2018-2/wiki/L%C3%A9xicos#usuario) Assite utiliza a audiodescrição.<br/>
 ---
