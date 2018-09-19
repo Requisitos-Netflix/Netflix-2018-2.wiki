@@ -7,7 +7,7 @@
 ### [Módulo III - Engenharia de Requisitos - Elicitação]()
 Elicitação
  * [Brainstorm, Observação e Introspecção](https://github.com/Requisitos-Netflix/Netflix-2018-2/wiki/Brainstorm,-Observa%C3%A7%C3%A3o-e-Introspec%C3%A7%C3%A3o)
- * [Entrevista]()
+ * [Entrevista](https://github.com/Requisitos-Netflix/Netflix-2018-2/wiki/Entrevista)
  * [Protótipo]()
  * [Questionário]()
 
