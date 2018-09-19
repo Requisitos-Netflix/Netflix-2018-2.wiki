@@ -203,7 +203,7 @@
 -|-
 **Sinônimos**| Vídeo </br>
 **Noção**| Uma gravação de longa ou curta metragem.
-**Impacto**| [Conteúdo](#conteudo) para agradar ou distrair.
+**Impacto**| [Conteúdo](#conteudo) para agradar ou distrair.<br/>É assistido por um [usuário](#usuario)<br/>Pode ser uma [produção original](#producoes_originais)<br/> Faz parte do [catálogo](#catalogo).
 
 ### **<a name="generos">Gênero</a>**
 |  |  |
