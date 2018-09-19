@@ -23,6 +23,7 @@
 |18/09/2018|   1.9    | Adicionando Léxico  | Vitor Leal|
 |19/09/2018|   2.0    | Adicionando Léxico de netflix  | Ezequiel de oliveira|
 |19/09/2018|   2.1    | Adicionando léxicos| Guilherme Antonio |
+|19/09/2018|   2.2    |  Adicionando léxicos de Episódio, linkando alguns léxicos e melhorando texto de léxico de conta, perfil, perfil infantil, download e streaming |  Guilherme Siqueira|
 
 # Sumário
 ----------------
@@ -109,50 +110,50 @@
 -|-
 **Sinônimos**|Contas
 **Noção**|Onde o [usuário](#usuario) do Netflix tem acesso às funcionalidades do serviço;<br/>  Acessando a conta, o usuário pode assistir vídeos e realizar configurações da conta e dos [perfis](#pefil);<br/>
-**Impacto**|O [usuário](#usuario), quando possui uma conta, realiza as tarefas:</br> assiste o que se quer;<br/> muda a senha da conta;<br/> faz download de um vídeo;<br/> gerencia [perfis](#perfil) da conta.
+**Impacto**|O [usuário](#usuario), quando possui uma conta, realiza as tarefas:</br> assiste ao [*streaming*](#streaming);<br/> muda a senha da conta;<br/>exclui a conta;<br/> faz [*download*](#download) de um vídeo;<br/> gerencia [perfis](#perfil) da conta.
 
 ### **<a name="perfil">Perfil</a>**
 
 |  |  |
 -|-
 **Sinônimos**|Perfis
-**Noção**|Onde o [Usuário](#usuario) acessa painel com [catálogo](#catalogo) de [Filmes](#filme), [séries](#serie) do Netflix <br/>Ocorre quando há a necessidade de separação de [conteúdo personalizado](#conteudo_personalizado) a um [Usuário](#usuario) da [conta](#conta)<br/>
+**Noção**|Onde o [Usuário](#usuario) acessa painel com [catálogo](#catalogo) de [Filmes](#filme), [séries](#serie) do Netflix <br/>Ocorre quando há a necessidade de separação de [conteúdo personalizado](#conteudo_personalizado) a um [usuário](#usuario) da [conta](#conta)<br/>
 **Impacto**|O [usuário](#usuario) pode criar um perfil do tipo [perfil infantil](#perfil_infantil);<br/>O [usuário](#usuario) pode criar até 5 perfis, podendo alternar entre perfil padrão e [perfil infantil](#perfil_infantil);<br/>O [usuário](#usuario) pode modificar/excluir qualquer perfil vinculado à [conta](#conta)
 
 ### **<a name="perfil_infantil">Perfil Infantil</a>**
 |  |  |
 -|-
 **Sinônimos**|Perfis Infantis, perfil direcionado para crianças
-**Noção**|Um tipo de [perfil](#perfil) disponível para o [usuário](#usuario) em que o [conteúdo é personalizado](#conteudo_personalizado) para crianças.<br/>
-**Impacto**|O [usuário](#usuario) cria um perfil infantil para as crianças;<br/>O conteúdo de um [perfil infantil](#perfil_infantil) é restrito com base na [faixa etária](#faixa_etaria);
+**Noção**|Um tipo de [perfil](#perfil) disponível para o [usuário](#usuario) em que o conteúdo é restrito para crianças.<br/>
+**Impacto**|O [usuário](#usuario) cria um perfil infantil para as crianças;<br/>O [conteúdo](#conteudo) de um [perfil infantil](#perfil_infantil) é restrito com base na [faixa etária](#faixa_etaria);
 
 ### **<a name="streaming">*Streaming*</a>**
 |  |  |
 -|-
 **Sinônimos**|Transmissão de vídeo
 **Noção**|Tecnologia que permite ao [usuário](#usuario) reproduzir o vídeo disponível na plataforma Netflix de forma instântanea via rede.<br/>
-**Impacto**|O [usuário](#usuario) assiste um [Filme](#filme)/[série](#serie)/documentário via *streaming*;<br/>O [usuário](#usuario) tem a opção de assistir o conteúdo do Netflix via *streaming* ou fazer o [*download*](#download) do vídeo;
+**Impacto**|O [usuário](#usuario) assiste um [Filme](#filme)/[série](#serie)/[documentário](#documentario) via *streaming*;<br/>O [usuário](#usuario) tem a opção de assistir o [conteúdo](#conteudo) do Netflix via *streaming* ou fazer o [*download*](#download) do vídeo;
 
 ### **<a name="download">*Download*</a>**
 |  |  |
 -|-
 **Sinônimos**|Baixar vídeo, baixado, realiza *download*, fazer *download*.
 **Noção**|Tecnologia que permite ao [usuário](#usuario) armazenar o vídeo disponível na plataforma Netflix em seu dispositivo de forma a poder reproduzí-lo mais tarde, quando não possuir conexão com a internet.<br/>
-**Impacto**|O [usuário](#usuario) faz o *download* do [Filme](#filme)/[série](#serie)/documentário para assistir quando lhe convém;<br/>O [Títulos](#titulo) baixado pelo [usuário](#usuario) fica armazenado no dispositivo por um período de tempo limitado;
+**Impacto**|O [usuário](#usuario) faz o *download* do [Filme](#filme)/[série](#serie)/[documentário](#documentario) para assistir quando lhe convém;<br/>O [título](#titulo) baixado pelo [usuário](#usuario) fica armazenado no dispositivo por um período de tempo limitado;
 
 ### **<a name="série">Série</a>**
 |  |  |
 -|-
 **Sinônimos**|Seriado, séries.
 **Noção**|[Títulos](#titulo) pertecentes ao [catálogo](#catalogo) do Netflix que são divididos por [Temporadas](#temporada) com determinado número de episódios.<br/>
-**Impacto**|O [usuário](#usuario) faz o *download* da [série](#serie) para assistir um episódio por dia;
+**Impacto**|O [usuário](#usuario) faz o *download* da [série](#serie) para assistir aos [episódios](#episodio);
 
 ### **<a name="catalogo">Catálogo</a>**
 |  |  |
 -|-
 **Sinônimos**|[Títulos](#titulo) Disponíveis.
 **Noção**|Relação de todos os [Filme](#filme)/[séries](#serie) disponíveis para *streaming* e *download*.<br/>
-**Impacto**|O [usuário](#usuario) pesquisa no catálogo da plataforma [Filmes](#filme)/[séries](#série)/[documentários](#documentario) para assistir;<br/> Os [Títulos](#titulo) disponíveis no catálogo que não são produções originais do Netflix ficam disponíveis na plataforma por tempo limitado, firmado por contrato com as produtoras dos mesmos.
+**Impacto**|O [usuário](#usuario) pesquisa no catálogo da plataforma [Filmes](#filme)/[séries](#série)/[documentários](#documentario) para assistir;<br/> Os [Títulos](#titulo) disponíveis no catálogo que não são [produções originais](#producoes_originais) do Netflix ficam disponíveis na plataforma por tempo limitado, firmado por contrato com as produtoras dos mesmos.
 
 ### **<a name="conteudo_personalizado">Conteúdo Personalizado</a>**
 |  |  |
@@ -172,7 +173,7 @@
 ### **<a name="producoes_originais">Produções Originais</a>**
 |  |  |
 -|-
-**Sinônimos**|[Filmes](#filme) <br> Séries </br>
+**Sinônimos**|[Filmes](#filme) <br/> Séries <br/>Produções Originais<br/>
 **Noção**|Categoria de [Filmes](#filme) ou [séries](#série) que são produzidos pela própria Netflix.<br/>
 **Impacto**| O [usuário](#usuario) pode assistir os [Filmes](#filme) e [séries](#série) de produção original através de uma categoria exclusiva disponivel no [catálogo](#catalogo)
 
@@ -443,3 +444,10 @@
 **Sinônimos**| Documentários </br>
 **Noção**| Documentário é o nome que se dá a uma produção artística, via de regra um [filme](#filme) ou [série](#série), não-ficcional e que se caracteriza principalmente pelo compromisso da exploração da realidade.<br>Um dos [streaming](#streaming) Netflix
 **Impacto**| Maior diversidade de conteúdo para o [Usuario](#usuario)
+
+### **<a name="episodio">Episódio</a>**
+|  |  |
+-|-
+**Sinônimos**| Episódios </br>
+**Noção**| Um capítulo de uma [série](#serie) ou desenho animado.
+**Impacto**| Cada [série](#serie) é subdividida em episódios que compõem uma [temporada](#temporada).<br/>Os episódios são assistidos por um [usuário](#usuario)<br/>Pode ser uma [produção original](#producoes_originais)<br/> Faz parte do [catálogo](#catalogo).
