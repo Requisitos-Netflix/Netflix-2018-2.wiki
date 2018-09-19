@@ -18,6 +18,7 @@
 |18/09/2018|   1.4    | Corrigindo e Adicionando Léxicos | Felipe Campos|
 |18/09/2018|   1.5    | Corrigindo Léxicos  | Gabriela Guedes|
 |18/09/2018|   1.6    | Adicionando Léxicos  | Guilherme Aguiar|
+|18/09/2018|   1.7    | Adicionando Léxicos  | Ezequiel de oliveira|
 
 # Sumário
 ----------------
@@ -290,29 +291,29 @@
 |  |  |
 -|-
 **Sinônimos**| seção da netflix destinada a contéudo de crianças </br>
-**Noção**| tipo de acesso a contéudo
-**Impacto**| Contéudo infantil.
+**Noção**| tipo de acesso a contéudo pré determinado para usuários abaixo de certa [faixa etária](#faixa_etaria)
+**Impacto**| Contéudo destinado a crianças com grande variedade porém com contéudo iqualmente destinada a uma [faixa etária](#faixa_etaria).
 
 ### **<a name="Historico_de_reproducao">Historico de reprodução</a>**
 |  |  |
 -|-
 **Sinônimos**| listagem de contéudos assistidos pelo perfil</br>
-**Noção**| controle parental
-**Impacto**| lista com historico de streaming, oferece ao usuário uma rápida.
+**Noção**| controle parental ou simplesmente para informar o [usuário](#usuario) quando ele precisar saber oque viu e não se lembrar
+**Impacto**| lista com historico de [streaming](#streaming), oferece ao [usuário](#usuario) uma rápida.
 
 ### **<a name="O_que_foi_assistido">O que foi assistido </a>**
 |  |  |
 -|-
-**Sinônimos**| seção da listagem de historico</br>
-**Noção**| controle
-**Impacto**| seção com  historico de streaming.
+**Sinônimos**| seção destinada a listagem de historico de reprodução</br>
+**Noção**| controle e informação ao usuário
+**Impacto**| seção com [historico](#Historico_de_reproducao) de [streaming](#streaming).
 
 ### **<a name="controle_dos_pais">Controle dos pais </a>**
 |  |  |
 -|-
-**Sinônimos**| seção destinada a restrição de conteúdo</br>
-**Noção**| controle parental
-**Impacto**| controle de conteúdo visto.
+**Sinônimos**| seção destinada a restrição de conteúdo aos [perfis](#perfil) vinculados a [conta](#conta)</br>
+**Noção**| controle parental de acordo com o uso e administração do [cliente](#cliente)
+**Impacto**| controle de conteúdo liberado de acordo com [faixa etária escolhida](#faixa_etaria).
 
 ### **<a name="sistema_de_recomendacao">Sistema de Recomendação</a>**
 |  |  |
