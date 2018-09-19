@@ -93,7 +93,7 @@
 - L44 - [Trailer](#trailer)
 - L45 - [Netflix](#netflix)
 - L46 - [Documentário](#documentario)
-
+- L47 - [Episódio](#episodio)
 
 
 ### **<a name="usuario">Usuário</a>**
@@ -145,7 +145,7 @@
 |  |  |
 -|-
 **Sinônimos**|Seriado, séries.
-**Noção**|[Títulos](#titulo) pertecentes ao [catálogo](#catalogo) do Netflix que são divididos por [Temporadas](#temporada) com determinado número de episódios.<br/>
+**Noção**|[Títulos](#titulo) pertecentes ao [catálogo](#catalogo) do Netflix que são divididos por [Temporadas](#temporada) com determinado número de [episódios](#episodio).<br/>
 **Impacto**|O [usuário](#usuario) faz o *download* da [série](#serie) para assistir aos [episódios](#episodio);
 
 ### **<a name="catalogo">Catálogo</a>**
@@ -159,7 +159,7 @@
 |  |  |
 -|-
 **Sinônimos**|Recomendações.
-**Noção**|O que aparece na página inicial do [perfil](#perfil) do [usuário](#usuario). Lista-se: lista recomendações, fluxo de episódios reproduzidos, lista de reprodução.<br/>
+**Noção**|O que aparece na página inicial do [perfil](#perfil) do [usuário](#usuario). Lista-se: lista recomendações, fluxo de [episódios](#episodio) reproduzidos, lista de reprodução.<br/>
 **Impacto**|O [usuário](#usuario) assiste [Filmes](#filme) e aparece [Filmes](#filme) relacionados preenchendo as recomendações;<br/>A página inicial do [perfil](#perfil) é toda preenchida por conteúdo personalizado direcionado ao usuário com base no que ele assiste na plataforma Netflix.
 
 
@@ -208,7 +208,7 @@
 |  |  |
 -|-
 **Sinônimos**| Seção, fase </br>
-**Noção**| Compilado de episódios que forma um pedaço de história.
+**Noção**| Compilado de [episódios](#episodio) que forma um pedaço de história.
 **Impacto**| Reune uma parte da história de uma [Série](#série).
 
 ### **<a name="titulo">Títulos</a>**
@@ -339,7 +339,7 @@
 -|-
 **Sinônimos**| Retomada de [conteúdo](#streaming)</br>
 **Noção**| Retomar [conteúdo](#streaming) de onde parou
-**Impacto**| O [usuário](#usuario) não tem que se preocupar em decorar o episódio da [série](#série) em que parou ou até mesmo o exato momento do [filmes](#filme) onde foi interrompido
+**Impacto**| O [usuário](#usuario) não tem que se preocupar em decorar o [episódio](#episodio) da [série](#série) em que parou ou até mesmo o exato momento do [filmes](#filme) onde foi interrompido
 
 ### **<a name="renovacao_automatica">Renovação automática</a>**
 |  |  |
