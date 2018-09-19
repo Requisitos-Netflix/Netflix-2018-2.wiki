@@ -24,6 +24,7 @@
 |19/09/2018|   2.0    | Adicionando Léxico de netflix  | Ezequiel de oliveira|
 |19/09/2018|   2.1    | Adicionando léxicos| Guilherme Antonio |
 |19/09/2018|   2.2    |  Adicionando léxicos de Episódio, linkando alguns léxicos e melhorando texto de léxico de conta, perfil, perfil infantil, download e streaming |  Guilherme Siqueira|
+|19/09/2018|   2.3    | Adicionando Léxicos  | Guilherme Aguiar|
 
 # Sumário
 ----------------
@@ -451,3 +452,24 @@
 **Sinônimos**| Episódios </br>
 **Noção**| Um capítulo de uma [série](#serie) ou desenho animado.
 **Impacto**| Cada [série](#serie) é subdividida em episódios que compõem uma [temporada](#temporada).<br/>Os episódios são assistidos por um [usuário](#usuario)<br/>Pode ser uma [produção original](#producoes_originais)<br/> Faz parte do [catálogo](#catalogo).
+
+### **<a name="sinopse">Sinopse</a>**
+|  |  |
+-|-
+**Sinônimos**| Resenha, Sumário </br>
+**Noção**| É o resumo argumentativo de uma obra escrita, de um [filme](#filme), [série](#serie) ou [documentário](#documentario).
+**Impacto**| Faz com que o [espectador](#usuario) entenda os pontos principais do [filme](#filme), [série](#serie) ou [documentário](#documentario).
+
+### **<a name="elenco">Elenco</a>**
+|  |  |
+-|-
+**Sinônimos**| Atores, Artistas, Atrizes </br>
+**Noção**|  Relação dos artistas que participam de um [filme](#filme), [série](#serie) ou [documentário](#documentario).
+**Impacto**| São eles que dão vida à [obra](#obra), representando o [texto](#sinopse) do [filme](#filme) ou [série](#serie) em recursos vocais, corporais e emocionais.
+
+### **<a name="barrapesquisa">Pesquisar</a>**
+|  |  |
+-|-
+**Sinônimos**| Procurar, Encontrar, Buscar </br>
+**Noção**| É uma funcionalidade que permite facilitar o acesso à um [filme](#filme), [série](#serie) ou [documentário](#documentario). O [usuário](#usuário) pode digitar palavras-chave relacionadas à [obra](#filme) desejada e encontrar a mesma ou similares.
+**Impacto**| O [usuário](#usuario) encontra a obra desejada e/ou similires.<br/>O [usuário](#usuario) encontra [filmes](#filme) ou [séries](#serie) baseados no [gênero](#generos) buscado.
