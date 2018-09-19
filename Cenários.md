@@ -38,6 +38,7 @@
 |18/09/2018|   3.3   | Arrumando links para os cenários | Gabriela Guedes|
 |18/09/2018|   3.4   | Adicionando cenários de assistir o trailer e ver a descrição | Gabriela Guedes|
 |18/09/2018|   3.5   | linkando com lexicos e melhorando cenario | Ezequiel de oliveira|
+|19/09/2018|   3.6   | Adicionando cenarios de Alterrar forma de pagamento e Atualizer informações de pagamento  | Gabriel Carvalho|
 
 # Sumário
 ----------------
@@ -76,6 +77,9 @@
 - C029 - [Utilizar a função de Audiodescrição](#audiodesc)
 - C030 - [Assistir Trailer](#assistir_trailer)
 - C031 - [Ver a descrição do título](#ver_descricao)
+- C032 - [Atualizar informações de pagamento](#atualizar_pagamento)
+- C033 - [Alterar forma de pagamento](#alterar_pagamento)
+
 
 ## 1. <a name="1"> Introdução</a>
 
@@ -400,4 +404,24 @@
 **Pré-condições**| Acesso a internet, acesso a Netflix, estar logado na [conta](./Léxicos#conta).
 **Pós-condições**| [Usuário](./Léxicos#usuario) poderá ver a descrição do [titulo](./Léxicos#titulo).
 **Episódios**| [Usuário](./Léxicos#usuario) acessa a plataforma de [streaming](./Léxicos#streaming) da Netflix;<br>Escolhe o [filme](./Léxicos#filme) ou [série](./Léxicos#série) desejado;<br>Clica na seta para baixo que fica visível ao passar o mouse na imagem do [título](./Léxico#titulo);<br>
+---
+
+**Título**| <a name='atualizar_pagamento'>Atualizar informações de pagamento </a> |  
+-|-
+**Objetivo**| Alterar as informações de cobrança da [conta](./Léxicos#conta).
+**Ator(es)**| [Usuário.](./Léxicos#usuario)
+**Recursos**| Dispositivo que possibilite a utilização da plataforma web ou mobile.
+**Pré-condições**| Acesso a internet, acesso a Netflix, estar logado na [conta](./Léxicos#conta).
+**Pós-condições**| [Usuário](./Léxicos#usuario) terá os dados de pagamento da [conta](./Léxicos#conta) atualizados.
+**Episódios**| [Usuário](./Léxicos#usuario) acessa a plataforma de [streaming](./Léxicos#streaming) da Netflix;<br>Acessa a sua [conta](./Léxicos#conta) e um [perfil](./Léxicos#perfil)<br>Clica em ["conta"](./Léxicos#conta) e depois em "Atualize suas informações de pagamento";<br>Insere os dados atualizados e clica em "salvar";<br>
+---
+
+**Título**| <a name='alterar_pagamento'>Alterar forma de pagamento </a> |  
+-|-
+**Objetivo**| Alterar a forma de pagamento da [conta](./Léxicos#conta).
+**Ator(es)**| [Usuário.](./Léxicos#usuario)
+**Recursos**| Dispositivo que possibilite a utilização da plataforma web ou mobile.
+**Pré-condições**| Acesso a internet, acesso a Netflix, estar logado na [conta](./Léxicos#conta).
+**Pós-condições**| [Usuário](./Léxicos#usuario) terá a forma de pagamento da [conta](./Léxicos#conta) alterado.
+**Episódios**| [Usuário](./Léxicos#usuario) acessa a plataforma de [streaming](./Léxicos#streaming) da Netflix;<br>Acessa a sua [conta](./Léxicos#conta) e um [perfil](./Léxicos#perfil)<br>Clica em ["conta"](./Léxicos#conta) e depois em "Atualize suas informações de pagamento";<br> Clica em "Trocar a forma de pagamento";<br>Clica na nova opção de pagamento;<br>Insere os dados e clica em "salvar";<br>
 ---
