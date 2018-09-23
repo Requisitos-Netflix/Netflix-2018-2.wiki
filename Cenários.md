@@ -407,7 +407,7 @@
 
 **Título**| <a name='audiodesc'>Utilizar a função de Audiodescrição</a> |  
 -|-
-**Objetivo**| Ativar a [Audiodescrição](./Léxicos#Audiodescrição) de uma atração do [Netflix](./Léxicos#netflix).
+**Objetivo**| Ativar a [Audiodescrição](./Léxicos#Audiodescricao) de uma atração do [Netflix](./Léxicos#netflix).
 **Ator(es)**| [Usuário.](./Léxicos#usuario)
 **Recursos**| Dispositivo que possibilite a utilização da plataforma web ou mobile
 **Pré-condições**| Dispositivo que tenha [Netflix](./Léxicos#netflix) instalado, conteudo com audiodescrição disponivel.
