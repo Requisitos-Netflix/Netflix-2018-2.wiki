@@ -82,7 +82,7 @@
 - L32 - [Sistema de Recomendação](#sistema_de_recomendacao)
 - L33 - [Reprodução Continuada](#reprodução_continuada)
 - L34 - [Renovação Automática](#renovacao_automatica)
-- L35 - [Audiodescrição](#Audiodescrição)
+- L35 - [Audiodescrição](#Audiodescricao)
 - L36 - [Cobrança](#cobranca)
 - L37 - [Cartão pré-pago](#cartaoprepago)
 - L38 - [Populares na Netflix](#populares)
@@ -352,7 +352,7 @@
 **Noção**| Renovação da [assinatura](#assinatura) feita de maneira automática
 **Impacto**| Salvar método de [cobrança](#cobranca) para que o [usuário](#usuario) não tenha que reinformar o método toda vez em que é necessário a [cobrança](#cobranca).
 
-### **<a name="Audiodescrição">Audiodescrição</a>**
+### **<a name="Audiodescricao">Audiodescrição</a>**
 |  |  |
 -|-
 **Sinônimos**| Descrição por audio</br>
