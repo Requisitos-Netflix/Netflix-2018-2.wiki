@@ -44,7 +44,7 @@
 |19/09/2018| 3.9 | Adição de exceções nos cenários de excluir perfil, excluir download, compartilhar titulo, alterar email. Linkando Léxicos.| Vitor Leal|
 |19/09/2018| 4.0 | Mudando links do github para links de arquivo | Gabriela Guedes|
 |19/09/2018| 4.1 | Refatorando exceções | Guilherme Aguiar|
-|23/09/2018| 4.2 | refatorando links | Ezequiel de oliveira |
+|23/09/2018| 4.2 | refatorando links e adicionando cenario | Ezequiel de oliveira |
 
 # Sumário
 ----------------
@@ -85,6 +85,7 @@
 - C031 - [Ver a descrição do título](#ver_descricao)
 - C032 - [Atualizar informações de pagamento](#atualizar_pagamento)
 - C033 - [Alterar forma de pagamento](#alterar_pagamento)
+- C034 - [Concorrẽncia](#concorrencia)
 
 
 ## 1. <a name="1"> Introdução</a>
@@ -457,4 +458,15 @@
 **Pós-condições**| [Usuário](./Léxicos#usuario) terá a forma de pagamento da [conta](./Léxicos#conta) alterado.
 **Episódios**| [Usuário](./Léxicos#usuario) acessa a plataforma de [streaming](./Léxicos#streaming) da [Netflix](./Léxicos#netflix);<br>Acessa a sua [conta](./Léxicos#conta) e um [perfil](./Léxicos#perfil)<br>Clica em ["conta"](./Léxicos#conta) e depois em "Atualize suas informações de pagamento";<br> Clica em "Trocar a forma de pagamento";<br>Clica na nova opção de pagamento;<br>Insere os dados e clica em "salvar";<br>
 **Exceções**| Novo método de [cobrança](./Léxicos#cobranca) é recusado
+---
+
+
+**Título**| <a name='concorrencia'>Concorrência  </a> |  
+-|-
+**Objetivo**| oferecer [contéudo](./Léxicos#conteudo) de qualidade sendo [streaming](./Léxicos#streaming) ou não, afim de atrair o maior numéro de [usuários](./Léxicos#usuario).
+**Ator(es)**| [Usuário.](./Léxicos#usuario), [Netflix](./Léxicos#netflix), Industria cinematografica.
+**Recursos**| Disputa entre serviços, que incluem [filmes](./Léxicos#filme) e [séries](./Léxicos#serie), [produtores(./Léxicos#produtores)] com grande capacidade para ganhar [usuários](./Léxicos#usuario). 
+**Pré-condições**| oferecer ao [usuário](./Léxicos#usuario) serviço de [streaming](./Léxicos#streaming), [download](./Léxicos#download) ou outro meio de reprodução, [catálogo](./Léxicos#catalogo) com [filmes](./Léxicos#filme), [seriés](./Léxicos#serie) e outros [conteudos](./Léxicos#conteudo) de video
+**Pós-condições**| Grande disputa entre [netflix](./Léxicos#netflix) e seus [concorrentes](./Léxicos#concorrencia), que induz a industria cinematográfica a criar mais contéudo visando varios tipos de usuário, com isso o investimento em [produções originais](./Léxicos#producoes_originais) ou aquisição de [conteudo](./Léxicos#conteudo) para o [catálogo](./Léxicos#catalogo) aumenta.
+**Episódios**|[Netflix](./Léxicos#netflix) lança contéudo original<br>[Netflix](./Léxicos#netflix) atrai quantidade consideravél de novos [clientes](./Léxicos#cliente).<br> Concorrentes perdem lucro com a evasão de [usuarios](./Léxicos#usuario)<br>[Concorrência](./Léxicos#concorrencia) investe em novos [produtores](./Léxicos#produtores) e [generos(./Léxicos#generos)]<br>[Netflix](./Léxicos#netflix) faz aquisição de novos titulos ao [catálogo](./Léxicos#catalogo)<br>o ciclo de [concorrência](./Léxicos#concorrencia) continua para quem consegue melhor serviço e melhor [catálogo](./Léxicos#catalogo)<br>
 ---
