@@ -86,6 +86,7 @@
 - C032 - [Atualizar informações de pagamento](#atualizar_pagamento)
 - C033 - [Alterar forma de pagamento](#alterar_pagamento)
 - C034 - [Concorrẽncia](#concorrencia)
+- C035 - [Indústria cinematográfica](#industriacinema)
 
 
 ## 1. <a name="1"> Introdução</a>
@@ -464,9 +465,19 @@
 **Título**| <a name='concorrencia'>Concorrência  </a> |  
 -|-
 **Objetivo**| oferecer [contéudo](./Léxicos#conteudo) de qualidade sendo [streaming](./Léxicos#streaming) ou não, afim de atrair o maior numéro de [usuários](./Léxicos#usuario).
-**Ator(es)**| [Usuário.](./Léxicos#usuario), [Netflix](./Léxicos#netflix), Industria cinematografica.
-**Recursos**| Disputa entre serviços, que incluem [filmes](./Léxicos#filme) e [séries](./Léxicos#serie), [produtores(./Léxicos#produtores)] com grande capacidade para ganhar [usuários](./Léxicos#usuario). 
+**Ator(es)**| [Usuário.](./Léxicos#usuario), [Netflix](./Léxicos#netflix), [Industria cinematografica](#industriacinema).
+**Recursos**| Disputa entre serviços, que incluem [filmes](./Léxicos#filme) e [séries](./Léxicos#serie), [produtores](./Léxicos#produtores) com grande capacidade para ganhar [usuários](./Léxicos#usuario). 
 **Pré-condições**| oferecer ao [usuário](./Léxicos#usuario) serviço de [streaming](./Léxicos#streaming), [download](./Léxicos#download) ou outro meio de reprodução, [catálogo](./Léxicos#catalogo) com [filmes](./Léxicos#filme), [seriés](./Léxicos#serie) e outros [conteudos](./Léxicos#conteudo) de video
 **Pós-condições**| Grande disputa entre [netflix](./Léxicos#netflix) e seus [concorrentes](./Léxicos#concorrencia), que induz a industria cinematográfica a criar mais contéudo visando varios tipos de usuário, com isso o investimento em [produções originais](./Léxicos#producoes_originais) ou aquisição de [conteudo](./Léxicos#conteudo) para o [catálogo](./Léxicos#catalogo) aumenta.
-**Episódios**|[Netflix](./Léxicos#netflix) lança contéudo original<br>[Netflix](./Léxicos#netflix) atrai quantidade consideravél de novos [clientes](./Léxicos#cliente).<br> Concorrentes perdem lucro com a evasão de [usuarios](./Léxicos#usuario)<br>[Concorrência](./Léxicos#concorrencia) investe em novos [produtores](./Léxicos#produtores) e [generos(./Léxicos#generos)]<br>[Netflix](./Léxicos#netflix) faz aquisição de novos titulos ao [catálogo](./Léxicos#catalogo)<br>o ciclo de [concorrência](./Léxicos#concorrencia) continua para quem consegue melhor serviço e melhor [catálogo](./Léxicos#catalogo)<br>
+**Episódios**|[Netflix](./Léxicos#netflix) lança contéudo original<br>[Netflix](./Léxicos#netflix) atrai quantidade consideravél de novos [clientes](./Léxicos#cliente).<br> Concorrentes perdem lucro com a evasão de [usuarios](./Léxicos#usuario)<br>[Concorrência](./Léxicos#concorrencia) investe em novos [produtores](./Léxicos#produtores) e [generos](./Léxicos#generos)<br>[Netflix](./Léxicos#netflix) faz aquisição de novos titulos ao [catálogo](./Léxicos#catalogo)<br>o ciclo de [concorrência](./Léxicos#concorrencia) continua para quem consegue melhor serviço e melhor [catálogo](./Léxicos#catalogo)<br>
+---
+
+**Título**| <a name='industriacinema'>Indústria cinematográfica </a> |  
+-|-
+**Objetivo**| Fabricação de produtos artisticos e técnicos, envolvendo empresas, que focam no trabalho com audio, video e outros meios audiovisuais.
+**Ator(es)**| [Usuário.](./Léxicos#usuario), [Netflix](./Léxicos#netflix), [Industria cinematografica](#industriacinema).
+**Recursos**| [Filmes](./Léxicos#filme), [Séries](./Léxicos#serie), [Documentarios](./Léxicos#documentario), Audio e video.
+**Pré-condições**| Estúdios, produtoras de cinema e video, distribuidoras, figurinos, cenários, equipamentos de fotografia, luz e som, animais treinados,dublês.
+**Pós-condições**| Mercado competitivo entre grandes produtoras, onde a concorrencia acontece com frequência, gerando lucro para a indústria, e sempre mais [contéudo](./Léxicos#conteudo) para conquistar o maximo de [clientes](./Léxicos#cliente) possivel, impulsionando a indústria que gera diariamente varios novos [contéudos](./Léxicos#conteudo), e tem grandes problemas com [pirataria](./Léxicos#pirataria) póis o investimento em uma produção pode ser muito alto.
+**Episódios**|Empresa contrata equipe de som, luz e video<br>Roteirista escreve o roteiro a ser seguido no [filme](./Léxicos#filme)<br> O produtor começa a preparação da produção<br>cénario, figurino, dublês entre outras coisas iniciais sao providenciadas<br>[filme](./Léxicos#filme) e produzido<br>É feito o lançamento<br>É distribuido em plataformas online como o [Netflix](./Léxicos#netflix), ou em canais de TV<br>
 ---
