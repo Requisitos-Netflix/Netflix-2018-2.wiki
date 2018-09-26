@@ -25,7 +25,8 @@
 |19/09/2018|   2.1    | Adicionando léxicos| Guilherme Antonio |
 |19/09/2018|   2.2    |  Adicionando léxicos de Episódio, linkando alguns léxicos e melhorando texto de léxico de conta, perfil, perfil infantil, download e streaming |  Guilherme Siqueira|
 |19/09/2018|   2.3    | Adicionando Léxicos  | Guilherme Aguiar|
-|24/09/2018|   2.3    | Adicionando Léxicos  | Ezequiel De Oliveira|
+|24/09/2018|   2.4    | Adicionando Léxicos  | Ezequiel De Oliveira|
+|25/09/2018|   2.5    | Adicionando Léxico de compartilhar  | Guilherme Aguiar|
 
 # Sumário
 ----------------
@@ -104,6 +105,7 @@
 - L53 - [Amazom Prime](#amazom)
 - L54 - [HBO GO](#hbo)
 - L55 - [Pirataria](#pirataria)
+- L56 - [Compartilhar](#compartilhar)
 
 ### **<a name="usuario">Usuário</a>**
 
@@ -486,14 +488,14 @@
 |  |  |
 -|-
 **Sinônimos**| Produzir, cineasta, produtor de cinema </br>
-**Noção**|produtor é a pessoa que, tira o [filme](#filme) do papel. 
+**Noção**|produtor é a pessoa que, tira o [filme](#filme) do papel.
 **Impacto**|Seu trabalho está ligado a questões conceituais e técnicas, lidando com recursos humanos, artísticos, materiais, financeiros e de planejamento. Em geral, as principais funções envolvendo produção no cinema estão relacionadas ao produtor executivo (responsável pelo orçamento e captação de recursos) e ao diretor de produção (que administra esses recursos e atua diretamente com os outros membros da equipe, encontrando soluções para o dia a dia do projeto).
 
 ### **<a name="concorrencia">Concorrência</a>**
 |  |  |
 -|-
 **Sinônimos**| concurso, competência, competição, antagonismo, conflito, disputa, emulação, luta, rivalidade. </br>
-**Noção**|disputa entre individuos de um mesmo nincho para atrair mais [clientes](cliente) e gerar mais lucro. 
+**Noção**|disputa entre individuos de um mesmo nincho para atrair mais [clientes](cliente) e gerar mais lucro.
 **Impacto**|Maior desenvolvimento durante a disputa, melhorando o [contéudo](#conteudo) sendo [streaming](#streaming), [download](#download) ou outro meio, contratação de [produtores](#produtores) renomados. como por exemplo [amazom prime](#amazom), HBO GO, pirataria, são os principais concorrentes da [netflix](#netflix).
 
 ### **<a name="amazon">Amazom</a>**
@@ -516,3 +518,10 @@
 **Sinônimos**|[filmes](#filme) , [seriés](#serie), [documentarios](#documentario). </br>
 **Noção**| venda ou liberação de [contéudo](#conteudo) sem os devidos créditos, ganhando sem os direitos autorais.
 **Impacto**|principal concorrente de serviços [streaming](#streaming), onde as pessoas liberam [conteudo](#conteudo) sem os devidos creditos, ou na [web](#web) ou por meio de vendas, levando a uma baixa de [clientes](#cliente) dos serviços de [streaming](#streaming).
+
+### **<a name="compartilhar">Compartilhar</a>**
+|  |  |
+-|-
+**Sinônimos**|Recomendar. </br>
+**Noção**| Ação realizada pelo [usuário](#usuario).</br> O [usuário](#usuario) realiza esta ação no momento em que encaminha um [filme](#filme), [série](#serie) para um amigo.
+**Impacto**|O Amigo recebe a recomendação do [filme](#filme) ou [série](#serie).</br>
