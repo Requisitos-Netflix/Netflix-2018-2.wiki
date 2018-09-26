@@ -9,7 +9,7 @@ Wiki da matéria <b>Requisitos de Software</b> da Universidade de Brasília - Fa
 |Felipe Campos|16/0119553|[@fepas](https://github.com/fepas) |fepas.unb@gmail.com|
 |Gabriela Guedes|16/0121612|[@gabibguedes](https://github.com/gabibguedes)|gabrielabguedes@gmail.com|
 |Guilherme Deusdará|16/0122996|[gdeusdara](https://github.com/gdeusdara)|guibanci@gmail.com|
-|Vitor Leal|16/0148375|[vitorl-s](https://github.com/vitorl-s)|vitinho2201@gmail.com|
+|Vitor Leal|16/0148375|[vitorl-s](https://github.com/vitorl-s)|vitor_leal2201@hotmail.com|
 |Bruno Rodrigues|16/0114934|[@BRZangado](https://github.com/BRZangado)|bruesmanbruesman@hotmail.com|
 |Ezequiel de Oliveira|16/0119316|[@EzequielDeOliveira](https://github.com/EzequielDeOliveira)|ezequiel1de1oliveira@gmail.com|
 |Djorkaeff Alexandre|16/0026822|[@djorkaeffalexandre](https://github.com/djorkaeffalexandre)|djorkaeff7@icloud.com|
