@@ -3,6 +3,7 @@
 |   Data   |  Versão  |        Descrição       |          Autor(es)          |
 |:--------:|:--------:|:----------------------:|:---------------------------:|
 |15/09/2018|   0.1    |  Criação do documento |  Vitor Leal|
+|15/09/2018|   0.1    |  Adição do caso de uso Renovar Assinatura | Bruno Rodrigues |
 
 # Sumário
 ----------------
