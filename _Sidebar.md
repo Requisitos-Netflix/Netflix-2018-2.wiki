@@ -20,3 +20,4 @@ Priorização
 Modelagem
 * [Léxicos](https://github.com/Requisitos-Netflix/Netflix-2018-2/wiki/L%C3%A9xicos)
 * [Cenários](https://github.com/Requisitos-Netflix/Netflix-2018-2/wiki/Cenários)
+* [Casos de Uso](https://github.com/Requisitos-Netflix/Netflix-2018-2/wiki/Casos-de-Uso)
