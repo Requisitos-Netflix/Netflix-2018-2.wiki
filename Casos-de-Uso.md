@@ -21,7 +21,7 @@
 **Ator(es)**| [Usuário.](./Léxicos#usuario)
 **Pré-condições**| Usuário deve estar logado na aplicação<br/> Usuário deve estar conectado à internet<br/> Usuário deve estar em seu perfil<br/> Usuário deve possuir meio de pagamento válido
 **Pós-condições**| Usuário poderá continuar utilizando o serviço |
-**Fluxo Principal**|
+**Fluxo Principal**| <b>[FP026]</b> <br/> 
 **Fluxo Alternativo**|
 **Fluxo de exceção**|
 ---
