@@ -20,7 +20,7 @@
 **Descrição**| Esta funcionalidade é responsável por permitir o usuário renovar sua assinatura
 **Ator(es)**| [Usuário.](./Léxicos#usuario)
 **Pré-condições**| Usuário deve estar logado na aplicação<br/> Usuário deve estar conectado à internet<br/> Usuário deve estar em seu perfil<br/> Usuário deve possuir meio de pagamento válido
-**Pós-condições**|  |
+**Pós-condições**| Usuário poderá continuar utilizando o serviço |
 **Fluxo Principal**|
 **Fluxo Alternativo**|
 **Fluxo de exceção**|
