@@ -21,11 +21,7 @@
 **Ator(es)**| [Usuário.](./Léxicos#usuario)
 **Pré-condições**| Usuário deve estar logado na aplicação<br/> Usuário deve estar conectado à internet<br/> Usuário deve estar em seu perfil<br/> Usuário deve possuir meio de pagamento válido
 **Pós-condições**| Usuário poderá continuar utilizando o serviço |
-**Fluxo Principal**| <b>[FP026] ]Este fluxo se inicia quando o usuário deseja renovar a assinatura do serviço:</b> <br/>
-1. Usuário deve acessar a sessão de pagamento<br/>
-2. Usuário deve informar um método de pagamento válido<br/>
-3. O método de pagamento será salvo<br/>
-4. A Assinatura é realizada automaticamente em um tempo definido   
+**Fluxo Principal**| <b>[FP026]Este fluxo se inicia quando o usuário deseja renovar a assinatura do serviço:</b> <br/>1. Usuário deve acessar a sessão de pagamento<br/>2. Usuário deve informar um método de pagamento válido<br/>3. O método de pagamento será salvo<br/>4. A Assinatura é realizada automaticamente em um tempo definido   
 **Fluxo Alternativo**| <b>[FA026]</b> <br/>
 **Fluxo de exceção**| <b>[FE026]</b> <br/>
 ---
