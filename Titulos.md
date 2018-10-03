@@ -11,6 +11,16 @@
 - [UC07 - Solicitar Filmes e Séries](#UC07)
 - [UC08 - Acessar Central de Ajuda](#UC08)
 
+### <a name="UC02">UC02 - Pesquisar [Título](./Léxicos#titulo) por Nome </a>
+| | |  
+-|-
+**Descrição**| Descrever o processo realizado por um [usuário](./Léxicos#usuario) do [Netflix](./Léxicos#netflix) para pesquisar um [título](./Léxicos#titulo) no [catálogo](./Léxicos#catalogo) digitando o nome do [conteúdo](./Léxicos#conteudo) desejado.
+**Ator(es)**| [Usuário](./Léxicos#usuario).
+**Pré-condições**| Acesso à internet, acesso ao Netflix, estar logado, possuir um [perfil](./Léxicos#perfil) na [conta](./Léxicos#conta).
+**Pós-condições**| [Usuario](./Léxicos#usuario) usando o [perfil](./Léxicos#perfil) escolhido ver os resultados da pesquisa referente ao que foi digitado.
+**Fluxo Principal**| **[FP01]Este fluxo se inicia quando o [usuário](./Léxicos#usuario) deseja pesquisar [títulos](./Léxicos#titulo) no [catálogo](./Léxicos#catalogo) do [Netflix](./Léxicos#netflix):** <br>1. [Usuário](./Léxicos#usuario) entra com e-mail e senha na aplicação;<br>2. [Usuário](./Léxicos#usuario) escolhe um [perfil](./Léxicos#perfil) de [usuário](./Léxicos#usuario) da [conta](./Léxicos#conta);<br>3. [Usuário](./Léxicos#usuario) pesquisa um [título](./Léxicos#titulo) desejado;<br>4. [Títulos](./Léxicos#titulo) encontrados são exibidos na tela.   
+**Fluxo de Exceção**| **[FE01]Este fluxo se inicia quando o [usuário](./Léxicos#usuario) pesquisa [títulos](./Léxicos#titulo) inexistentes no [catálogo](./Léxicos#catalogo) do [Netflix](./Léxicos#netflix):**<br> No passo 4 do FP01, o [usuário](./Léxicos#usuario) obtém como retorno uma página com [títulos](./Léxicos#titulo) semelhantes ao pesquisado, mas não é exatamente o desejado.
+---
 ### <a name="UC06">UC06 - Criar ['Minha Lista'](./Léxicos#minha_lista)</a>
 | | |  
 -|-
@@ -18,6 +28,6 @@
 **Ator(es)**| [Usuário](./Léxicos#usuario).
 **Pré-condições**| Acesso à internet, acesso ao [Netflix](./Léxicos#netflix), estar logado, possuir um [perfil](./Léxicos#perfil) na [conta](./Léxicos#conta).
 **Pós-condições**| [Usuario](./Léxicos#usuario) usando o [perfil](./Léxicos#perfil) escolhido ver a [sua lista](./Léxicos#minha_lista).
-**Fluxo Principal**| **[FP01]Este fluxo se inicia quando o [usuário](./Léxicos#usuario) deseja adicionar [títulos](./Léxicos#titulo) à ['Minha Lista'](./Léxicos#minha_lista):** <br>1. [Usuário](./Léxicos#usuario) entra com e-mail e senha na aplicação;<br>2. [Usuário](./Léxicos#usuario) escolhe um [perfil](./Léxicos#perfil) de [usuário](./Léxicos#usuario) da [conta](./Léxicos#conta);<br>3. Usuário seleciona um [título](./Léxicos#titulo) a ser adicionado à ['Minha Lista'](./Léxicos#minha_lista);<br>4. [Título](./Léxicos#titulo) é adicionado à ['Minha Lista'](./Léxicos#minha_lista).   
-**Fluxo de Exceção**| **[FE01]Este fluxo se inicia quando o [usuário](./Léxicos#usuario) deseja adicionar [títulos](./Léxicos#titulo) à ['Minha Lista'](./Léxicos#minha_lista) e esse [título](./Léxicos#titulo) já existe na lista:**<br> No passo 3 do FP01, o [usuário](./Léxicos#usuario) vê na tela que o título já está em '[Minha Lista](./Léxicos#minha_lista)', não sendo possível adicioná-lo novamente. 
+**Fluxo Principal**| **[FP01]Este fluxo se inicia quando o [usuário](./Léxicos#usuario) deseja adicionar [títulos](./Léxicos#titulo) à ['Minha Lista'](./Léxicos#minha_lista):** <br>1. [Usuário](./Léxicos#usuario) entra com e-mail e senha na aplicação;<br>2. [Usuário](./Léxicos#usuario) escolhe um [perfil](./Léxicos#perfil) de [usuário](./Léxicos#usuario) da [conta](./Léxicos#conta);<br>3. [Usuário](./Léxicos#usuario)seleciona um [título](./Léxicos#titulo) a ser adicionado à ['Minha Lista'](./Léxicos#minha_lista);<br>4. [Título](./Léxicos#titulo) é adicionado à ['Minha Lista'](./Léxicos#minha_lista).   
+**Fluxo de Exceção**| **[FE01]Este fluxo se inicia quando o [usuário](./Léxicos#usuario) deseja adicionar [títulos](./Léxicos#titulo) à ['Minha Lista'](./Léxicos#minha_lista) e esse [título](./Léxicos#titulo) já existe na lista:**<br> No passo 3 do FP01, o [usuário](./Léxicos#usuario) vê na tela que o [título](./Léxicos#titulo) já está em '[Minha Lista](./Léxicos#minha_lista)', não sendo possível adicioná-lo novamente. 
 ---
