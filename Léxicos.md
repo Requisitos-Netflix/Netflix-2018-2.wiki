@@ -28,6 +28,7 @@
 |24/09/2018|   2.4    | Adicionando Léxicos  | Ezequiel De Oliveira|
 |25/09/2018|   2.5    | Adicionando Léxico de compartilhar  | Guilherme Aguiar|
 |02/10/2018|   2.6    | Adicionando léxico: notificação| Guilherme Antonio |
+|03/10/2018|   2.7    | Adicionando léxico de Centro de Ajuda | Gabriela Guedes |
 
 # Sumário
 ----------------
@@ -108,7 +109,7 @@
 - L55 - [Pirataria](#pirataria)
 - L56 - [Compartilhar](#compartilhar)
 - L57 - [Notificação](#notificacao)
-
+- L58 - [Centro de Ajuda](#centro_ajuda)
 
 ### **<a name="usuario">Usuário</a>**
 
@@ -535,3 +536,11 @@
 **Sinônimos**| Notificações, anunciação, mensagem </br>
 **Noção**| Comunicar; <br>fazer com que uma notícia, um aviso, um informe se torne conhecido
 **Impacto**| [Usuario](https://github.com/Requisitos-Netflix/Netflix-2018-2/wiki/L%C3%A9xicos#usuario) descobre [Novidades](https://github.com/Requisitos-Netflix/Netflix-2018-2/wiki/L%C3%A9xicos#novidade)<br>[Usuario](https://github.com/Requisitos-Netflix/Netflix-2018-2/wiki/L%C3%A9xicos#usuario) visualiza [Sugestões](#)<br>[Usuario](https://github.com/Requisitos-Netflix/Netflix-2018-2/wiki/L%C3%A9xicos#usuario) visualiza novas [Temporadas](https://github.com/Requisitos-Netflix/Netflix-2018-2/wiki/L%C3%A9xicos#temporada) das suas [Séries](https://github.com/Requisitos-Netflix/Netflix-2018-2/wiki/L%C3%A9xicos#série)<br>[Usuario](https://github.com/Requisitos-Netflix/Netflix-2018-2/wiki/L%C3%A9xicos#usuario) descobre novos ícones para seu [Perfil](#)
+
+
+### **<a name="centro_ajuda">Centro de Ajuda</a>**
+|  |  |
+-|-
+**Sinônimos**| Central de Ajuda </br>
+**Noção**| Página para auxilio de navegação da [Netflix](#netflix)
+**Impacto**| [Usuário](#usuario) acessa o Centro de Ajuda para solicitar novos [títulos](#titulo) para o [catálogo](#catalogo)<br>[Usuário](#usuario) acessa o Centro de Ajuda para saber mais sobre a [Netflix](#netflix)<br>[Usuário](#usuario) busca no Centro de Ajuda como usar funcionalidades da plataforma de [_streaming_](#streaming)
