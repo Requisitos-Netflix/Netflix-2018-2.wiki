@@ -5,6 +5,7 @@
 |02/10/2018|   0.1    |  Criação do documento |  Vitor Leal|
 |02/10/2018|   0.1    |  Adição do caso de uso Renovar Assinatura | Bruno Rodrigues |
 |02/10/2018|   0.2    |  Adição de casos de uso | Djorkaeff Pereira |
+|02/10/2018|   0.2    |  Refatoração de casos de uso | Djorkaeff Pereira |
 
 # Sumário
 ----------------
@@ -12,9 +13,11 @@
  - 1.1 [Finalidade](#1_1)
  - 1.2 [Escopo](#1_2)
 2. [Casos de Uso](#2)
-- UC26 - [Renovar assinatura](#renovaras)
-
-
+- UC26 - [Renovar assinatura](#cancelar)
+- UC01 - [Cancelar conta](#cancelar)
+- UC02 - [Alterar dublagem do Streaming](#dub)
+- UC03 - [Alterar legenda do Streaming](#leg)
+- UC04 - [Alterar o pacote da assinatura do usuário](#assinatura)
 
 **Título**| <a name='renovaras'>Renovar assinatura</a> |  
 -|-
@@ -33,7 +36,7 @@
 **Ator(es)**| [Usuario](./Léxicos#usuario), Netflix.
 **Pré-condições**| Acesso à internet, acesso ao Netflix, estar logado e possuir um [Perfil](./Léxicos#perfil) na [Conta](./Léxicos#conta).
 **Pós-condições**| A [conta](./Léxicos#conta) do [Usuario](./Léxicos#usuario) será cancelada.
-**Fluxo Principal**| [FP001]Este fluxo se inicia quando o usuário deseja cancelar a [conta](./Léxicos#conta): <br />1. [Usuario](./Léxicos#usuario) acessa o Netflix.<br/>2. [Usuario](./Léxicos#usuario) acessa as configurações da [Conta](./Léxicos#conta).<br/>3. [Usuario](./Léxicos#usuario) seleciona a opção de 'Cancelar [Conta](./Léxicos#conta)'. **[FE001]**<br/>4. [Usuario](./Léxicos#usuario) confirma o cancelamento.
+**Fluxo Principal**| <b>[FP001]Este fluxo se inicia quando o usuário deseja cancelar a [conta](./Léxicos#conta):</b> <br />1. [Usuario](./Léxicos#usuario) acessa o Netflix.<br/>2. [Usuario](./Léxicos#usuario) acessa as configurações da [Conta](./Léxicos#conta).<br/>3. [Usuario](./Léxicos#usuario) seleciona a opção de 'Cancelar [Conta](./Léxicos#conta)'. **[FE001]**<br/>4. [Usuario](./Léxicos#usuario) confirma o cancelamento.
 **Fluxo de Exceção**| **[FE001]**<br />[Usuário](./Léxicos#usuario) não ter acesso à internet.<br/>[Usuário](./Léxicos#usuario) ter esquecido a senha da [Conta](./Léxicos#conta).
 ---
 **Título**| <a name='dub'>Alterar dublagem do [Streaming](./Léxicos#streaming)</a>|  
@@ -42,7 +45,7 @@
 **Ator(es)**| [Usuario](./Léxicos#usuario), Netflix.
 **Pré-condições**| Acesso à internet, acesso ao [Netflix](./Léxicos#netflix), estar logado e possuir um [Perfil](./Léxicos#perfil) na [Conta](./Léxicos#conta), estar assistindo a algum [Conteúdo](./Léxicos#conteudo).
 **Pós-condições**| [Usuario](./Léxicos#usuario) ouve a dublagem com a língua selecionada.
-**Fluxo Principal**| [FP001]Este fluxo se inicia quando o usuário deseja alterar a dublagem do [Streaming](./Léxicos#streaming): <br />1. [Usuario](./Léxicos#usuario) acessa o [Netflix](./Léxicos#netflix).<br/>2. Usuário seleciona um [Título](./Léxicos#titulo).<br/>3. [Usuario](./Léxicos#usuario) clica em alterar linguagem. **[FE001]**<br/>4. O [streaming](./Léxicos#streaming) começa a ter aúdio com a linguagem escolhida.
+**Fluxo Principal**| <b>[FP001]Este fluxo se inicia quando o usuário deseja alterar a dublagem do [Streaming](./Léxicos#streaming):</b> <br />1. [Usuario](./Léxicos#usuario) acessa o [Netflix](./Léxicos#netflix).<br/>2. Usuário seleciona um [Título](./Léxicos#titulo).<br/>3. [Usuario](./Léxicos#usuario) clica em alterar linguagem. **[FE001]**<br/>4. O [streaming](./Léxicos#streaming) começa a ter aúdio com a linguagem escolhida.
 **Fluxo de Exceção**| **[FE001]**<br />Não existir a dublagem desejada para o [conteúdo](./Léxicos#titulo) desejado.
 ---
 
@@ -52,7 +55,7 @@
 **Ator(es)**| [Usuario](./Léxicos#usuario),[Netflix](./Léxicos#netflix).
 **Pré-condições**| Acesso à internet, acesso ao [Netflix](./Léxicos#netflix), estar logado e possuir um [Perfil](./Léxicos#perfil) na [Conta](./Léxicos#conta), estar assistindo a algum [Conteúdo](./Léxicos#conteudo).
 **Pós-condições**| [Usuario](./Léxicos#usuario) verá a legenda com a língua selecionada.
-**Fluxo Principal**| [FP001]Este fluxo se inicia quando o usuário deseja alterar a legenda do [Streaming](./Léxicos#streaming): <br />1. [Usuario](./Léxicos#usuario) acessa o Netflix.<br/>2. [Usuario](./Léxicos#usuario) seleciona um [Título](./Léxicos#titulo).<br/>3. [Usuario](./Léxicos#usuario) clica em alterar linguagem da legenda. **[FE001]**<br/>4. O [streaming](./Léxicos#streaming) começa a ter legenda com a linguagem escolhida.
+**Fluxo Principal**| <b>[FP001]Este fluxo se inicia quando o usuário deseja alterar a legenda do [Streaming](./Léxicos#streaming):</b> <br />1. [Usuario](./Léxicos#usuario) acessa o Netflix.<br/>2. [Usuario](./Léxicos#usuario) seleciona um [Título](./Léxicos#titulo).<br/>3. [Usuario](./Léxicos#usuario) clica em alterar linguagem da legenda. **[FE001]**<br/>4. O [streaming](./Léxicos#streaming) começa a ter legenda com a linguagem escolhida.
 **Fluxo de Exceção**| **[FE001]**<br />Não existir a legenda desejada para o [conteúdo](./Léxicos#titulo) desejado
 ---
 
@@ -62,6 +65,6 @@
 **Ator(es)**| [Usuario](./Léxicos#usuario), [Netflix](./Léxicos#netflix).
 **Pré-condições**| Acesso à internet, acesso ao [Netflix](./Léxicos#netflix), estar [logado](./Léxicos#login) e possuir um [Perfil](./Léxicos#perfil) na [Conta](./Léxicos#conta).
 **Pós-condições**| [Usuario](./Léxicos#usuario) terá novos privilégios na plataforma ou perderá alguns privilégios.
-**Fluxo Principal**| [FP001]Este fluxo se inicia quando o usuário deseja alterar o [pacote](./Léxicos#pacotes) da [Assinatura](./Léxicos#assinatura): <br />1. [Usuario](./Léxicos#usuario) acessa o [Netflix](./Léxicos#netflix).<br/>2. [Usuario](./Léxicos#usuario) entra nas configurações da [Conta](./Léxicos#conta).<br/>3. O [Usuario](./Léxicos#usuario) seleciona um novo [pacote](./Léxicos#pacote). **[FE001]**<br/>4. O [Usuario](./Léxicos#usuario) confirma o novo [pacote](./Léxicos#pacote).
+**Fluxo Principal**| <b>[FP001]Este fluxo se inicia quando o usuário deseja alterar o [pacote](./Léxicos#pacotes) da [Assinatura](./Léxicos#assinatura):</b> <br />1. [Usuario](./Léxicos#usuario) acessa o [Netflix](./Léxicos#netflix).<br/>2. [Usuario](./Léxicos#usuario) entra nas configurações da [Conta](./Léxicos#conta).<br/>3. O [Usuario](./Léxicos#usuario) seleciona um novo [pacote](./Léxicos#pacote). **[FE001]**<br/>4. O [Usuario](./Léxicos#usuario) confirma o novo [pacote](./Léxicos#pacote).
 **Fluxo de Exceção**| **[FE001]**<br />[Pacote](./Léxicos#pacote) pode estar associado a alguma promoção restrita a uma certa condição, por exemplo, promoção disponível apenas para novos [usuários](./Léxicos#usuario).
 ---
