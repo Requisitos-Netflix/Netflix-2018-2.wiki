@@ -1,3 +1,36 @@
+**Título**| <a name='fazer_pagamento'>Fazer pagamento</a> |
+-|-
+**Descrição**| Esta funcionalidade é responsável por permitir o usuário a fazer o pagamento da sua assinatura.
+**Ator(es)**| [Usuário.](./Léxicos#usuario)
+**Pré-condições**| Usuário deve ter criado uma conta no [Netflix](./Léxicos#netflix).<br/> Usuário deve estar conectado à internet<br/> Usuário deve possuir meio de pagamento válido
+**Pós-condições**| Usuário efetuará o pagamento |
+**Fluxo Principal**| <b>[FP01]Este fluxo se inicia quando o usuário realiza o cadastro e deseja fazer o pagamento do serviço:</b> <br/>1. Usuário deve escolher a opção de pagamanto que preferir<br/>2. Usuário deve informar os seus dados de pagamento<b>[FE01]</b><br/>3. A forma de pagamento será salva<b>[FA01]</b><br/>4. O pagamento é realizada automaticamente em um tempo definido  <b>[FA01]</b>
+**Fluxo Alternativo**| <b>[FA01]</b> <br/> Caso o método de pagamento não seja salvo, os passos 1 e 2 do fluxo principal deverão ser feitos periodicamente<br/>
+**Fluxo de exceção**| <b>[FE01]</b> <br/> Caso o método de pagamento seja inválido, o pagamento não poderá ser efetuado
+---
+
+**Título**| <a name='pagamento_cartao_credito'>Fazer pagamento com cartão de crédito</a> |
+-|-
+**Descrição**| Esta funcionalidade é responsável por permitir o usuário a fazer o pagamento da sua assinatura usando cartão de crédito.
+**Ator(es)**| [Usuário.](./Léxicos#usuario)
+**Pré-condições**| Usuário deve ter criado uma conta no [Netflix](./Léxicos#netflix).<br/> Usuário deve estar conectado à internet<br/> Usuário deve possuir uma cartão de crédito válido
+**Pós-condições**| Usuário efetuará o pagamento usando o cartão de crédito|
+**Fluxo Principal**| <b>[FP01]Este fluxo se inicia quando o usuário realiza o cadastro e deseja fazer o pagamento do serviço usando cartão de crédito:</b> <br/>1. Usuário deve escolher a opção de pagamanto por cartão de crédito<br/>2. Usuário deve informar os dados do seu cartão<b>[FE01]</b><br/>3. Os dados de pagamento serão salvos<b>[FA01]</b><br/>4. O pagamento é realizada automaticamente em um tempo definido  <b>[FA01]</b>
+**Fluxo Alternativo**| <b>[FA01]</b> <br/> Caso o método de pagamento não seja salvo, os passos 1 e 2 do fluxo principal deverão ser feitos periodicamente<br/>
+**Fluxo de exceção**| <b>[FE01]</b> <br/> Caso o catão de crédito seja inválido, o pagamento não poderá ser efetuado
+---
+
+**Título**| <a name='pagamento_cartao_debito'>Fazer pagamento com cartão de débito</a> |
+-|-
+**Descrição**| Esta funcionalidade é responsável por permitir o usuário a fazer o pagamento da sua assinatura usando cartão de débito.
+**Ator(es)**| [Usuário.](./Léxicos#usuario)
+**Pré-condições**| Usuário deve ter criado uma conta no [Netflix](./Léxicos#netflix).<br/> Usuário deve estar conectado à internet<br/> Usuário deve possuir uma cartão de débito válido
+**Pós-condições**| Usuário efetuará o pagamento usando o cartão de débito|
+**Fluxo Principal**| <b>[FP01]Este fluxo se inicia quando o usuário realiza o cadastro e deseja fazer o pagamento do serviço usando cartão de débito:</b> <br/>1. Usuário deve escolher a opção de pagamanto por cartão de débito<br/>2. Usuário deve informar os dados do seu cartão<b>[FE01]</b><br/>3. Os dados de pagamento serão salvos<b>[FA01]</b><br/>4. O pagamento é realizada automaticamente em um tempo definido  <b>[FA01]</b>
+**Fluxo Alternativo**| <b>[FA01]</b> <br/> Caso o método de pagamento não seja salvo, os passos 1 e 2 do fluxo principal deverão ser feitos periodicamente<br/>
+**Fluxo de exceção**| <b>[FE01]</b> <br/> Caso o catão de débito seja inválido, o pagamento não poderá ser efetuado
+---
+
 **Título**| <a name='renovaras'>Renovar assinatura</a> |
 -|-
 **Descrição**| Esta funcionalidade é responsável por permitir o usuário renovar sua assinatura

@@ -12,6 +12,8 @@
 |02/10/2018|   0.8    |  Adição do UC de Assistir o Trailer de um título | Gabriela Guedes |
 |03/10/2018|   0.9    |  Adição do UC de Buscar Títulos por Gênero | Gabriela Guedes |
 |03/10/2018|   1.0    |  Adição do UC de Acessar o Centro de Ajuda | Gabriela Guedes|
+|03/10/2018|   1.1    |  Adição dos UCs de pagamento, pagamento por cartão de crédito e débito | Gabriel Carvalho |
+
 
 # Sumário
 ----------------
