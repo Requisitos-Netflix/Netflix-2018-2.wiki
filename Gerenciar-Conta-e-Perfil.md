@@ -114,7 +114,7 @@
 |**Ator(es)**|[Usuário](./Léxicos#usuario)|
 |**Pré-condições**|[Usuário](./Léxicos#usuario) deve estar logado na aplicação <br> [Usuário](./Léxicos#usuario) deve estar conectado à internet <br> [Usuário](./Léxicos#usuario) deve possuir mais de um [perfil](./Léxicos#perfil)|
 |**Pós-condições**|[Perfil](./Léxicos#perfil) é excluido|
-|**Fluxo principal**|  Este fluxo se inicia quando o [usuário](./Léxicos#usuario) deseja excluir um [perfil](./Léxicos#perfil):<br>[Usuário](./Léxicos#usuario) deve abrir o menu lateral. <br>[Usuário](./Léxicos#usuario) deve clicar em gerenciar perfis<br>[Usuário](./Léxicos#usuario) deve clicar no [perfil](./Léxicos#perfil) a ser excluido<br>[Usuário](./Léxicos#usuario) deve clicar em excluir [perfil](./Léxicos#perfil) e confirmar a exclusão **[FE01]**|
+|**Fluxo principal**|  Este fluxo se inicia quando o [usuário](./Léxicos#usuario) deseja excluir um [perfil](./Léxicos#perfil):<br>1. [Usuário](./Léxicos#usuario) deve abrir o menu lateral. <br>2. [Usuário](./Léxicos#usuario) deve clicar em gerenciar perfis<br>3. [Usuário](./Léxicos#usuario) deve clicar no [perfil](./Léxicos#perfil) a ser excluido<br>4. [Usuário](./Léxicos#usuario) deve clicar em excluir [perfil](./Léxicos#perfil) e confirmar a exclusão **[FE01]**|
 |**Fluxo de exceção**|**[FE01] Verificação da quantidade de perfis**<br>No passo 4 do fluxo principal a aplicação verificará se o [usuário](./Léxicos#usuario) possui mais de um [perfil](./Léxicos#perfil), se não, o sistema ocultará a opção de excluir [perfil](./Léxicos#perfil).|
 ---
 **Título**| <a name="UC020">UC020 -Acessar seção kids</a>|
@@ -134,7 +134,7 @@
 **Ator(es)**| [Usuario](./Léxicos#usuario), [Netflix](./Léxicos#netflix).
 **Pré-condições**|Dispositivo Conectado na Internet e aberto em uma [conta Netflix](./Léxicos#conta).
 **Pós-condições**|  [Usuario](./Léxicos#usuario) terá deslogado do [Netflix](./Léxicos#netflix) no navegador atual.
-**Fluxo Principal**|**[FP01]Este fluxo se inicia quando o [usuário](./Léxicos#usuario) deseja sair da Netflix:** <br> [Usuario](./Léxicos#usuario) Vai para pagina inicial<br>[Usuario](./Léxicos#usuario) Coloca o mouse sobre o ícone do seu [Perfil](./Léxicos#perfil)<br/>Aparecerá algumas opções logo abaixo<br> [Usuário](./Léxicos#usuario) Seleciona a Opção "Sair da Netflix" dentro da aba "Mais" [FE01]<br/>Aparecerá na tela "Sessão Encerrada"<br>[Usuário](./Léxicos#usuario) espera 30 segundos para sair ou aperta em "continuar"<br>[Usuário](./Léxicos#usuario) é deslogado
+**Fluxo Principal**|**[FP01]Este fluxo se inicia quando o [usuário](./Léxicos#usuario) deseja sair da Netflix:** <br>1. [Usuario](./Léxicos#usuario) Vai para pagina inicial<br>2. [Usuario](./Léxicos#usuario) Coloca o mouse sobre o ícone do seu [Perfil](./Léxicos#perfil)<br/>3. Aparecerá algumas opções logo abaixo<br>4. [Usuário](./Léxicos#usuario) Seleciona a Opção "Sair da Netflix" dentro da aba "Mais" [FE01]<br/>5. Aparecerá na tela "Sessão Encerrada"<br>6. [Usuário](./Léxicos#usuario) espera 30 segundos para sair ou aperta em "continuar"<br>7. [Usuário](./Léxicos#usuario) é deslogado
 **Fluxo de Exceção**| [FE01] <br> [Usuário](./Léxicos#usuario) Não consegue sair da [netflix](./Léxicos#netflix) por conta de falta de conexão.
 ---
 
@@ -155,7 +155,7 @@
 |**Ator(es)**|[Usuário](./Léxicos#usuario)|
 |**Pré-condições**|[Usuário](./Léxicos#usuario) deve estar logado na aplicação <br> [Usuário](./Léxicos#usuario) deve estar conectado à internet <br>|
 |**Pós-condições**|Senha é alterada|
-|**Fluxo principal**|  Este fluxo se inicia quando o [usuário](./Léxicos#usuario) deseja alterar sua senha :<br>[Usuário](./Léxicos#usuario) deve entrar nas configurações da conta. <br>[Usuário](./Léxicos#usuario) deve clicar em alterar senha<br>[Usuário](./Léxicos#usuario) deve informar a senha atual **[FE01]** <br>[Usuário](./Léxicos#usuario) deve informar a nova senha <br>[Usuário](./Léxicos#usuario) deve confirmar a nova senha **[FE02]** <br>Senha é alterada|
+|**Fluxo principal**|  Este fluxo se inicia quando o [usuário](./Léxicos#usuario) deseja alterar sua senha :<br>1. [Usuário](./Léxicos#usuario) deve entrar nas configurações da conta. <br>2. [Usuário](./Léxicos#usuario) deve clicar em alterar senha<br>3. [Usuário](./Léxicos#usuario) deve informar a senha atual **[FE01]** <br>4. [Usuário](./Léxicos#usuario) deve informar a nova senha <br>5. [Usuário](./Léxicos#usuario) deve confirmar a nova senha **[FE02]** <br> 6. Senha é alterada|
 |**Fluxo de exceção**|**[FE01]** Verificação da senha atual<br>No passo 3 do fluxo principal a aplicação verificará se a senha atual informada é válida, caso não seja, um alerta informando que a senha atual é inválida será mostrado.<br>**[FE02]** Verificação de confirmação da nova senha<br>No passo 5 do fluxo principal a aplicação verificará se a nova senha inserida no passo 4 é igual a confirmação de nova senha, caso não seja, um alerta informando que as senhas precisam ser iguais em ambos os campos será mostrado.|
 ---
 
