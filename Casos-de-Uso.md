@@ -7,6 +7,7 @@
 |02/10/2018|   0.3    |  Adição de Casos de Uso |  Djorkaeff Pereira|
 |02/10/2018|   0.4    |  Adição dos UCs Assistir Vídeo Por Streaming e Fazer download do vídeo |  Guilherme Siqueira|
 |02/10/2018|   0.5    |  Adição dos UCs Criar 'Minha Lista' e Pesquisar Título por Nome |  Guilherme Siqueira|
+|02/10/2018|   0.6    |  Adição do UC Excluir Perfil e atualizando Títulos | Vitor Leal|
 
 # Sumário
 ----------------
@@ -44,7 +45,3 @@
 
 ## 4. <a name="4">Conclusão</a>
 <p align = "justify">Após efetuar a identificação, diagramação e especificação dos casos de uso, pode-se concluir que esses são fatores de grande importância na modelagem de requisitos, ajudando no entendimento do sistema como um todo.</p>
-
-
-
-
