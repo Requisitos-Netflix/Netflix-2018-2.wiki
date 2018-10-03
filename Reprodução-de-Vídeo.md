@@ -1,5 +1,5 @@
 ## Especificação de casos de uso
-![imagem](https://github.com/Requisitos-Netflix/Netflix-2018-2/blob/master/imagens/diagrama-caso-de-uso-video.png?raw=true)
+![imagem](https://i.imgur.com/HUmhK6l.png)
 #### Sumário
 - [UC007 - Assistir Vídeo Por *Streaming*](#UC007)
 - [UC012 - Alterar legenda do *Streaming*](#UC012)
