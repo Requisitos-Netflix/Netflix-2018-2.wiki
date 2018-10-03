@@ -15,7 +15,8 @@
 
 ---
 <br/>
-### **UC01 - <a name='cadastrar'>Cadastrar [Conta](./Léxicos#conta) no [Netflix](./Léxicos#netflix)</a>**
+
+### UC01 - <a name='cadastrar'>Cadastrar [Conta](./Léxicos#conta) no [Netflix](./Léxicos#netflix)</a>
 ----------------
 
 |||
@@ -30,6 +31,7 @@
 
 ---
 <br/>
+
 ### UC02 - <a name='login'>Fazer [login](./Léxicos#login) no [Netflix](./Léxicos#netflix)</a>
 ----------------
 
@@ -60,6 +62,7 @@
 **Fluxo de Exceção**| **[FE01] Verificação de conexão à internet.**<br/>No passo 1 e 4 do fluxo principal a aplicação verifica se o [usuario](./Léxicos#usuario) está conectado a internet, se não, o sistema não permitirá o [login](./Léxicos#login) na aplicação.<br/>**[FE02] Numero Máximo de perfis excedido.**<br/>No passo 3 do fluxo principal, caso existam já existam 5 [perfis](#perfil) cadastrados na [conta](./Léxicos#conta), o sistema não permitira a criação do novo [perfil](#perfil).
 ---
 <br/>
+
 ### UC04 - <a name='sperfil'>Selecionar [Perfil](./Léxicos#perfil)</a>
 ----------------
 
@@ -74,6 +77,7 @@
 **Fluxo de Exceção**| **[FE01] Verificação de conexão à internet.**<br/>No passo 1 e 3 do fluxo principal a aplicação verifica se o [usuario](./Léxicos#usuario) está conectado a internet, se não, o sistema não permitirá o [login](./Léxicos#login) na aplicação.
 ---
 </br>
+
 ### UC05 - <a name='sperfil'>Editar [Perfil](./Léxicos#perfil)</a>
 
 |||
