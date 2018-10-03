@@ -120,7 +120,7 @@
 **Ator(es)**| [Usuario](./Léxicos#usuario), [Netflix](./Léxicos#netflix).
 **Pré-condições**| Acesso à internet, acesso ao [Netflix](./Léxicos#netflix).
 **Pós-condições**| [Usuário](./Léxicos#usuario) estará em um [perfil](./Léxicos#perfil) somente com [contéudo infantil](./Léxicos#perfil_infantil).
-**Fluxo Principal**| **[FP01]Este fluxo se inicia quando o [usuário](./Léxicos#usuario) deseja acessar [seção kids](./Léxicos#Secao_kids):** <br>**[FE01]**1. [Usuário](./Léxicos#usuario) entra com e-mail e senha na aplicação;<br> **[FA01]** 2. [Usuário](./Léxicos#usuario) escolhe o [perfil](./Léxicos#perfil) de [usuário](./Léxicos#usuario) [infantil](./Léxicos#perfil_infantil) da [conta](./Léxicos#conta);  
+**Fluxo Principal**| **[FP01]Este fluxo se inicia quando o [usuário](./Léxicos#usuario) deseja acessar [seção kids](./Léxicos#Secao_kids):** <br> **[FE01]** 1. [Usuário](./Léxicos#usuario) entra com e-mail e senha na aplicação;<br> **[FA01]** 2. [Usuário](./Léxicos#usuario) escolhe o [perfil](./Léxicos#perfil) de [usuário](./Léxicos#usuario) [infantil](./Léxicos#perfil_infantil) da [conta](./Léxicos#conta);  
 **Fluxo Alternativo**| **[FA01]Este fluxo se inicia quando o usuário deseja acessar contéudo infantil:** <br>No segundo passo do FP01, o [usuário](./Léxicos#usuario) pode escolher ou criar outro [perfil](./Léxicos#perfil) que não seja o [infantil](./Léxicos#perfil_infantil);<b />
 **Fluxo de Exceção**| **[FE01] [Usuário](./Léxicos#usuario) Não consegue fazer [login](./Léxicos#login) na [netflix](./Léxicos#netflix) por conta de falta de conexão**<br>No passo 1 do FP01 o [usuário](./Léxicos#usuario) pode não conseguir conexão para completar o [login](./Léxicos#login).
 ---
