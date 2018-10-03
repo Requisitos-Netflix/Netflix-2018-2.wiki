@@ -3,71 +3,45 @@
 |   Data   |  Versão  |        Descrição       |          Autor(es)          |
 |:--------:|:--------:|:----------------------:|:---------------------------:|
 |02/10/2018|   0.1    |  Criação do documento |  Vitor Leal|
-|02/10/2018|   0.1    |  Adição do caso de uso Renovar Assinatura | Bruno Rodrigues |
-|02/10/2018|   0.2    |  Adição de casos de uso | Djorkaeff Pereira |
-|02/10/2018|   0.2    |  Refatoração de casos de uso | Djorkaeff Pereira |
-
+|02/10/2018|   0.2    |  Adição da Introdução, Metodologia, Casos de Uso |  Guilherme Siqueira|
 # Sumário
 ----------------
-1. [Introdução](#1)
- - 1.1 [Finalidade](#1_1)
- - 1.2 [Escopo](#1_2)
-2. [Casos de Uso](#2)
-- UC01 - [Renovar assinatura](#cancelar)
-- UC02 - [Cancelar conta](#cancelar)
-- UC03 - [Alterar dublagem do Streaming](#dub)
-- UC04 - [Alterar legenda do Streaming](#leg)
-- UC05 - [Alterar o pacote da assinatura do usuário](#assinatura)
+ 1. [Introdução](#1)
+    * 1.1 [Finalidade](#1_1)
+    * 1.2 [Escopo](#1_2)
+    * 1.3 [Objetivo](#1_3)
+2. [Metodologia](#2)
+3. [Casos de Uso](#3)
+4. [Conclusão](#4)
 
-**Título**| <a name='renovaras'>Renovar assinatura</a> |  
--|-
-**Descrição**| Esta funcionalidade é responsável por permitir o usuário renovar sua assinatura
-**Ator(es)**| [Usuário.](./Léxicos#usuario)
-**Pré-condições**| Usuário deve estar logado na aplicação<br/> Usuário deve estar conectado à internet<br/> Usuário deve estar em seu perfil<br/> Usuário deve possuir meio de pagamento válido
-**Pós-condições**| Usuário poderá continuar utilizando o serviço |
-**Fluxo Principal**| <b>[FP01]Este fluxo se inicia quando o usuário deseja renovar a assinatura do serviço:</b> <br/>1. Usuário deve acessar a sessão de pagamento<br/>2. Usuário deve informar um método de pagamento válido<b>[FE01]</b><br/>3. O método de pagamento será salvo<b>[FA01]</b><br/>4. A Assinatura é realizada automaticamente em um tempo definido  <b>[FA01]</b> 
-**Fluxo Alternativo**| <b>[FA01]</b> <br/> Caso o método de pagamento não seja salvo, os passos 1 e 2 do fluxo principal deverão ser feitos periodicamente
-**Fluxo de exceção**| <b>[FE01]</b> <br/> Caso o método de pagamento seja inválido, a renovação não poderá ser efetuada
----
+## 1. <a name="1"> Introdução</a>
 
-**Título**| <a name='cancelar'>Cancelar [conta](./Léxicos#conta)</a>|  
--|-
-**Descrição**| [Usuario](./Léxicos#usuario) deseja cancelar sua [Conta](./Léxicos#conta) no netflix.
-**Ator(es)**| [Usuario](./Léxicos#usuario), Netflix.
-**Pré-condições**| Acesso à internet, acesso ao Netflix, estar logado e possuir um [Perfil](./Léxicos#perfil) na [Conta](./Léxicos#conta).
-**Pós-condições**| A [conta](./Léxicos#conta) do [Usuario](./Léxicos#usuario) será cancelada.
-**Fluxo Principal**| <b>[FP001]Este fluxo se inicia quando o usuário deseja cancelar a [conta](./Léxicos#conta):</b> <br />1. [Usuario](./Léxicos#usuario) acessa o Netflix.<br/>2. [Usuario](./Léxicos#usuario) acessa as configurações da [Conta](./Léxicos#conta).<br/>3. [Usuario](./Léxicos#usuario) seleciona a opção de 'Cancelar [Conta](./Léxicos#conta)'. **[FE002]**<br/>4. [Usuario](./Léxicos#usuario) confirma o cancelamento.**[FE001]**<b>[FA01]</b>
-**Fluxo Alternativo**| <b>[FA01]</b> <br/> Cancelar o cancelamento de conta.
-**Fluxo de Exceção**| **[FE001]**<br />[Usuário](./Léxicos#usuario) não ter acesso à internet, o sistema dirá que não pode completar a solicitação.<br/>**[FE002]**<br/>[Usuário](./Léxicos#usuario) ter esquecido a senha da [Conta](./Léxicos#conta).
----
-**Título**| <a name='dub'>Alterar dublagem do [Streaming](./Léxicos#streaming)</a>|  
--|-
-**Descrição**| Alterar a língua da dublagem do [conteúdo](./Léxicos#conteudo) que está sendo assistido.
-**Ator(es)**| [Usuario](./Léxicos#usuario), Netflix.
-**Pré-condições**| Acesso à internet, acesso ao [Netflix](./Léxicos#netflix), estar logado e possuir um [Perfil](./Léxicos#perfil) na [Conta](./Léxicos#conta), estar assistindo a algum [Conteúdo](./Léxicos#conteudo).
-**Pós-condições**| [Usuario](./Léxicos#usuario) ouve a dublagem com a língua selecionada.
-**Fluxo Principal**| <b>[FP001]Este fluxo se inicia quando o usuário deseja alterar a dublagem do [Streaming](./Léxicos#streaming):</b> <br />1. [Usuario](./Léxicos#usuario) acessa o [Netflix](./Léxicos#netflix).<br/>2. Usuário seleciona um [Título](./Léxicos#titulo).<br/>3. [Usuario](./Léxicos#usuario) clica em alterar linguagem. **[FE001]**<b>[FA01]</b><br/>4. O [streaming](./Léxicos#streaming) começa a ter aúdio com a linguagem escolhida.
-**Fluxo Alternativo**| <b>[FA01]</b> <br/> Caso a linguagem a ser escolhida já esteja selecionada.
-**Fluxo de Exceção**| **[FE001]**<br />Não existir a dublagem desejada para o [conteúdo](./Léxicos#titulo) desejado.
----
+### 1.1 <a name="1_1">Finalidade</a>
+ <p align = "justify">Este documento possui como finalidade apresentar as especificações dos casos de uso (UC) e diagramas referentes ao Netflix. </p>
 
-**Título**| <a name='leg'>Alterar legenda do [Streaming](./Léxicos#streaming)</a>|  
--|-
-**Descrição**| Alterar a língua da legenda do [conteúdo](./Léxicos#conteudo) que está sendo assistido.
-**Ator(es)**| [Usuario](./Léxicos#usuario),[Netflix](./Léxicos#netflix).
-**Pré-condições**| Acesso à internet, acesso ao [Netflix](./Léxicos#netflix), estar logado e possuir um [Perfil](./Léxicos#perfil) na [Conta](./Léxicos#conta), estar assistindo a algum [Conteúdo](./Léxicos#conteudo).
-**Pós-condições**| [Usuario](./Léxicos#usuario) verá a legenda com a língua selecionada.
-**Fluxo Principal**| <b>[FP001]Este fluxo se inicia quando o usuário deseja alterar a legenda do [Streaming](./Léxicos#streaming):</b> <br />1. [Usuario](./Léxicos#usuario) acessa o Netflix.<br/>2. [Usuario](./Léxicos#usuario) seleciona um [Título](./Léxicos#titulo).<br/>3. [Usuario](./Léxicos#usuario) clica em alterar linguagem da legenda. **[FE001]**<b>[FA01]</b><br/>4. O [streaming](./Léxicos#streaming) começa a ter legenda com a linguagem escolhida.
-**Fluxo Alternativo**| <b>[FA01]</b> <br/> Caso a linguagem a ser escolhida já esteja selecionada.
-**Fluxo de Exceção**| **[FE001]**<br />Não existir a legenda desejada para o [conteúdo](./Léxicos#titulo) desejado
----
+### 1.2 <a name="1_2">Escopo</a>
+ <p align = "justify"> Este documento mostra os diagramas e especificações de caso de uso do Netflix, apresentando de maneira detalhada a descrição do caso de uso, os atores, as pré-condições, pós-condições e o fluxo principal, alternativo e de exceção dos casos de uso. </p>
 
-**Título**| <a name='assinatura'>Alterar [pacote](./Léxicos#pacotes) da [Assinatura](./Léxicos#assinatura)</a>|  
--|-
-**Descrição**| Alterar o [pacote](./Léxicos#pacote) da [assinatura](./Léxicos#assinatura) do [usuário](./Léxicos#usuario).
-**Ator(es)**| [Usuario](./Léxicos#usuario), [Netflix](./Léxicos#netflix).
-**Pré-condições**| Acesso à internet, acesso ao [Netflix](./Léxicos#netflix), estar [logado](./Léxicos#login) e possuir um [Perfil](./Léxicos#perfil) na [Conta](./Léxicos#conta).
-**Pós-condições**| [Usuario](./Léxicos#usuario) terá novos privilégios na plataforma ou perderá alguns privilégios.
-**Fluxo Principal**| <b>[FP001]Este fluxo se inicia quando o usuário deseja alterar o [pacote](./Léxicos#pacotes) da [Assinatura](./Léxicos#assinatura):</b> <br />1. [Usuario](./Léxicos#usuario) acessa o [Netflix](./Léxicos#netflix).<br/>2. [Usuario](./Léxicos#usuario) entra nas configurações da [Conta](./Léxicos#conta).<br/>3. O [Usuario](./Léxicos#usuario) seleciona um novo [pacote](./Léxicos#pacote). **[FE001]**<br/>4. O [Usuario](./Léxicos#usuario) confirma o novo [pacote](./Léxicos#pacote).
-**Fluxo de Exceção**| **[FE001]**<br />[Pacote](./Léxicos#pacote) pode estar associado a alguma promoção restrita a uma certa condição, por exemplo, promoção disponível apenas para novos [usuários](./Léxicos#usuario).
----
+
+### 1.3 <a name="1_3">Objetivo</a>
+<p align = "justify">Almeja-se aplicar uma modelagem de requisitos para identificar casos de uso que caracterizam a aplicação analisada. </p>
+
+
+
+## 2. <a name="2">Metodologia</a>
+<p align = "justify">Os cenários elicitados anteriormente foram separados em categorias referentes à aplicação, e dentro dessas categorias elicitou-se casos de uso e foi feito um diagrama para cada categoria. </p>
+
+## 3. <a name="3">Casos de Uso</a>
+* Gerenciar conta
+* Gerenciar perfil
+* Pagamento
+* Downloads
+* Reprodução de Vídeo
+* Títulos
+
+## 4. <a name="4">Conclusão</a>
+<p align = "justify">Após efetuar a identificação, diagramação e especificação dos casos de uso, pode-se concluir que esses são fatores de grande importância na modelagem de requisitos, ajudando no entendimento do sistema como um todo.</p>
+
+
+
+
