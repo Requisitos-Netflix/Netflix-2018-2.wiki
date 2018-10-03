@@ -148,7 +148,7 @@
 **Fluxo Alternativo**| **[FA01]Este fluxo se inicia quando o [usuário](./Léxicos#usuario) deseja acessar o [historico de reprodução](./Léxicos#Historico_de_reproducao):** <br>No segundo passo do FP01, o [usuário](./Léxicos#usuario) pode escolher ou  [perfil](./Léxicos#perfil) decide criar um novo [perfil](./Léxicos#perfil) <br> **[FA02]Este fluxo se inicia quando o [usuário](./Léxicos#usuario) deseja acessar o [historico de reprodução](./Léxicos#Historico_de_reproducao):** <br>No terceiro passo do FP01, o [usuário](./Léxicos#usuario) decide alterar outra configuração.
 **Fluxo de Exceção**| **[FE01] [Usuário](./Léxicos#usuario) Não consegue fazer [login](./Léxicos#login) na [netflix](./Léxicos#netflix) por conta de falta de conexão**<br>No passo 1 do FP01 o [usuário](./Léxicos#usuario) pode não conseguir conexão para completar o [login](./Léxicos#login).
 ---
-### <a name= "UC22" -'UC22'>UC22 - Mudar Senha </a>
+### <a name= "UC22" -'UC22'>UC22 - Mudar Senha</a>
 |||
 |--|--|
 |**Descrição**| Esta funcionalidade é responsável pela alteração da senha do [usuário](./Léxicos#usuario) na aplicação|
@@ -158,6 +158,7 @@
 |**Fluxo principal**|  Este fluxo se inicia quando o [usuário](./Léxicos#usuario) deseja alterar sua senha :<br>[Usuário](./Léxicos#usuario) deve entrar nas configurações da conta. <br>[Usuário](./Léxicos#usuario) deve clicar em alterar senha<br>[Usuário](./Léxicos#usuario) deve informar a senha atual **[FE01]** <br>[Usuário](./Léxicos#usuario) deve informar a nova senha <br>[Usuário](./Léxicos#usuario) deve confirmar a nova senha **[FE02]** <br>Senha é alterada|
 |**Fluxo de exceção**|**[FE01] Verificação da senha atual **<br>No passo 3 do fluxo principal a aplicação verificará se a senha atual informada é válida, caso não seja, um alerta informando que a senha atual é inválida será mostrado.<br>**[FE02] Verificação de confirmação da nova senha **<br>No passo 5 do fluxo principal a aplicação verificará se a nova senha inserida no passo 4 é igual a confirmação de nova senha, caso não seja, um alerta informando que as senhas precisam ser iguais em ambos os campos será mostrado.|
 ---
+
 **Título**| <a name="UC023">UC023 - Inicio de [controle parental](./Léxicos#controle_dos_pais)</a>|
 -|-
 **Descrição**| Este caso de uso descreve o processo para restringir, contéudos de determinada [faixa etária](./Léxicos#faixa_etaria) ou um contéudo em especifico, que so permite o acesso a eles apenas tendo um [pin](./Léxicos#pin) para liberação.
