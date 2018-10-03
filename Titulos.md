@@ -14,10 +14,10 @@
 ### <a name="UC01">UC01 - Buscar [Títulos](./Léxicos#titulo) por [Gênero](./Léxicos#generos) </a>
 | | |  
 -|-
-**Descrição**| Descrever o processo realizado por um [usuário](./Léxicos#usuario) do [Netflix](./Léxicos#netflix) para buscar [títulos](./Léxicos#titulo) de um [gênero](./Léxicos#generos) específico no catalogo.
+**Descrição**| Descrever o processo realizado por um [usuário](./Léxicos#usuario) do [Netflix](./Léxicos#netflix) para buscar [títulos](./Léxicos#titulo) de um [gênero](./Léxicos#generos) específico no [catalogo](./Léxicos#catalogo).
 **Ator(es)**| [Usuário](./Léxicos#usuario).
 **Pré-condições**| Acesso à internet, acesso ao Netflix, estar logado, possuir um [perfil](./Léxicos#perfil) na [conta](./Léxicos#conta).
-**Pós-condições**| [Usuario](./Léxicos#usuario) acessando a seção de [títulos](./Léxicos#titulo) do gênero escolhido.
+**Pós-condições**| [Usuário](./Léxicos#usuario) acessando a seção de [títulos](./Léxicos#titulo) do gênero escolhido.
 **Fluxo Principal**| **[FP01]Este fluxo se inicia quando o [usuário](./Léxicos#usuario) deseja visualizar os [títulos](./Léxicos#titulo) de um [gênero](./Léxicos#generos) específico do [catálogo](./Léxicos#catalogo) da [Netflix](./Léxicos#netflix):** <br>1. [Usuário](./Léxicos#usuario) acessa a [Netflix](./Léxicos#netflix);<br>2. [Usuário](./Léxicos#usuario) escolhe o seu [perfil](./Léxicos#perfil) na [conta](./Léxicos#conta) da [Netflix](./Léxicos#netflix);<br>3. [Usuário](./Léxicos#usuario) clica na lupa no canto superior esquerdo e escreve o nome do [gênero](./Léxicos#generos) a ser pesquisado;<b>[FA01]</b><br>4. [Títulos](./Léxicos#titulo) do [gênero](./Léxicos#generos) pesquisado encontrados são exibidos na tela.   
 **Fluxo Alternativo**|**[FA01]**<br>O [usuário](./Léxicos#usuario) também pode ir até o [gênero](./Léxicos#generos) de sua preferência mostrado na página inicial do [catálogo](./Léxicos#catalogo) e passar o mouse em cima do nome da categoria e clicar em <i>"Ver Tudo"</i> <b>[FE01]</b>
 **Fluxo de Exceção**| **[FE01]**<br>A opção <i>"Ver Tudo"</i> só é encontrada na [plataforma web](./Léxicos#web)
