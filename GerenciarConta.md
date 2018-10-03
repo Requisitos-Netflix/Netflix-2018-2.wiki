@@ -1,3 +1,4 @@
+![imagem](https://i.imgur.com/Fl5H75I.png)
 
 **Título**| <a name='cancelar'>Cancelar [conta](./Léxicos#conta)</a>|
 -|-
