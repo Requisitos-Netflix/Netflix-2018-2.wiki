@@ -32,12 +32,12 @@
 <p align = "justify">Os cenários elicitados anteriormente foram separados em categorias referentes à aplicação, e dentro dessas categorias elicitou-se casos de uso e foi feito um diagrama para cada categoria. </p>
 
 ## 3. <a name="3">Casos de Uso</a>
-* Gerenciar conta
-* Gerenciar perfil
-* Pagamento
-* Downloads
-* Reprodução de Vídeo
-* Títulos
+* [Gerenciar conta](./GerenciarConta)
+* [Gerenciar perfil](./GerenciarPerfil)
+* [Pagamento](./Pagamento)
+* [Downloads](./Downloads)
+* [Reprodução de Vídeo](./ReproducaoVideo)
+* [Títulos](./Titulos)
 
 ## 4. <a name="4">Conclusão</a>
 <p align = "justify">Após efetuar a identificação, diagramação e especificação dos casos de uso, pode-se concluir que esses são fatores de grande importância na modelagem de requisitos, ajudando no entendimento do sistema como um todo.</p>
