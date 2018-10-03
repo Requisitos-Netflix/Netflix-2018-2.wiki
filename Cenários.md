@@ -46,6 +46,7 @@
 |19/09/2018| 4.1 | Refatorando exceções | Guilherme Aguiar|
 |23/09/2018| 4.2 | refatorando links e adicionando cenario | Ezequiel de oliveira |
 |02/10/2018| 4.3 | adicionando cenarios: Ver notificações, Sair da Netflix | Guilherme Antonio |
+|02/10/2018| 4.4 | Adicionando cenário de Acessar o Centro de Ajuda | Gabriela Guedes |
 
 # Sumário
 ----------------
@@ -90,7 +91,7 @@
 - C035 - [Indústria cinematográfica](#industriacinema)
 - C036 - [Ver Notificações (Mobile)](#notificacoes)
 - C037 - [Sair da Netflix](#sair)
-
+- C038 - [Acessar o Centro de Ajuda](#centro_de_ajuda)
 
 ## 1. <a name="1"> Introdução</a>
 
@@ -503,4 +504,14 @@
 **Pré-condições**| Dispositivo Conectado na Internet e aberto em uma [conta Netflix](https://github.com/Requisitos-Netflix/Netflix-2018-2/wiki/L%C3%A9xicos#conta)
 **Pós-condições**| [Usuario](https://github.com/Requisitos-Netflix/Netflix-2018-2/wiki/L%C3%A9xicos#usuario) terá deslogado do [Netflix](https://github.com/Requisitos-Netflix/Netflix-2018-2/wiki/L%C3%A9xicos#netflix) no navegador atual
 **Episódios**| [Usuario](https://github.com/Requisitos-Netflix/Netflix-2018-2/wiki/L%C3%A9xicos#usuario) Vai para pagina inicial<br>[Usuario](https://github.com/Requisitos-Netflix/Netflix-2018-2/wiki/L%C3%A9xicos#usuario) Coloca o mouse sobre o ícone do seu [Perfil](https://github.com/Requisitos-Netflix/Netflix-2018-2/wiki/L%C3%A9xicos#perfil)<br/>Aparecerá algumas opções logo abaixo<br> [Usuário](https://github.com/Requisitos-Netflix/Netflix-2018-2/wiki/L%C3%A9xicos#usuario) Seleciona a Opção "Sair da Netflix" dentro da aba "Mais"<br/>Aparecerá na tela "Sessão Encerrada"<br>[Usuário](https://github.com/Requisitos-Netflix/Netflix-2018-2/wiki/L%C3%A9xicos#usuario) espera 30 segundos para sair ou aperta em "continuar"<br>[Usuário](https://github.com/Requisitos-Netflix/Netflix-2018-2/wiki/L%C3%A9xicos#usuario) é deslogado
+---
+
+**Título**| <a name='centro_de_ajuda'>Acessar o Centro de Ajuda</a> |  
+-|-
+**Objetivo**| Acessar o Centro de Ajuda da [Netflix](./Léxicos#netflix)
+**Ator(es)**| [Usuário.](./Léxicos#usuario)
+**Recursos**| Dispositivo que possibilite a utilização da plataforma [web](./Léxicos#web) ou [mobile](./Léxicos#mobile)
+**Pré-condições**| Dispositivo conectado na internet e aberto em uma [conta Netflix](./Léxicos#conta)
+**Pós-condições**| [Usuário](./Léxicos#usuario) terá acessado o Centro de Ajuda da [Netflix](./Léxicos#netflix)
+**Episódios**| [Usuário](./Léxicos#usuario) acessa a [Netflix](./Léxicos#netflix) <br> [Usuário](./Léxicos#usuario) acessa o seu [perfil](./Léxicos#perfil) <br> [Usuário](./Léxicos#usuario) passa o mouse sobre o ícone do seu [perfil](./Léxicos#perfil)<br/> [Usuário](./Léxicos#usuario) seleciona a opção "Centro de Ajuda" <br/> O [usuário](./Léxicos#usuario) será redirecionado para a página do Centro de Ajuda
 ---
