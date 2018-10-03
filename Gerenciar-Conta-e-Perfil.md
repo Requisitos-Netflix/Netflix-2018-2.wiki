@@ -58,7 +58,7 @@
 |--|--|
 **Descrição**| Processo realizado por um [usuario](./Léxicos#usuario) do [Netflix](./Léxicos#netflix), que quer criar um [Perfil](./Léxicos#perfil).
 **Ator(es)**| [Usuario](./Léxicos#usuario)
-**Pré-condições**| Acesso à internet, acesso ao [Netflix](./Léxicos#netflix), estar [logado](./Léxicos#login) no [Netflix](./Léxicos#netflix) e haver no máximo 5 [Perfis](./Léxicos#perfil) já cadastrados na [Conta](./Léxicos#conta).
+**Pré-condições**| Acesso à internet, acesso ao [Netflix](./Léxicos#netflix), estar [logado](./Léxicos#login) no [Netflix](./Léxicos#netflix).
 **Pós-condições**| [Usuario](./Léxicos#usuario) com [Perfil](./Léxicos#perfil) criado com êxito.
 **Fluxo Principal**|**[FP01] Este fluxo se inicia quando o [usuário](./Léxicos#usuario) deseja criar novo [perfil](./Léxicos#perfil).**<br/>**1.**  [Usuario](./Léxicos#usuario) acessa o [Netflix](./Léxicos#netflix).**[FE01]**<br/>**2.** [Usuario](./Léxicos#usuario) clica em "Gerenciar [Perfis](./Léxicos#perfil)".<br/>**3.** [Usuario](./Léxicos#usuario) Usuário clica em criar novo perfil. **[FE02]**<br/>**4.** [Usuario](./Léxicos#usuario) insere o nome do [perfil](./Léxicos#perfil) e clica em continuar. **[FE01]**
 **Fluxo Alternativo** |**[FA01] [Usuario](./Léxicos#usuario) acessa a página de criar perfis a partir da barra de navegação**<br/>No passo 2 do fluxo principal o [usuario](./Léxicos#usuario),ao invez de acessar a página de [perfis](#perfil) logo quando entra no [netflix](./Léxicos#netflix), acessa essa página a partir da barra de navegação e retorna ao fluxo principal no passo 3.
