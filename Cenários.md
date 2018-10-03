@@ -47,6 +47,7 @@
 |23/09/2018| 4.2 | refatorando links e adicionando cenario | Ezequiel de oliveira |
 |02/10/2018| 4.3 | adicionando cenarios: Ver notificações, Sair da Netflix | Guilherme Antonio |
 |02/10/2018| 4.4 | Adicionando cenário de Acessar o Centro de Ajuda | Gabriela Guedes |
+|02/10/2018| 4.5 | Adicionando cenário fazer pagamento por cartão de crédito, débito e conta bancária | Gabriel Carvalho|
 
 # Sumário
 ----------------
