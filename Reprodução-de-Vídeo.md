@@ -1,5 +1,5 @@
 ## Especificação de casos de uso
-![imagem](https://i.imgur.com/HUmhK6l.png)
+![imagem](https://i.imgur.com/3AbnHsn.png)
 #### Sumário
 - [UC007 - Assistir Vídeo Por *Streaming*](#UC007)
 - [UC012 - Alterar legenda do *Streaming*](#UC012)
