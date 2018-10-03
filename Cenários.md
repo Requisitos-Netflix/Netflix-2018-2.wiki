@@ -48,6 +48,7 @@
 |02/10/2018| 4.3 | adicionando cenarios: Ver notificações, Sair da Netflix | Guilherme Antonio |
 |02/10/2018| 4.4 | Adicionando cenário de Acessar o Centro de Ajuda | Gabriela Guedes |
 |03/10/2018| 4.5 | Adicionando cenários de fazer pagamento por cartão de crédito, débito e conta bancária | Gabriel Carvalho|
+|03/10/2018| 4.6 | Adicionando cenário de fazer pagamento por cartão pré-pago | Gabriel Carvalho|
 
 # Sumário
 ----------------
@@ -97,6 +98,7 @@
 - C040 - [Fazer pagamento com cartão de crédito](#pagamento_cartao_credito)
 - C041 - [Fazer pagamento com cartão de débito](#pagamento_cartao_debito)
 - C042 - [Fazer pagamento por débito em conta](#pagamento_conta)
+- C043 - [Fazer pagamento por cartão pré-pago](#pagamento_pre-pago)
 
 ## 1. <a name="1"> Introdução</a>
 
@@ -528,7 +530,7 @@
 **Recursos**| Dispositivo que possibilite a utilização da plataforma [web](./Léxicos#web) ou [mobile](./Léxicos#mobile)
 **Pré-condições**| Dispositivo conectado na internet e aberto em uma [conta Netflix](./Léxicos#conta)
 **Pós-condições**| [Usuário](./Léxicos#usuario) efetua o pagamento.
-**Episódios**| [Usuário](./Léxicos#usuario) cria uma [conta](./Léxicos#conta) no [Netflix](./Léxicos#netflix) <br> [Usuário](./Léxicos#usuario) acessa o plano<br> [Usuário](./Léxicos#usuario) seleciona a opção de pagamento<br/> [Usuário](./Léxicos#usuario) insere os dados de pagamento <br/> [Usuário](./Léxicos#usuario) clica em "Iniciar assinatura" <br/> 
+**Episódios**| [Usuário](./Léxicos#usuario) cria uma [conta](./Léxicos#conta) no [Netflix](./Léxicos#netflix) <br> [Usuário](./Léxicos#usuario) escolhe o plano<br> [Usuário](./Léxicos#usuario) seleciona a opção de pagamento<br/> [Usuário](./Léxicos#usuario) insere os dados de pagamento <br/> [Usuário](./Léxicos#usuario) clica em "Iniciar assinatura" <br/> 
 ---
 
 **Título**| <a name='pagamento_cartao_credito'>Fazer pagamento com cartão de crédito </a> |  
@@ -538,7 +540,7 @@
 **Recursos**| Dispositivo que possibilite a utilização da plataforma [web](./Léxicos#web) ou [mobile](./Léxicos#mobile)
 **Pré-condições**| Dispositivo conectado na internet e aberto em uma [conta Netflix](./Léxicos#conta)
 **Pós-condições**| [Usuário](./Léxicos#usuario) efetua o pagamento.
-**Episódios**| [Usuário](./Léxicos#usuario) cria uma [conta](./Léxicos#conta) no [Netflix](./Léxicos#netflix) <br> [Usuário](./Léxicos#usuario) acessa o plano<br> [Usuário](./Léxicos#usuario) seleciona a opção de pagamento com cartão de crédito<br/> [Usuário](./Léxicos#usuario) insere os dados do seu cartão de crédito <br/> [Usuário](./Léxicos#usuario) clica em "Iniciar assinatura" <br/> 
+**Episódios**| [Usuário](./Léxicos#usuario) cria uma [conta](./Léxicos#conta) no [Netflix](./Léxicos#netflix) <br> [Usuário](./Léxicos#usuario) escolhe o plano<br> [Usuário](./Léxicos#usuario) seleciona a opção de pagamento com cartão de crédito<br/> [Usuário](./Léxicos#usuario) insere os dados do seu cartão de crédito <br/> [Usuário](./Léxicos#usuario) clica em "Iniciar assinatura" <br/> 
 ---
 
 **Título**| <a name='pagamento_cartao_debito'>Fazer pagamento com cartão de débito </a> |  
@@ -548,7 +550,7 @@
 **Recursos**| Dispositivo que possibilite a utilização da plataforma [web](./Léxicos#web) ou [mobile](./Léxicos#mobile)
 **Pré-condições**| Dispositivo conectado na internet e aberto em uma [conta Netflix](./Léxicos#conta)
 **Pós-condições**| [Usuário](./Léxicos#usuario) efetua o pagamento.
-**Episódios**| [Usuário](./Léxicos#usuario) cria uma [conta](./Léxicos#conta) no [Netflix](./Léxicos#netflix) <br> [Usuário](./Léxicos#usuario) acessa o plano<br> [Usuário](./Léxicos#usuario) seleciona a opção de pagamento com cartão de débito<br/> [Usuário](./Léxicos#usuario) insere os dados do seu cartão de débito <br/> [Usuário](./Léxicos#usuario) clica em "Iniciar assinatura" <br/> 
+**Episódios**| [Usuário](./Léxicos#usuario) cria uma [conta](./Léxicos#conta) no [Netflix](./Léxicos#netflix) <br> [Usuário](./Léxicos#usuario) escolhe o plano<br> [Usuário](./Léxicos#usuario) seleciona a opção de pagamento com cartão de débito<br/> [Usuário](./Léxicos#usuario) insere os dados do seu cartão de débito <br/> [Usuário](./Léxicos#usuario) clica em "Iniciar assinatura" <br/> 
 ---
 
 **Título**| <a name='pagamento_conta'>Fazer pagamento por débito em conta </a> |  
@@ -558,5 +560,15 @@
 **Recursos**| Dispositivo que possibilite a utilização da plataforma [web](./Léxicos#web) ou [mobile](./Léxicos#mobile)
 **Pré-condições**| Dispositivo conectado na internet e aberto em uma [conta Netflix](./Léxicos#conta)
 **Pós-condições**| [Usuário](./Léxicos#usuario) efetua o pagamento por débito em conta.
-**Episódios**| [Usuário](./Léxicos#usuario) cria uma [conta](./Léxicos#conta) no [Netflix](./Léxicos#netflix) <br> [Usuário](./Léxicos#usuario) acessa o plano<br> [Usuário](./Léxicos#usuario) seleciona a opção de pagamento com conta bancária<br/> [Usuário](./Léxicos#usuario) insere os dados da sua conta bancária <br/> [Usuário](./Léxicos#usuario) clica em "Iniciar assinatura" <br/> 
+**Episódios**| [Usuário](./Léxicos#usuario) cria uma [conta](./Léxicos#conta) no [Netflix](./Léxicos#netflix) <br> [Usuário](./Léxicos#usuario) escolhe o plano<br> [Usuário](./Léxicos#usuario) seleciona a opção de pagamento com conta bancária<br/> [Usuário](./Léxicos#usuario) insere os dados da sua conta bancária <br/> [Usuário](./Léxicos#usuario) clica em "Iniciar assinatura" <br/> 
+---
+
+**Título**| <a name='pagamento_pre-pago'>Fazer pagamento por Cartão Pré-pago Netflix</a> |  
+-|-
+**Objetivo**| Descreve o processo de um usuário que deseja fazer o pagamento do seu plano do [Netflix](./Léxicos#netflix) por cartão pré-pago.
+**Ator(es)**| [Usuário](./Léxicos#usuario), [Netflix.](./Léxicos#netflix)
+**Recursos**| Dispositivo que possibilite a utilização da plataforma [web](./Léxicos#web) ou [mobile](./Léxicos#mobile)<br/>Um cartão pré-pago [Netflix.](./Léxicos#netflix)
+**Pré-condições**| Dispositivo conectado na internet e aberto em uma [conta Netflix](./Léxicos#conta)
+**Pós-condições**| [Usuário](./Léxicos#usuario) efetua o pagamento por cartão pré-pago.
+**Episódios**| [Usuário](./Léxicos#usuario) cria uma [conta](./Léxicos#conta) no [Netflix](./Léxicos#netflix) <br> [Usuário](./Léxicos#usuario) escolhe o plano<br> [Usuário](./Léxicos#usuario) seleciona a opção de pagamento com cartão pré-pago<br/> [Usuário](./Léxicos#usuario) insere o código do cartão pré-pago<br/> [Usuário](./Léxicos#usuario) clica em "Iniciar assinatura" <br/> 
 ---
