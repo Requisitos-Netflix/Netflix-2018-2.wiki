@@ -12,6 +12,7 @@
 - UC06 - [Cancelar Conta](#cancelar)
 - UC07 - [Excluir perfil](#excluirp)
 - UC08 - [Acessar seção kids](#UC08)
+- UC09 - [Sair da Netflix](#UC09)
 
 ---
 <br/>
@@ -125,3 +126,12 @@
 **Fluxo de Exceção**| **[FE01] [Usuário](./Léxicos#usuario) Não consegue fazer [login](./Léxicos#login) na [netflix](./Léxicos#netflix) por conta de falta de conexão**<br>No passo 1 do FP01 o [usuário](./Léxicos#usuario) pode não conseguir conexão para completar o [login](./Léxicos#login).
 ---
 
+**Título**| <a name="UC09">UC09 - Sair da [Netflix](./Léxicos#netflix)</a>|
+-|-
+**Descrição**| Este caso de uso descreve o processo realizado por um [usuário](./Léxicos#usuario) do [Netflix](./Léxicos#netflix) que deseja deslogar da [Netflix](./Léxicos#netflix) no navegador atual.
+**Ator(es)**| [Usuario](./Léxicos#usuario), [Netflix](./Léxicos#netflix).
+**Pré-condições**|Dispositivo Conectado na Internet e aberto em uma [conta Netflix](./Léxicos#conta).
+**Pós-condições**|  [Usuario](./Léxicos#usuario) terá deslogado do [Netflix](./Léxicos#netflix) no navegador atual.
+**Fluxo Principal**|**[FP01]Este fluxo se inicia quando o [usuário](./Léxicos#usuario) deseja sair da Netflix:** <br> [Usuario](./Léxicos#usuario) Vai para pagina inicial<br>[Usuario](./Léxicos#usuario) Coloca o mouse sobre o ícone do seu [Perfil](./Léxicos#perfil)<br/>Aparecerá algumas opções logo abaixo<br> [Usuário](./Léxicos#usuario) Seleciona a Opção "Sair da Netflix" dentro da aba "Mais" [FE01]<br/>Aparecerá na tela "Sessão Encerrada"<br>[Usuário](./Léxicos#usuario) espera 30 segundos para sair ou aperta em "continuar"<br>[Usuário](./Léxicos#usuario) é deslogado
+**Fluxo de Exceção**| [FE01] <br> [Usuário](./Léxicos#usuario) Não consegue sair da [netflix](./Léxicos#netflix) por conta de falta de conexão.
+---
