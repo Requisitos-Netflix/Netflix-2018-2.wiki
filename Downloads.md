@@ -4,7 +4,7 @@
 - [UC015 - Excluir *download* do vídeo](#UC015)
 
 
-![](https://i.imgur.com/NxLHR33.png)
+![](https://i.imgur.com/rN5anEQ.png)
 
 ### <a name="UC08">UC08 - [Fazer *download*](./Léxicos#download) do vídeo </a>
 | | |  
