@@ -107,7 +107,7 @@
 **Fluxo de Exceção**| **[FE001]**<br />[Usuário](./Léxicos#usuario) não ter acesso à internet, o sistema dirá que não pode completar a solicitação.<br/>**[FE002]**<br/>[Usuário](./Léxicos#usuario) ter esquecido a senha da [Conta](./Léxicos#conta).
 ---
 
-### **UC07 - <a name='excluirp'>Excluir Perfil</a>**
+### **UC14 - <a name='UC14'>Excluir Perfil</a>**
 |||
 |--|--|
 |**Descrição**| Esta funcionalidade é responsável pela exclusão de um [perfil](./Léxicos#perfil) na aplicação|
@@ -140,7 +140,7 @@
 
 **Título**| <a name="UC021">UC021 - [Historico de reprodução](./Léxicos#Historico_de_reproducao) do [perfil](./Léxicos#perfil)</a>|
 -|-
-**Descrição**| Este caso de uso descreve o processo para visualização do [historico de reprodução](./Léxicos#Historico_de_reproducao) de um determinado [perfil](./Léxicos#perfil). 
+**Descrição**| Este caso de uso descreve o processo para visualização do [historico de reprodução](./Léxicos#Historico_de_reproducao) de um determinado [perfil](./Léxicos#perfil).
 **Ator(es)**| [Usuario](./Léxicos#usuario), [Netflix](./Léxicos#netflix).
 **Pré-condições**| Acesso à internet, acesso ao [Netflix](./Léxicos#netflix),estar [logado](./Léxicos#login).
 **Pós-condições**| [Usuário](./Léxicos#usuario) estará em um seção onde será possivel visualizar o [historico de reprodução](./Léxicos#Historico_de_reproducao) do [perfil](./Léxicos#perfil).
@@ -148,13 +148,22 @@
 **Fluxo Alternativo**| **[FA01]Este fluxo se inicia quando o [usuário](./Léxicos#usuario) deseja acessar o [historico de reprodução](./Léxicos#Historico_de_reproducao):** <br>No segundo passo do FP01, o [usuário](./Léxicos#usuario) pode escolher ou  [perfil](./Léxicos#perfil) decide criar um novo [perfil](./Léxicos#perfil) <br> **[FA02]Este fluxo se inicia quando o [usuário](./Léxicos#usuario) deseja acessar o [historico de reprodução](./Léxicos#Historico_de_reproducao):** <br>No terceiro passo do FP01, o [usuário](./Léxicos#usuario) decide alterar outra configuração.
 **Fluxo de Exceção**| **[FE01] [Usuário](./Léxicos#usuario) Não consegue fazer [login](./Léxicos#login) na [netflix](./Léxicos#netflix) por conta de falta de conexão**<br>No passo 1 do FP01 o [usuário](./Léxicos#usuario) pode não conseguir conexão para completar o [login](./Léxicos#login).
 ---
-
+### <a name= "UC22" -'UC22'>UC22 - Mudar Senha </a>
+|||
+|--|--|
+|**Descrição**| Esta funcionalidade é responsável pela alteração da senha do [usuário](./Léxicos#usuario) na aplicação|
+|**Ator(es)**|[Usuário](./Léxicos#usuario)|
+|**Pré-condições**|[Usuário](./Léxicos#usuario) deve estar logado na aplicação <br> [Usuário](./Léxicos#usuario) deve estar conectado à internet <br>|
+|**Pós-condições**|Senha é alterada|
+|**Fluxo principal**|  Este fluxo se inicia quando o [usuário](./Léxicos#usuario) deseja alterar sua senha :<br>[Usuário](./Léxicos#usuario) deve entrar nas configurações da conta. <br>[Usuário](./Léxicos#usuario) deve clicar em alterar senha<br>[Usuário](./Léxicos#usuario) deve informar a senha atual **[FE01]** <br>[Usuário](./Léxicos#usuario) deve informar a nova senha <br>[Usuário](./Léxicos#usuario) deve confirmar a nova senha **[FE02]** <br>Senha é alterada|
+|**Fluxo de exceção**|**[FE01] Verificação da senha atual **<br>No passo 3 do fluxo principal a aplicação verificará se a senha atual informada é válida, caso não seja, um alerta informando que a senha atual é inválida será mostrado.<br>**[FE02] Verificação de confirmação da nova senha **<br>No passo 5 do fluxo principal a aplicação verificará se a nova senha inserida no passo 4 é igual a confirmação de nova senha, caso não seja, um alerta informando que as senhas precisam ser iguais em ambos os campos será mostrado.|
+---
 **Título**| <a name="UC023">UC023 - Inicio de [controle parental](./Léxicos#controle_dos_pais)</a>|
 -|-
-**Descrição**| Este caso de uso descreve o processo para restringir, contéudos de determinada [faixa etária](./Léxicos#faixa_etaria) ou um contéudo em especifico, que so permite o acesso a eles apenas tendo um [pin](./Léxicos#pin) para liberação. 
+**Descrição**| Este caso de uso descreve o processo para restringir, contéudos de determinada [faixa etária](./Léxicos#faixa_etaria) ou um contéudo em especifico, que so permite o acesso a eles apenas tendo um [pin](./Léxicos#pin) para liberação.
 **Ator(es)**| [Usuario](./Léxicos#usuario), [Netflix](./Léxicos#netflix).
 **Pré-condições**| Acesso à internet, acesso ao [Netflix](./Léxicos#netflix),estar [logado](./Léxicos#login).
-**Pós-condições**| [Usuário](./Léxicos#usuario) terá restringido o acesso a determinados contéudos. 
+**Pós-condições**| [Usuário](./Léxicos#usuario) terá restringido o acesso a determinados contéudos.
 **Fluxo Principal**| **[FP01]Este fluxo se inicia quando o [usuário](./Léxicos#usuario) deseja restringir acesso a determinados contéudos:** <br> **[FE01]** 1. [Usuário](./Léxicos#usuario) entra com e-mail e senha na aplicação;<br> **[FA01]** 2. [Usuário](./Léxicos#usuario) escolhe o [perfil](./Léxicos#perfil) de [usuário](./Léxicos#usuario) da [conta](./Léxicos#conta); <br> **[FA02]** 3 . [Usuário](./Léxicos#usuario) entra na sessão [controle dos pais](./Léxicos#controle_dos_pais). <br> 4. o [Usuario](./Léxicos#usuario) digita sua senha <br> 5. o [Usuario](./Léxicos#usuario) defini um código [PIN](./Léxicos#pin).<br/> 6 . o [Usuario](./Léxicos#usuario) seleciona uma [faixa etária de contéudo a ser restringido](./Léxicos#faixa_etaria) ou na barra de busca digita um [contéudo](./Léxicos#conteudo) em especifico.
 **Fluxo Alternativo**| **[FA01]Este fluxo se inicia quando o [usuário](./Léxicos#usuario) deseja restringir o acesso em sua conta:** <br>No segundo passo do FP01, o [usuário](./Léxicos#usuario) decide criar um novo [perfil](./Léxicos#perfil) <br> **[FA02]Este fluxo se inicia quando o [usuário](./Léxicos#usuario) deseja acessar a seção [controle dos pais](./Léxicos#controle_dos_pais):** <br>No terceiro passo do FP01, o [usuário](./Léxicos#usuario) decide alterar outra configuração.
 **Fluxo de Exceção**| **[FE01] [Usuário](./Léxicos#usuario) Não consegue fazer [login](./Léxicos#login) na [netflix](./Léxicos#netflix) por conta de falta de conexão**<br>No passo 1 do FP01 o [usuário](./Léxicos#usuario) pode não conseguir conexão para completar o [login](./Léxicos#login). <br /> **[FE02] [Usuário](./Léxicos#usuario) já possui [pin](./Léxicos#pin) porém esqueceu**<br>No passo 5 do FP01 o [usuário](./Léxicos#usuario) ter esquecido o seu [pin](./Léxicos#pin) e será necessário redefinir.

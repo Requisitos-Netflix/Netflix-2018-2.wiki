@@ -16,8 +16,12 @@
 |03/10/2018|   1.2    |  Adição do UC de pagamento por débito em conta | Gabriel Carvalho |
 |03/10/2018|   1.3    |  Adição do UC de pagamento por cartão pré-pago | Gabriel Carvalho |
 |03/10/2018|   1.4    |  Adição do UC de Sair da Netflix | Guilherme Antonio |
-|03/10/2018|   1.4    |  Adição do UC de assistir por Chrome Cast | Guilherme Antonio |
-|03/10/2018|   1.4    |  Adição do UC geral de assistir video por Streaming  | Guilherme Antonio |
+|03/10/2018|   1.5    |  Adição do UC de assistir por Chrome Cast | Guilherme Antonio |
+|03/10/2018|   1.6    |  Adição do UC geral de assistir video por Streaming  | Guilherme Antonio |
+|03/10/2018|   1.7    |  Adição do UC de Compartilhar título | Vitor Leal |
+|03/10/2018|   1.8    |  Adição do UC de Classificar título | Vitor Leal |
+|03/10/2018|   1.9    |  Adição do UC de Mudar Senha | Vitor Leal |
+
 # Sumário
 ----------------
  1. [Introdução](#1)

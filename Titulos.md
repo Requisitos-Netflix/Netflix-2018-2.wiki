@@ -5,8 +5,8 @@
 - [UC01 - Buscar por Gênero](#UC01)
 - [UC02 - Pesquisar Título por Nome](#UC02)
 - [UC03 - Ver a Descrição do Título](#UC03)
-- [UC04 - Classificar Título](#UC04)
-- [UC05 - Compartilhar Título](#UC05)
+- [UC16 - Classificar Título](#UC16)
+- [UC19 - Compartilhar Título](#UC19)
 - [UC06 - Criar 'Minha Lista'](#UC06)
 - [UC07 - Solicitar Filmes e Séries](#UC07)
 - [UC08 - Acessar Central de Ajuda](#UC08)
@@ -33,6 +33,26 @@
 **Fluxo Principal**| **[FP01]Este fluxo se inicia quando o [usuário](./Léxicos#usuario) deseja pesquisar [títulos](./Léxicos#titulo) no [catálogo](./Léxicos#catalogo) do [Netflix](./Léxicos#netflix):** <br>1. [Usuário](./Léxicos#usuario) entra com e-mail e senha na aplicação;<br>2. [Usuário](./Léxicos#usuario) escolhe um [perfil](./Léxicos#perfil) de [usuário](./Léxicos#usuario) da [conta](./Léxicos#conta);<br>3. [Usuário](./Léxicos#usuario) pesquisa um [título](./Léxicos#titulo) desejado;<br>4. [Títulos](./Léxicos#titulo) encontrados são exibidos na tela.   
 **Fluxo de Exceção**| **[FE01]Este fluxo se inicia quando o [usuário](./Léxicos#usuario) pesquisa [títulos](./Léxicos#titulo) inexistentes no [catálogo](./Léxicos#catalogo) do [Netflix](./Léxicos#netflix):**<br> No passo 4 do FP01, o [usuário](./Léxicos#usuario) obtém como retorno uma página com [títulos](./Léxicos#titulo) semelhantes ao pesquisado, mas não é exatamente o desejado.
 ---
+
+### <a name= "UC16" -'UC16'>UC16 - Classificar Título</a>
+|||
+|--|--|
+|**Descrição**| Esta funcionalidade é responsável pela avaliação de um [título](./Léxicos#titulo) na aplicação|
+|**Ator(es)**|[Usuário](./Léxicos#usuario)|
+|**Pré-condições**|[Usuário](./Léxicos#usuario) deve estar logado na aplicação <br> [Usuário](./Léxicos#usuario) deve estar conectado à internet <br>|
+|**Pós-condições**|[Título](./Léxicos#titulo) é avaliado|
+|**Fluxo principal**|  Este fluxo se inicia quando o [usuário](./Léxicos#usuario) deseja avaliar um [título](./Léxicos#titulo):<br>[Usuário](./Léxicos#usuario) deve pesquisar o título que quer avaliar. **[FE01]** <br>[Usuário](./Léxicos#usuario) deve clicar em Classificar<br>[Usuário](./Léxicos#usuario) deve clicar na avaliação que deseja dar ao [título](./Léxicos#titulo) pesquisado<br>[Título](./Léxicos#titulo) é avaliado|
+|**Fluxo de exceção**|**[FE01] Verificação do [Título](./Léxicos#titulo) **<br>No passo 1 do fluxo principal a aplicação verificará se o [título](./Léxicos#titulo) existe no [catálogo](./Léxicos#catalogo), caso não exista, a avaliação não poderá ser feita.|
+
+### <a name= "UC19" -'UC19'>UC19 - Compartilhar Título</a>
+|||
+|--|--|
+|**Descrição**| Esta funcionalidade é responsável pelo compartilhamento de um [título](./Léxicos#titulo) na aplicação|
+|**Ator(es)**|[Usuário](./Léxicos#usuario)|
+|**Pré-condições**|[Usuário](./Léxicos#usuario) deve estar logado na aplicação mobile <br> [Usuário](./Léxicos#usuario) deve estar conectado à internet <br>|
+|**Pós-condições**|[Título](./Léxicos#titulo) é compartilhado|
+|**Fluxo principal**|  Este fluxo se inicia quando o [usuário](./Léxicos#usuario) deseja avaliar um [título](./Léxicos#titulo):<br>[Usuário](./Léxicos#usuario) deve pesquisar o título que quer avaliar. **[FE01]** <br>[Usuário](./Léxicos#usuario) deve clicar em Compartilhar<br>[Usuário](./Léxicos#usuario) deve escolher a forma que deseja compartilhar o [título](./Léxicos#titulo) pesquisado<br>[Título](./Léxicos#titulo) é compartilhado|
+|**Fluxo de exceção**|**[FE01] Verificação do nome do [Título](./Léxicos#titulo) **<br>No passo 1 do fluxo principal a aplicação verificará se o [título](./Léxicos#titulo) existe no [catálogo](./Léxicos#catalogo), caso não exista, o [título](./Léxicos#titulo) não poderá ser compartilhado.|
 
 ### <a name="UC06">UC06 - Criar ['Minha Lista'](./Léxicos#minha_lista)</a>
 | | |  
