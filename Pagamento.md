@@ -3,11 +3,11 @@
 - [UC039 - Fazer Pagamento](#UC039)
 - [UC040 - Fazer Pagamento com Cartão de Crédito](#UC040)
 - [UC041 - Fazer Pagamento com Cartão de Débito](#UC041)
-- [UC042 - Fazer Pagamento por Débito em Conta](#UC04)
+- [UC042 - Fazer Pagamento por Débito em Conta](#UC042)
 - [UC026 - Renovar Assinatura](#UC026)
 - [UC013 - Alterar Pacote de Assinatura](#UC013)
 
-### <a name="UC039">Fazer Pagamento </a>
+### <a name="UC039">UC039 - Fazer Pagamento </a>
 
 **Título**| <a name='fazer_pagamento'>Fazer pagamento</a> |
 -|-
@@ -20,7 +20,7 @@
 **Fluxo de exceção**| <b>[FE01]</b> <br/> Caso o método de pagamento seja inválido, o pagamento não poderá ser efetuado
 ---
 
-### <a name="UC040">Fazer Pagamento com Cartão de Crédito</a>
+### <a name="UC040">UC040 - Fazer Pagamento com Cartão de Crédito</a>
 
 **Título**| <a name='pagamento_cartao_credito'>Fazer pagamento com cartão de crédito</a> |
 -|-
@@ -33,7 +33,7 @@
 **Fluxo de exceção**| <b>[FE01]</b> <br/> Caso o catão de crédito seja inválido, o pagamento não poderá ser efetuado
 ---
 
-### <a name="UC041">Fazer Pagamento com Cartão de Débito</a>
+### <a name="UC041">UC041 - Fazer Pagamento com Cartão de Débito</a>
 **Título**| <a name='pagamento_cartao_debito'>Fazer pagamento com cartão de débito</a> |
 -|-
 **Descrição**| Esta funcionalidade é responsável por permitir o usuário a fazer o pagamento da sua assinatura usando cartão de débito.
@@ -45,8 +45,7 @@
 **Fluxo de exceção**| <b>[FE01]</b> <br/> Caso o catão de débito seja inválido, o pagamento não poderá ser efetuado
 ---
 
-### <a name="UC042">Fazer Pagamento por Débito em conta</a>
-
+### <a name="UC042">UC042 - Fazer Pagamento por Débito em conta</a>
 **Título**| <a name='pagamento_conta'>Fazer pagamento por débito em conta</a> |
 -|-
 **Descrição**| Esta funcionalidade é responsável por permitir o usuário a fazer o pagamento da sua assinatura usando débito em conta.
@@ -58,7 +57,7 @@
 **Fluxo de exceção**| <b>[FE01]</b> <br/> Caso a conta bancária seja inválida ou não tenha saldo suficiente, o pagamento não poderá ser efetuado
 ---
 
-### <a name="UC026">Renovar Assinatura</a>
+### <a name="UC026">UC026 -Renovar Assinatura</a>
 
 **Título**| <a name='renovaras'>Renovar assinatura</a> |
 -|-
@@ -71,7 +70,7 @@
 **Fluxo de exceção**| <b>[FE01]</b> <br/> Caso o método de pagamento seja inválido, a renovação não poderá ser efetuada
 ---
 
-### <a name="UC013">Alterar Assinatura</a>
+### <a name="UC013"> UC013 - Alterar Assinatura</a>
 
 **Título**| <a name='assinatura'>Alterar [pacote](./Léxicos#pacotes) da [Assinatura](./Léxicos#assinatura)</a>|
 -|-
