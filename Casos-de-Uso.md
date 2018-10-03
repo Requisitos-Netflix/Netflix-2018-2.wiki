@@ -5,7 +5,8 @@
 |02/10/2018|   0.1    |  Criação do documento |  Vitor Leal|
 |02/10/2018|   0.2    |  Adição da Introdução, Metodologia, Casos de Uso |  Guilherme Siqueira|
 |02/10/2018|   0.3    |  Adição de Casos de Uso |  Djorkaeff Pereira|
-|02/10/2018|   0.4    |  Adição UCs Assistir Vídeo Por Streaming e Fazer download do vídeo |  Guilherme Siqueira|
+|02/10/2018|   0.4    |  Adição dos UCs Assistir Vídeo Por Streaming e Fazer download do vídeo |  Guilherme Siqueira|
+|02/10/2018|   0.5    |  Adição do UC Criar 'Minha Lista' |  Guilherme Siqueira|
 
 # Sumário
 ----------------
