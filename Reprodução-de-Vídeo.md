@@ -7,6 +7,7 @@
 - [UC05 - Alterar qualidade do player na plataforma web](#UC05)
 - [UC06 - Alterar qualidade do player na plataforma mobile](#UC06)
 - [UC07 - Utilizar a função de Audiodescrição](#UC07)
+- [UC08 - Assistir video no Chrome Cast](#UC08)
 
 **Título**| <a name="UC01">UC01 - Assistir Vídeo Por [*Streaming*](./Léxicos#streaming)</a>|
 -|-
@@ -83,4 +84,15 @@
 **Fluxo Principal**| <b>[FP01]Este fluxo se inicia quando o [usuário](./Léxicos#usuario) deseja ativar a [Audiodescrição](./Léxicos#Audiodescricao):</b> <br/> 1. [Usuário](./Léxicos#usuario) deve iniciar o [streaming](./Léxicos#streaming) do conteúdo desejado. <br/> 2. O [Usuario](./Léxicos#usuario) deve entrar em configurações de reprodução.<br/>3. O [Usuario](./Léxicos#usuario) habilita a [Audiodescrição](./Léxicos#Audiodescricao). <b>[FE01]</b><br/>4. O [Usuario](./Léxicos#usuario) clica em salvar.<b>[FA01]</b>
 **Fluxo Alternativo**| <b>[FA01]</b> <br/> [Usuario](./Léxicos#usuario) clica no botão cancelar. <br /> [FA02]</b> <br/> [Usuario](./Léxicos#usuario) clica em outro botão e sai da página sem salvar.
 **Fluxo de exceção**| <b>[FE01]</b> <br/> [Usuario](./Léxicos#usuario) não consegue utilizar a [Audiodescrição](./Léxicos#Audiodescricao) caso o [streaming](./Léxicos#streaming) selecionado não possua essa opção.
+---
+
+**Título**| <a name='UC08'>UC08 - Assistir video no Chrome Cast</a> |  
+-|-
+**Descrição**| E a funcionalidade que permite o [usuário](./Léxicos#usuario) assistir video por [streaming](./Léxicos#streaming) através transmitindo para o Chrome Cast
+**Ator(es)**| [Usuário](./Léxicos#usuario).
+**Pré-condições**| [Usuário](./Léxicos#usuario) deve estar logado na aplicação <br/> [Usuário](./Léxicos#usuario) deve estar conectado à internet <br>Chrome Cast conectado ao mesmo Wifi do dispositivo<br/> [Usuário](./Léxicos#usuario) deve estar em seu [perfil](./Léxicos#perfil)<br>
+**Pós-condições**| [Usuario](./Léxicos#usuario) poderá assistir [streaming](./Léxicos#streaming) na tv através do chrome Cast|
+**Fluxo Principal**| <b>[FP01]Este fluxo se inicia quando o [usuário](./Léxicos#usuario) deseja ativar opção de assistir com Chrome Cast:</b> <br/> 1. [Usuario](./Léxicos#usuario) seleciona um video [streaming](./Léxicos#streaming) para assistir <br> 2. Se um Chrome Cast estiver disponivel, aparecerá a opção de conectar na tela de [streaming](./Léxicos#streaming)[FE01]<br/>3. [Usuario](./Léxicos#usuario) Seleciona a opção de assistir via Chorme Cast [FA01]<br/> 4. [Usuário](./Léxicos#usuario) Seleciona Chrome Cast desejado [FE02]<br/>5. [Usuário](./Léxicos#usuario) Assiste via Chrome Cast [FE03]<br/>
+**Fluxo Alternativo**|[FA01]</b> <br/> [Usuario](./Léxicos#usuario) clica no botão cancelar. <br />
+**Fluxo de exceção**| <b>[FE01]</b> <br/> [Usuario](./Léxicos#usuario) não consegue utilizar o Chrome Cast caso não tenha disponivel.<br> [FE02] <br>Erro ao conectar ao Chrome Cast<br> [FE03] <br> Dispositivo perde conexão com o Chrome Cast sendo desconectado no meio do [streaming](./Léxicos#streaming)
 ---
