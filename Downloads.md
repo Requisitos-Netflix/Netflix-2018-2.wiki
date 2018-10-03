@@ -1,12 +1,12 @@
 ## Especificação de casos de uso
 #### Sumário
-- [UC008 - Fazer *download* do vídeo](#UC01)
-- [UC015 - Excluir *download* do vídeo](#UC02)
+- [UC08 - Fazer *download* do vídeo](#UC08)
+- [UC015 - Excluir *download* do vídeo](#UC015)
 
 
 ![](https://i.imgur.com/NxLHR33.png)
 
-### <a name="UC01">UC 01 - [Fazer *download*](./Léxicos#download) do vídeo </a>
+### <a name="UC08">UC08 - [Fazer *download*](./Léxicos#download) do vídeo </a>
 | | |  
 -|-
 **Descrição**| Este caso de uso descreve o processo realizado por um [usuário](./Léxicos#usuario) do [Netflix](./Léxicos#netflix) que deseja [fazer *download*](./Léxicos#download) de determinado [filme](./Léxicos#filme), [série](./Léxicos#série) ou [documentário](./Léxicos#documentario) para assistir quando desejar sem haver a necessidade de ter conexão com a internet.
@@ -19,7 +19,7 @@
 ---
 
 
-### <a name="UC02">UC 02 - [Excluir *download*](./Léxicos#download) do vídeo </a>
+### <a name="UC15">UC15 - [Excluir *download*](./Léxicos#download) do vídeo </a>
 |||
 |--|--|
 |**Descrição**| Este caso de uso descreve a exclusão de um [*download*](./Léxicos#download) que fora feito pelo [usuário](./Léxicos#usuario).|
