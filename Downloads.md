@@ -1,7 +1,7 @@
 ## Especificação de casos de uso
 #### Sumário
-- [UC01 - Fazer *download* do vídeo](#UC01)
-- [UC02 - Excluir *download* do vídeo](#UC02)
+- [UC008 - Fazer *download* do vídeo](#UC01)
+- [UC015 - Excluir *download* do vídeo](#UC02)
 
 ### <a name="UC01">UC 01 - [Fazer *download*](./Léxicos#download) do vídeo </a>
 | | |  
