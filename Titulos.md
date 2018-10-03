@@ -34,7 +34,7 @@
 **Fluxo de Exceção**| **[FE01]Este fluxo se inicia quando o [usuário](./Léxicos#usuario) pesquisa [títulos](./Léxicos#titulo) inexistentes no [catálogo](./Léxicos#catalogo) do [Netflix](./Léxicos#netflix):**<br> No passo 4 do FP01, o [usuário](./Léxicos#usuario) obtém como retorno uma página com [títulos](./Léxicos#titulo) semelhantes ao pesquisado, mas não é exatamente o desejado.
 ---
 
-### <a name= "UC16" -'UC16'>UC16 - Classificar Título</a>
+### <a name= "UC16">UC16 - Classificar Título</a>
 |||
 |--|--|
 |**Descrição**| Esta funcionalidade é responsável pela avaliação de um [título](./Léxicos#titulo) na aplicação|
@@ -44,7 +44,7 @@
 |**Fluxo principal**|  Este fluxo se inicia quando o [usuário](./Léxicos#usuario) deseja avaliar um [título](./Léxicos#titulo):<br>[Usuário](./Léxicos#usuario) deve pesquisar o título que quer avaliar. **[FE01]** <br>[Usuário](./Léxicos#usuario) deve clicar em Classificar<br>[Usuário](./Léxicos#usuario) deve clicar na avaliação que deseja dar ao [título](./Léxicos#titulo) pesquisado<br>[Título](./Léxicos#titulo) é avaliado|
 |**Fluxo de exceção**|**[FE01] Verificação do [Título](./Léxicos#titulo) **<br>No passo 1 do fluxo principal a aplicação verificará se o [título](./Léxicos#titulo) existe no [catálogo](./Léxicos#catalogo), caso não exista, a avaliação não poderá ser feita.|
 
-### <a name= "UC19" -'UC19'>UC19 - Compartilhar Título</a>
+### <a name= "UC19">UC19 - Compartilhar Título</a>
 |||
 |--|--|
 |**Descrição**| Esta funcionalidade é responsável pelo compartilhamento de um [título](./Léxicos#titulo) na aplicação|
