@@ -1,5 +1,8 @@
 ![imagem](https://i.imgur.com/Fl5H75I.png)
 
+## Especificação de casos de uso
+#### Sumário
+- [UC03 - Acessar seção kids](#UC03)
 
 **Título**| <a name='cancelar'>Cancelar [conta](./Léxicos#conta)</a>|
 -|-
@@ -21,3 +24,15 @@
 |**Pós-condições**|[Perfil](./Léxicos#perfil) é excluido|
 |**Fluxo principal**|  Este fluxo se inicia quando o [usuário](./Léxicos#usuario) deseja excluir um [perfil](./Léxicos#perfil):<br>[Usuário](./Léxicos#usuario) deve abrir o menu lateral. <br>[Usuário](./Léxicos#usuario) deve clicar em gerenciar perfis<br>[Usuário](./Léxicos#usuario) deve clicar no [perfil](./Léxicos#perfil) a ser excluido<br>[Usuário](./Léxicos#usuario) deve clicar em excluir [perfil](./Léxicos#perfil) e confirmar a exclusão**[FE01]**|
 |**Fluxo de exceção**|**[FE01] Verificação da quantidade de perfis**<br>No passo 4 do fluxo principal a aplicação verificará se o [usuário](./Léxicos#usuario) possui mais de um [perfil](./Léxicos#perfil), se não, o sistema ocultará a opção de excluir [perfil](./Léxicos#perfil).|
+---
+
+**Título**| <a name="UC03">UC03 -Acessar seção kids</a>|
+-|-
+**Descrição**| Este caso de uso descreve o processo realizado por um [usuário](./Léxicos#usuario) do [Netflix](./Léxicos#netflix) que deseja acessar o perfil que contém apenas determinados [filmes](./Léxicos#filme) ou  [séries](./Léxicos#série) [infantis](./Léxicos#perfil_infantil).
+**Ator(es)**| [Usuario](./Léxicos#usuario), [Netflix](./Léxicos#netflix).
+**Pré-condições**| Acesso à internet, acesso ao [Netflix](./Léxicos#netflix).
+**Pós-condições**| [Usuário](./Léxicos#usuario) estará em um [perfil](./Léxicos#perfil) somente com [contéudo infantil](./Léxicos#perfil_infantil).
+**Fluxo Principal**| **[FP01]Este fluxo se inicia quando o [usuário](./Léxicos#usuario) deseja acessar [seção kids](./Léxicos#Secao_kids):** <br>**[FE01]**1. [Usuário](./Léxicos#usuario) entra com e-mail e senha na aplicação;<br>**[FA01]**2. [Usuário](./Léxicos#usuario) escolhe o [perfil](./Léxicos#perfil) de [usuário](./Léxicos#usuario) [infantil](./Léxicos#perfil_infantil) da [conta](./Léxicos#conta);  
+**Fluxo Alternativo**| **[FA01]Este fluxo se inicia quando o usuário deseja acessar contéudo infantil:** <br>No segundo passo do FP01, o [usuário](./Léxicos#usuario) pode escolher ou criar outro [perfil](./Léxicos#perfil) que não seja o [infantil](./Léxicos#perfil_infantil);<b />
+**Fluxo de Exceção**| **[FE01] [Usuário](./Léxicos#usuario) Não consegue fazer [login](./Léxicos#login) na [netflix](./Léxicos#netflix) por conta de falta de conexão**<br>No passo 1 do FP01 o [usuário](./Léxicos#usuario) pode não conseguir conexão para completar o [login](./Léxicos#login).
+---

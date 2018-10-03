@@ -8,7 +8,7 @@
 - [UC06 - Alterar qualidade do player na plataforma mobile](#UC06)
 - [UC07 - Utilizar a função de Audiodescrição](#UC07)
 
-**Título**| <a name="UC01">UC 01 - Assistir Vídeo Por [*Streaming*](./Léxicos#streaming)</a>|
+**Título**| <a name="UC01">UC01 - Assistir Vídeo Por [*Streaming*](./Léxicos#streaming)</a>|
 -|-
 **Descrição**| Este caso de uso descreve o processo realizado por um [usuário](./Léxicos#usuario) do [Netflix](./Léxicos#netflix) que deseja assistir determinado [filme](./Léxicos#filme), [série](./Léxicos#série) ou [documentário](./Léxicos#documentario).
 **Ator(es)**| [Usuário](./Léxicos#usuario).
