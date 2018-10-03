@@ -29,10 +29,9 @@
 **Ator(es)**| Não [Usuario](./Léxicos#usuario)
 **Pré-condições**| Acesso à internet, acesso ao [Netflix](./Léxicos#netflix) e não pode ter o email já vinculado à uma [Conta](./Léxicos#conta) do [Netflix](./Léxicos#netflix).
 **Pós-condições**| A [Conta](./Léxicos#conta) do não [Usuario](./Léxicos#usuario) é cadastrada e ele se torna um [Usuario](./Léxicos#usuario) do [Netflix](./Léxicos#netflix).
-**Fluxo Principal**| **[FP01] Este fluxo se inicia quando o [Usuario](./Léxicos#usuario) deseja realizar cadastro na aplicação:**<br/>**1.** Não [Usuario](./Léxicos#usuario) clica no botão "Assista um mês grátis".<br/> **2.** Não [Usuario](./Léxicos#usuario) escolhe um [plano](./Léxicos#pacote).<br/>**3.** Não [Usuario](./Léxicos#usuario) insere email e senha.<br/>**4.** Não [Usuario](./Léxicos#usuario) clica em "finalizar cadastro". **[FE01]**
+**Fluxo Principal**| **[FP01] Este fluxo se inicia quando o [Usuario](./Léxicos#usuario) deseja realizar cadastro na aplicação:**<br/>**1.** Não [Usuario](./Léxicos#usuario) clica no botão "Assista um mês grátis".<br/> **2.** Não [Usuario](./Léxicos#usuario) escolhe um [plano](./Léxicos#pacote).<br/>**3.** Não [Usuario](./Léxicos#usuario) insere email e senha.<br/>**4.** Não [Usuario](./Léxicos#usuario) seleciona método de pagamento.<br/>**5.** Não [Usuario](./Léxicos#usuario) cadastra informações bancárias.<br/>**6.** Não [Usuario](./Léxicos#usuario) clica em "finalizar cadastro".  **[FE01]**
 **Fluxo Alternativo** |**[FA01] Usuário associa-se com sua conta do Facebook.** **[FE01]**<br/>No passo 3 do fluxo principal o [usuario](./Léxicos#usuario) tem a opção de associar sua [conta](./Léxicos#conta) com a [conta](./Léxicos#conta) do seu Facebook e retorna ao fluxo principal no passo 4.
-**Fluxo de Exceção**| **[FE01] Verificação de conexão à internet.**<br/>No passo 4 do fluxo principal e no 1 do fluxo alternativo, a aplicação verifica se o [usuario](./Léxicos#usuario) está conectado a internet, se não, o sistema não permitirá o cadastro na aplicação
-
+**Fluxo de Exceção**| **[FE01] Verificação de conexão à internet.**<br/>No passo 6 do fluxo principal e no 1 do fluxo alternativo, a aplicação verifica se o [usuario](./Léxicos#usuario) está conectado a internet, se não, o sistema não permitirá o cadastro na aplicação. <br/>**[FE02] Ocorre quando o método de pagamento é recusado.**<br/>No passo 5 do fluxo principal, o sistema informa que o método de pagamento é inválido.
 ---
 <br/>
 
