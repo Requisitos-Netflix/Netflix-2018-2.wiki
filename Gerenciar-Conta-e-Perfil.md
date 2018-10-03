@@ -11,9 +11,10 @@
 - UC05 - [Editar Perfil](#eperfil)
 - UC06 - [Cancelar Conta](#cancelar)
 - UC07 - [Excluir perfil](#excluirp)
-- UC020 - [Acessar seção kids](#UC020)
 - UC09 - [Sair da Netflix](#UC09)
+- UC020 - [Acessar seção kids](#UC020)
 - UC021 - [Historico de reprodução do perfil](#UC021)
+- UC022 - [Mudar Senha](#UC022)
 - UC023 - [Inicio de controle parental](#UC023)
 
 ---
