@@ -1,17 +1,17 @@
-![imagem](https://i.imgur.com/Dh5oMAV.png)
+![imagem](https://i.imgur.com/lYJ9g7Z.png)
 
 ## Especificação de casos de uso
 #### Sumário
-- [UC01 - Buscar por Gênero](#UC01)
-- [UC02 - Pesquisar Título por Nome](#UC02)
-- [UC03 - Ver a Descrição do Título](#UC03)
+- [UC28 - Buscar por Gênero](#UC28)
+- [UC10 - Pesquisar Título por Nome](#UC10)
+- [UC31 - Ver a Descrição do Título](#UC31)
 - [UC16 - Classificar Título](#UC16)
 - [UC19 - Compartilhar Título](#UC19)
-- [UC06 - Criar 'Minha Lista'](#UC06)
-- [UC07 - Solicitar Filmes e Séries](#UC07)
-- [UC08 - Acessar Central de Ajuda](#UC08)
+- [UC09 - Criar 'Minha Lista'](#UC09)
+- [UC25 - Solicitar Filmes e Séries](#UC25)
+- [UC38 - Acessar Central de Ajuda](#UC38)
 
-### <a name="UC01">UC01 - Buscar [Títulos](./Léxicos#titulo) por [Gênero](./Léxicos#generos) </a>
+### <a name="UC28">UC28 - Buscar [Títulos](./Léxicos#titulo) por [Gênero](./Léxicos#generos) </a>
 | | |  
 -|-
 **Descrição**| Descrever o processo realizado por um [usuário](./Léxicos#usuario) do [Netflix](./Léxicos#netflix) para buscar [títulos](./Léxicos#titulo) de um [gênero](./Léxicos#generos) específico no [catalogo](./Léxicos#catalogo).
@@ -23,7 +23,7 @@
 **Fluxo de Exceção**| **[FE01]**<br>A opção <i>"Ver Tudo"</i> só é encontrada na [plataforma web](./Léxicos#web)
 ---
 
-### <a name="UC02">UC02 - Pesquisar [Título](./Léxicos#titulo) por Nome </a>
+### <a name="UC10">UC10 - Pesquisar [Título](./Léxicos#titulo) por Nome </a>
 | | |  
 -|-
 **Descrição**| Descrever o processo realizado por um [usuário](./Léxicos#usuario) do [Netflix](./Léxicos#netflix) para pesquisar um [título](./Léxicos#titulo) no [catálogo](./Léxicos#catalogo) digitando o nome do [conteúdo](./Léxicos#conteudo) desejado.
@@ -54,7 +54,7 @@
 |**Fluxo principal**|  Este fluxo se inicia quando o [usuário](./Léxicos#usuario) deseja avaliar um [título](./Léxicos#titulo):<br>[Usuário](./Léxicos#usuario) deve pesquisar o título que quer avaliar. **[FE01]** <br>[Usuário](./Léxicos#usuario) deve clicar em Compartilhar<br>[Usuário](./Léxicos#usuario) deve escolher a forma que deseja compartilhar o [título](./Léxicos#titulo) pesquisado<br>[Título](./Léxicos#titulo) é compartilhado|
 |**Fluxo de exceção**|**[FE01]** Verificação do nome do [Título](./Léxicos#titulo)<br>No passo 1 do fluxo principal a aplicação verificará se o [título](./Léxicos#titulo) existe no [catálogo](./Léxicos#catalogo), caso não exista, o [título](./Léxicos#titulo) não poderá ser compartilhado.|
 
-### <a name="UC06">UC06 - Criar ['Minha Lista'](./Léxicos#minha_lista)</a>
+### <a name="UC09">UC09 - Criar ['Minha Lista'](./Léxicos#minha_lista)</a>
 | | |  
 -|-
 **Descrição**| Este caso de uso descreve o processo realizado por um [usuário](./Léxicos#usuario) do [Netflix](./Léxicos#netflix) para criar uma lista de [filmes](./Léxicos#filme), [séries](./Léxicos#serie) ou [documentário](./Léxicos#documentario)s que deseja assistir posteriormente.
@@ -65,7 +65,7 @@
 **Fluxo de Exceção**| **[FE01]Este fluxo se inicia quando o [usuário](./Léxicos#usuario) deseja adicionar [títulos](./Léxicos#titulo) à ['Minha Lista'](./Léxicos#minha_lista) e esse [título](./Léxicos#titulo) já existe na lista:**<br> No passo 3 do FP01, o [usuário](./Léxicos#usuario) vê na tela que o [título](./Léxicos#titulo) já está em '[Minha Lista](./Léxicos#minha_lista)', não sendo possível adicioná-lo novamente.
 ---
 
-### <a name="UC08">UC08 - Acessar o [Centro de Ajuda](./Léxicos#centro_ajuda) </a>
+### <a name="UC38">UC38 - Acessar o [Centro de Ajuda](./Léxicos#centro_ajuda) </a>
 | | |  
 -|-
 **Descrição**| Descrever o processo realizado por um [usuário](./Léxicos#usuario) do [Netflix](./Léxicos#netflix) para acessar o [Centro de Ajuda](./Léxicos#centro_ajuda).
