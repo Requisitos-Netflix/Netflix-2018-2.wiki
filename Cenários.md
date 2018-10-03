@@ -92,6 +92,10 @@
 - C036 - [Ver Notificações (Mobile)](#notificacoes)
 - C037 - [Sair da Netflix](#sair)
 - C038 - [Acessar o Centro de Ajuda](#centro_de_ajuda)
+- C039 - [Fazer Pagamento](#fazer_pagamento)
+- C040 - [Fazer pagamento com cartão de crédito](#pagamento_cartao_credito)
+- C041 - [Fazer pagamento com cartão de débito](#pagamento_cartao_debito)
+- C042 - [Fazer pagamento por débito em conta](#pagamento_conta)
 
 ## 1. <a name="1"> Introdução</a>
 
@@ -514,4 +518,44 @@
 **Pré-condições**| Dispositivo conectado na internet e aberto em uma [conta Netflix](./Léxicos#conta)
 **Pós-condições**| [Usuário](./Léxicos#usuario) terá acessado o Centro de Ajuda da [Netflix](./Léxicos#netflix)
 **Episódios**| [Usuário](./Léxicos#usuario) acessa a [Netflix](./Léxicos#netflix) <br> [Usuário](./Léxicos#usuario) acessa o seu [perfil](./Léxicos#perfil) <br> [Usuário](./Léxicos#usuario) passa o mouse sobre o ícone do seu [perfil](./Léxicos#perfil)<br/> [Usuário](./Léxicos#usuario) seleciona a opção "Centro de Ajuda" <br/> O [usuário](./Léxicos#usuario) será redirecionado para a página do Centro de Ajuda
+---
+
+**Título**| <a name='fazer_pagamento'>Fazer Pagamento</a> |  
+-|-
+**Objetivo**| Descreve o processo de um usuário que deseja fazer o pagamento do seu plano do [Netflix](./Léxicos#netflix)
+**Ator(es)**| [Usuário](./Léxicos#usuario), [Netflix.](./Léxicos#netflix)
+**Recursos**| Dispositivo que possibilite a utilização da plataforma [web](./Léxicos#web) ou [mobile](./Léxicos#mobile)
+**Pré-condições**| Dispositivo conectado na internet e aberto em uma [conta Netflix](./Léxicos#conta)
+**Pós-condições**| [Usuário](./Léxicos#usuario) efetua o pagamento.
+**Episódios**| [Usuário](./Léxicos#usuario) cria uma [conta](./Léxicos#conta) no [Netflix](./Léxicos#netflix) <br> [Usuário](./Léxicos#usuario) acessa o plano<br> [Usuário](./Léxicos#usuario) seleciona a opção de pagamento<br/> [Usuário](./Léxicos#usuario) insere os dados de pagamento <br/> [Usuário](./Léxicos#usuario) clica em "Iniciar assinatura" <br/> 
+---
+
+**Título**| <a name='pagamento_cartao_credito'>Fazer pagamento com cartão de crédito </a> |  
+-|-
+**Objetivo**| Descreve o processo de um usuário que deseja fazer o pagamento do seu plano do [Netflix](./Léxicos#netflix) usando o cartão de credito.
+**Ator(es)**| [Usuário](./Léxicos#usuario), [Netflix.](./Léxicos#netflix)
+**Recursos**| Dispositivo que possibilite a utilização da plataforma [web](./Léxicos#web) ou [mobile](./Léxicos#mobile)
+**Pré-condições**| Dispositivo conectado na internet e aberto em uma [conta Netflix](./Léxicos#conta)
+**Pós-condições**| [Usuário](./Léxicos#usuario) efetua o pagamento.
+**Episódios**| [Usuário](./Léxicos#usuario) cria uma [conta](./Léxicos#conta) no [Netflix](./Léxicos#netflix) <br> [Usuário](./Léxicos#usuario) acessa o plano<br> [Usuário](./Léxicos#usuario) seleciona a opção de pagamento com cartão de crédito<br/> [Usuário](./Léxicos#usuario) insere os dados do seu cartão de crédito <br/> [Usuário](./Léxicos#usuario) clica em "Iniciar assinatura" <br/> 
+---
+
+**Título**| <a name='pagamento_cartao_debito'>Fazer pagamento com cartão de débito </a> |  
+-|-
+**Objetivo**| Descreve o processo de um usuário que deseja fazer o pagamento do seu plano do [Netflix](./Léxicos#netflix) usando um cartão de débito.
+**Ator(es)**| [Usuário](./Léxicos#usuario), [Netflix.](./Léxicos#netflix)
+**Recursos**| Dispositivo que possibilite a utilização da plataforma [web](./Léxicos#web) ou [mobile](./Léxicos#mobile)
+**Pré-condições**| Dispositivo conectado na internet e aberto em uma [conta Netflix](./Léxicos#conta)
+**Pós-condições**| [Usuário](./Léxicos#usuario) efetua o pagamento.
+**Episódios**| [Usuário](./Léxicos#usuario) cria uma [conta](./Léxicos#conta) no [Netflix](./Léxicos#netflix) <br> [Usuário](./Léxicos#usuario) acessa o plano<br> [Usuário](./Léxicos#usuario) seleciona a opção de pagamento com cartão de débito<br/> [Usuário](./Léxicos#usuario) insere os dados do seu cartão de débito <br/> [Usuário](./Léxicos#usuario) clica em "Iniciar assinatura" <br/> 
+---
+
+**Título**| <a name='pagamento_conta'>Fazer pagamento por débito em conta </a> |  
+-|-
+**Objetivo**| Descreve o processo de um usuário que deseja fazer o pagamento do seu plano do [Netflix](./Léxicos#netflix) por débito em conta.
+**Ator(es)**| [Usuário](./Léxicos#usuario), [Netflix.](./Léxicos#netflix)
+**Recursos**| Dispositivo que possibilite a utilização da plataforma [web](./Léxicos#web) ou [mobile](./Léxicos#mobile)
+**Pré-condições**| Dispositivo conectado na internet e aberto em uma [conta Netflix](./Léxicos#conta)
+**Pós-condições**| [Usuário](./Léxicos#usuario) efetua o pagamento por débito em conta.
+**Episódios**| [Usuário](./Léxicos#usuario) cria uma [conta](./Léxicos#conta) no [Netflix](./Léxicos#netflix) <br> [Usuário](./Léxicos#usuario) acessa o plano<br> [Usuário](./Léxicos#usuario) seleciona a opção de pagamento com conta bancária<br/> [Usuário](./Léxicos#usuario) insere os dados da sua conta bancária <br/> [Usuário](./Léxicos#usuario) clica em "Iniciar assinatura" <br/> 
 ---
