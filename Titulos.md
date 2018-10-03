@@ -22,6 +22,7 @@
 **Fluxo Alternativo**|**[FA01]**<br>O [usuário](./Léxicos#usuario) também pode ir até o [gênero](./Léxicos#generos) de sua preferência mostrado na página inicial do [catálogo](./Léxicos#catalogo) e passar o mouse em cima do nome da categoria e clicar em <i>"Ver Tudo"</i> <b>[FE01]</b>
 **Fluxo de Exceção**| **[FE01]**<br>A opção <i>"Ver Tudo"</i> só é encontrada na [plataforma web](./Léxicos#web)
 ---
+
 ### <a name="UC02">UC02 - Pesquisar [Título](./Léxicos#titulo) por Nome </a>
 | | |  
 -|-
@@ -32,6 +33,7 @@
 **Fluxo Principal**| **[FP01]Este fluxo se inicia quando o [usuário](./Léxicos#usuario) deseja pesquisar [títulos](./Léxicos#titulo) no [catálogo](./Léxicos#catalogo) do [Netflix](./Léxicos#netflix):** <br>1. [Usuário](./Léxicos#usuario) entra com e-mail e senha na aplicação;<br>2. [Usuário](./Léxicos#usuario) escolhe um [perfil](./Léxicos#perfil) de [usuário](./Léxicos#usuario) da [conta](./Léxicos#conta);<br>3. [Usuário](./Léxicos#usuario) pesquisa um [título](./Léxicos#titulo) desejado;<br>4. [Títulos](./Léxicos#titulo) encontrados são exibidos na tela.   
 **Fluxo de Exceção**| **[FE01]Este fluxo se inicia quando o [usuário](./Léxicos#usuario) pesquisa [títulos](./Léxicos#titulo) inexistentes no [catálogo](./Léxicos#catalogo) do [Netflix](./Léxicos#netflix):**<br> No passo 4 do FP01, o [usuário](./Léxicos#usuario) obtém como retorno uma página com [títulos](./Léxicos#titulo) semelhantes ao pesquisado, mas não é exatamente o desejado.
 ---
+
 ### <a name="UC06">UC06 - Criar ['Minha Lista'](./Léxicos#minha_lista)</a>
 | | |  
 -|-
@@ -41,4 +43,15 @@
 **Pós-condições**| [Usuario](./Léxicos#usuario) usando o [perfil](./Léxicos#perfil) escolhido ver a [sua lista](./Léxicos#minha_lista).
 **Fluxo Principal**| **[FP01]Este fluxo se inicia quando o [usuário](./Léxicos#usuario) deseja adicionar [títulos](./Léxicos#titulo) à ['Minha Lista'](./Léxicos#minha_lista):** <br>1. [Usuário](./Léxicos#usuario) entra com e-mail e senha na aplicação;<br>2. [Usuário](./Léxicos#usuario) escolhe um [perfil](./Léxicos#perfil) de [usuário](./Léxicos#usuario) da [conta](./Léxicos#conta);<br>3. [Usuário](./Léxicos#usuario)seleciona um [título](./Léxicos#titulo) a ser adicionado à ['Minha Lista'](./Léxicos#minha_lista);<br>4. [Título](./Léxicos#titulo) é adicionado à ['Minha Lista'](./Léxicos#minha_lista).   
 **Fluxo de Exceção**| **[FE01]Este fluxo se inicia quando o [usuário](./Léxicos#usuario) deseja adicionar [títulos](./Léxicos#titulo) à ['Minha Lista'](./Léxicos#minha_lista) e esse [título](./Léxicos#titulo) já existe na lista:**<br> No passo 3 do FP01, o [usuário](./Léxicos#usuario) vê na tela que o [título](./Léxicos#titulo) já está em '[Minha Lista](./Léxicos#minha_lista)', não sendo possível adicioná-lo novamente.
+---
+
+### <a name="UC08">UC08 - Acessar o Centro de Ajuda </a>
+| | |  
+-|-
+**Descrição**| Descrever o processo realizado por um [usuário](./Léxicos#usuario) do [Netflix](./Léxicos#netflix) para acessar o Centro de Ajuda.
+**Ator(es)**| [Usuário](./Léxicos#usuario).
+**Pré-condições**| Acesso à internet, acesso a [Netflix](./Léxicos#netflix).
+**Pós-condições**| [Usuário](./Léxicos#usuario) acessando a página de Centro de Ajuda da [Netflix](./Léxicos#netflix).
+**Fluxo Principal**| **[FP01]Este fluxo se inicia quando o [usuário](./Léxicos#usuario) deseja visualizar o Centro de Ajuda da [Netflix](./Léxicos#netflix):** <br>1. [Usuário](./Léxicos#usuario) acessa a [Netflix](./Léxicos#netflix) <b>[FA01]</b>;<br>2. [Usuário](./Léxicos#usuario) escolhe o seu [perfil](./Léxicos#perfil) na [conta](./Léxicos#conta);<br>3. [Usuário](./Léxicos#usuario) passa o mouse sobre o icone do seu [perfil](./Léxicos#perfil);<br>4. [Usuário](./Léxicos#usuario) seleciona a opção <i>"Centro de Ajuda"</i>;<br>5. O [usuário](./Léxicos#usuario) é redirecionado para a página de Centro de Ajuda da [Netflix](./Léxicos#netflix)
+**Fluxo Alternativo**|**[FA01]**<br>O [usuário](./Léxicos#usuario) também pode acessar o centro de ajuda simplesmente ao acessar o site help.netflix.com pelo seu navegador, sem ter que acessar a [plataforma de _streaming_](./Léxicos#streaming)
 ---
