@@ -34,7 +34,7 @@
 **Fluxo de Exceção**| **[FE01]Este fluxo se inicia quando o [usuário](./Léxicos#usuario) pesquisa [títulos](./Léxicos#titulo) inexistentes no [catálogo](./Léxicos#catalogo) do [Netflix](./Léxicos#netflix):**<br> No passo 4 do FP01, o [usuário](./Léxicos#usuario) obtém como retorno uma página com [títulos](./Léxicos#titulo) semelhantes ao pesquisado, mas não é exatamente o desejado.
 ---
 
-### <a name="UC31">UC31 - Ver a descrição de um [Títulos](./Léxicos#titulo) </a>
+### <a name="UC31">UC31 - Ver a descrição de um [Título](./Léxicos#titulo) </a>
 | | |  
 -|-
 **Descrição**| Descrever o processo realizado por um [usuário](./Léxicos#usuario) da [Netflix](./Léxicos#netflix) para ver a descrição de um [filme](./Léxicos#filme), [série](./Léxicos#série) ou [documentario](./Léxicos#documentario).
