@@ -52,7 +52,7 @@
 |**Ator(es)**|[Usuário](./Léxicos#usuario)|
 |**Pré-condições**|[Usuário](./Léxicos#usuario) deve estar logado na aplicação <br> [Usuário](./Léxicos#usuario) deve estar conectado à internet <br>|
 |**Pós-condições**|[Título](./Léxicos#titulo) é avaliado|
-|**Fluxo principal**|  Este fluxo se inicia quando o [usuário](./Léxicos#usuario) deseja avaliar um [título](./Léxicos#titulo):<br>[Usuário](./Léxicos#usuario) deve pesquisar o título que quer avaliar. **[FE01]** <br>[Usuário](./Léxicos#usuario) deve clicar em Classificar<br>[Usuário](./Léxicos#usuario) deve clicar na avaliação que deseja dar ao [título](./Léxicos#titulo) pesquisado<br>[Título](./Léxicos#titulo) é avaliado|
+|**Fluxo principal**|  Este fluxo se inicia quando o [usuário](./Léxicos#usuario) deseja avaliar um [título](./Léxicos#titulo):<br> 1 .[Usuário](./Léxicos#usuario) deve pesquisar o título que quer avaliar. **[FE01]** <br> 2. [Usuário](./Léxicos#usuario) deve clicar em Classificar<br> 3.[Usuário](./Léxicos#usuario) deve clicar na avaliação que deseja dar ao [título](./Léxicos#titulo) pesquisado<br> 4.[Título](./Léxicos#titulo) é avaliado|
 |**Fluxo de exceção**|**[FE01]** Verificação do [Título](./Léxicos#titulo)<br>No passo 1 do fluxo principal a aplicação verificará se o [título](./Léxicos#titulo) existe no [catálogo](./Léxicos#catalogo), caso não exista, a avaliação não poderá ser feita.|
 
 ### <a name= "UC19">UC19 - Compartilhar Título</a>
@@ -62,7 +62,7 @@
 |**Ator(es)**|[Usuário](./Léxicos#usuario)|
 |**Pré-condições**|[Usuário](./Léxicos#usuario) deve estar logado na aplicação mobile <br> [Usuário](./Léxicos#usuario) deve estar conectado à internet <br>|
 |**Pós-condições**|[Título](./Léxicos#titulo) é compartilhado|
-|**Fluxo principal**|  Este fluxo se inicia quando o [usuário](./Léxicos#usuario) deseja avaliar um [título](./Léxicos#titulo):<br>[Usuário](./Léxicos#usuario) deve pesquisar o título que quer avaliar. **[FE01]** <br>[Usuário](./Léxicos#usuario) deve clicar em Compartilhar<br>[Usuário](./Léxicos#usuario) deve escolher a forma que deseja compartilhar o [título](./Léxicos#titulo) pesquisado<br>[Título](./Léxicos#titulo) é compartilhado|
+|**Fluxo principal**|  Este fluxo se inicia quando o [usuário](./Léxicos#usuario) deseja avaliar um [título](./Léxicos#titulo): <br> 1.[Usuário](./Léxicos#usuario) deve pesquisar o título que quer avaliar. **[FE01]** <br> 2. [Usuário](./Léxicos#usuario) deve clicar em Compartilhar<br> 3.[Usuário](./Léxicos#usuario) deve escolher a forma que deseja compartilhar o [título](./Léxicos#titulo) pesquisado<br> 4.[Título](./Léxicos#titulo) é compartilhado|
 |**Fluxo de exceção**|**[FE01]** Verificação do nome do [Título](./Léxicos#titulo)<br>No passo 1 do fluxo principal a aplicação verificará se o [título](./Léxicos#titulo) existe no [catálogo](./Léxicos#catalogo), caso não exista, o [título](./Léxicos#titulo) não poderá ser compartilhado.|
 
 ### <a name="UC09">UC09 - Criar ['Minha Lista'](./Léxicos#minha_lista)</a>
