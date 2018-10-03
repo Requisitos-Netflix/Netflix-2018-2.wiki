@@ -113,7 +113,6 @@
 |**Fluxo principal**|  Este fluxo se inicia quando o [usuário](./Léxicos#usuario) deseja excluir um [perfil](./Léxicos#perfil):<br>[Usuário](./Léxicos#usuario) deve abrir o menu lateral. <br>[Usuário](./Léxicos#usuario) deve clicar em gerenciar perfis<br>[Usuário](./Léxicos#usuario) deve clicar no [perfil](./Léxicos#perfil) a ser excluido<br>[Usuário](./Léxicos#usuario) deve clicar em excluir [perfil](./Léxicos#perfil) e confirmar a exclusão**[FE01]**|
 |**Fluxo de exceção**|**[FE01] Verificação da quantidade de perfis**<br>No passo 4 do fluxo principal a aplicação verificará se o [usuário](./Léxicos#usuario) possui mais de um [perfil](./Léxicos#perfil), se não, o sistema ocultará a opção de excluir [perfil](./Léxicos#perfil).|
 ---
-<br />
 **Título**| <a name="UC08">UC08 -Acessar seção kids</a>|
 -|-
 **Descrição**| Este caso de uso descreve o processo realizado por um [usuário](./Léxicos#usuario) do [Netflix](./Léxicos#netflix) que deseja acessar o perfil que contém apenas determinados [filmes](./Léxicos#filme) ou  [séries](./Léxicos#série) [infantis](./Léxicos#perfil_infantil).
