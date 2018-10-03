@@ -1,11 +1,11 @@
-![imagem](https://i.imgur.com/pHzsrWf.png)
+![imagem](https://i.imgur.com/PySOegw.png)
 ## Especificação de casos de uso
 #### Sumário
 - [UC039 - Fazer Pagamento](#UC039)
-- [UC040 - Fazer Pagamento com Cartão de Crédito](#UC040)
-- [UC041 - Fazer Pagamento com Cartão de Débito](#UC041)
-- [UC042 - Fazer Pagamento por Débito em Conta](#UC042)
-- [UC043 - Fazer Pagamento por Cartão Pré-pago](#UC043)
+- [UC040 - Pagar com Cartão de Crédito](#UC040)
+- [UC041 - Pagar com Cartão de Débito](#UC041)
+- [UC042 - Pagar por Débito em Conta](#UC042)
+- [UC043 - Pagar com Cartão Pré-pago](#UC043)
 - [UC026 - Renovar Assinatura](#UC026)
 - [UC013 - Alterar Pacote de Assinatura](#UC013)
 
@@ -13,7 +13,7 @@
 
 **Título**| <a name='fazer_pagamento'>Fazer pagamento</a> |
 -|-
-**Descrição**| Esta funcionalidade é responsável por permitir o [usuário](./Léxicos#usuario)a fazer o pagamento da sua assinatura.
+**Descrição**| Esta funcionalidade é responsável por permitir o [usuário](./Léxicos#usuario) a fazer o pagamento da sua assinatura.
 **Ator(es)**| [Usuário.](./Léxicos#usuario)
 **Pré-condições**| [Usuário](./Léxicos#usuario) deve ter criado uma conta no [Netflix](./Léxicos#netflix).<br/> [Usuário](./Léxicos#usuario) deve estar conectado à internet<br/> [Usuário](./Léxicos#usuario) deve possuir meio de pagamento válido
 **Pós-condições**| [Usuário](./Léxicos#usuario) efetuará o pagamento |
@@ -22,9 +22,9 @@
 **Fluxo de exceção**| <b>[FE01]</b> <br/> Caso o método de pagamento seja inválido, o pagamento não poderá ser efetuado
 ---
 
-### <a name="UC040">UC040 - Fazer Pagamento com Cartão de Crédito</a>
+### <a name="UC040">UC040 - Pagar com Cartão de Crédito</a>
 
-**Título**| <a name='pagamento_cartao_credito'>Fazer pagamento com cartão de crédito</a> |
+**Título**| <a name='pagamento_cartao_credito'>Pagar com cartão de crédito</a> |
 -|-
 **Descrição**| Esta funcionalidade é responsável por permitir o usuário a fazer o pagamento da sua assinatura usando cartão de crédito.
 **Ator(es)**| [Usuário.](./Léxicos#usuario)
@@ -35,8 +35,8 @@
 **Fluxo de exceção**| <b>[FE01]</b> <br/> Caso o catão de crédito seja inválido, o pagamento não poderá ser efetuado
 ---
 
-### <a name="UC041">UC041 - Fazer Pagamento com Cartão de Débito</a>
-**Título**| <a name='pagamento_cartao_debito'>Fazer pagamento com cartão de débito</a> |
+### <a name="UC041">UC041 - Pagar com Cartão de Débito</a>
+**Título**| <a name='pagamento_cartao_debito'>Pagar com cartão de débito</a> |
 -|-
 **Descrição**| Esta funcionalidade é responsável por permitir o usuário a fazer o pagamento da sua assinatura usando cartão de débito.
 **Ator(es)**| [Usuário.](./Léxicos#usuario)
@@ -47,8 +47,8 @@
 **Fluxo de exceção**| <b>[FE01]</b> <br/> Caso o catão de débito seja inválido, o pagamento não poderá ser efetuado
 ---
 
-### <a name="UC042">UC042 - Fazer Pagamento por Débito em conta</a>
-**Título**| <a name='pagamento_conta'>Fazer pagamento por débito em conta</a> |
+### <a name="UC042">UC042 - Pagar por Débito em conta</a>
+**Título**| <a name='pagamento_conta'>Pagar por débito em conta</a> |
 -|-
 **Descrição**| Esta funcionalidade é responsável por permitir o usuário a fazer o pagamento da sua assinatura usando débito em conta.
 **Ator(es)**| [Usuário.](./Léxicos#usuario)
@@ -59,8 +59,8 @@
 **Fluxo de exceção**| <b>[FE01]</b> <br/> Caso a conta bancária seja inválida ou não tenha saldo suficiente, o pagamento não poderá ser efetuado
 ---
 
-### <a name="UC043">UC043 - Fazer Pagamento por Cartão pré-pago</a>
-**Título**| <a name='pagamento_pre-pago'>Fazer pagamento por cartão pré-pago</a> |
+### <a name="UC043">UC043 - Pagar com Cartão pré-pago</a>
+**Título**| <a name='pagamento_pre-pago'>Pagar com cartão pré-pago</a> |
 -|-
 **Descrição**| Esta funcionalidade é responsável por permitir o [usuário](./Léxicos#usuario) a fazer o pagamento da sua assinatura cartão pré-pago
 **Ator(es)**| [Usuário.](./Léxicos#usuario)
@@ -73,13 +73,13 @@
 
 ### <a name="UC026">UC026 - Renovar Assinatura</a>
 
-**Título**| <a name='renovaras'>Renovar assinatura</a> |
+**Título**| <a name='renovaras'>Renovar [assinatura](./Léxicos#assinatura) </a> |
 -|-
-**Descrição**| Esta funcionalidade é responsável por permitir o [usuário](./Léxicos#usuario) renovar sua assinatura
+**Descrição**| Esta funcionalidade é responsável por permitir o [usuário](./Léxicos#usuario) renovar sua [assinatura](./Léxicos#assinatura) 
 **Ator(es)**| [Usuário.](./Léxicos#usuario)
 **Pré-condições**| [Usuário](./Léxicos#usuario) deve estar logado na aplicação<br/> [Usuário](./Léxicos#usuario) deve estar conectado à internet<br/> [Usuário](./Léxicos#usuario) deve estar em seu perfil<br/> [Usuário](./Léxicos#usuario) deve possuir meio de pagamento válido
 **Pós-condições**| [Usuário](./Léxicos#usuario) poderá continuar utilizando o serviço |
-**Fluxo Principal**| <b>[FP01]Este fluxo se inicia quando o usuário deseja renovar a assinatura do serviço:</b> <br/>1. [Usuário](./Léxicos#usuario) deve acessar a sessão de pagamento<br/>2. [Usuário](./Léxicos#usuario) deve informar um método de pagamento válido<b>[FE01]</b><br/>3. O método de pagamento será salvo<b>[FA01]</b><br/>4. A Assinatura é realizada automaticamente em um tempo definido  <b>[FA01]</b>
+**Fluxo Principal**| <b>[FP01]Este fluxo se inicia quando o usuário deseja renovar a [assinatura](./Léxicos#assinatura) do serviço:</b> <br/>1. [Usuário](./Léxicos#usuario) deve acessar a sessão de pagamento<br/>2. [Usuário](./Léxicos#usuario) deve informar um método de pagamento válido<b>[FE01]</b><br/>3. O método de pagamento será salvo<b>[FA01]</b><br/>4. A [Assinatura](./Léxicos#assinatura) é realizada automaticamente em um tempo definido  <b>[FA01]</b>
 **Fluxo Alternativo**| <b>[FA01]</b> <br/> Caso o método de pagamento não seja salvo, os passos 1 e 2 do fluxo principal deverão ser feitos periodicamente
 **Fluxo de exceção**| <b>[FE01]</b> <br/> Caso o método de pagamento seja inválido, a renovação não poderá ser efetuada
 ---
