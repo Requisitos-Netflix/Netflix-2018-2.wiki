@@ -6,6 +6,7 @@
 - [UC04 - Alterar dublagem do *Streaming*](#UC04)
 - [UC05 - Assistir Trailer](#UC05)
 - [UC06 - Alterar qualidade do player na plataforma web](#UC06)
+- [UC07 - Alterar qualidade do player na plataforma mobile](#UC07)
 
 ### <a name="UC01">UC 01 - Assistir Vídeo Por [*Streaming*](./Léxicos#streaming)</a>
 | | |  
@@ -57,11 +58,21 @@
 **Título**| <a name='UC06'>UC06 - Alterar qualidade do [player](./Léxicos#player) na [plataforma web](./Léxicos#web)</a>| 
 -|-
 **Descrição**| E a funcionalidade onde é  possivel o [usuário](./Léxicos#usuario) definir previamente a qualidade do [streaming](./Léxicos#streaming) independente da qualidade de conexão, definindo para todos os [streaming](./Léxicos#streaming) que for assistir. 
-**Ator(es)**| [Usuário.](./Léxicos#usuario),[plataforma web](./Léxicos#web).
+**Ator(es)**| [Usuário](./Léxicos#usuario),[plataforma web](./Léxicos#web).
 **Pré-condições**| [Usuário](./Léxicos#usuario) deve estar logado na aplicação <br/> [Usuário](./Léxicos#usuario) deve estar conectado à internet <br/> [Usuário](./Léxicos#usuario) deve estar em seu [perfil](./Léxicos#perfil)<br/>
 **Pós-condições**| [Usuário](./Léxicos#usuario) assitirá o [trailer](./Léxicos#trailer) do [filme](./Léxicos#filme), [série](./Léxicos#série) ou [documentário](./Léxicos#documentario) desejado |
-**Fluxo Principal**| <b>[FP01]Este fluxo se inicia quando o [usuário](./Léxicos#usuario) deseja definirpara uma pela [plataforma web](./Léxicos#web) a qualidade desejada:</b> <br/> 1. [Usuário](./Léxicos#usuario) deve entrar nas configurações da [Conta](./Léxicos#conta). <br/> 2. O [Usuario](./Léxicos#usuario) deve entrar em configurações de reprodução.<br/>3. O [Usuario](./Léxicos#usuario) seleciona entre qualidade automática, baixa, média e alta. <b>[FE01]</b><br/>4. O [Usuario](./Léxicos#usuario) clica em salvar.<b>[FA01]</b>
+**Fluxo Principal**| <b>[FP01]Este fluxo se inicia quando o [usuário](./Léxicos#usuario) deseja definir pela [plataforma web](./Léxicos#web) a qualidade desejada:</b> <br/> 1. [Usuário](./Léxicos#usuario) deve entrar nas configurações da [Conta](./Léxicos#conta). <br/> 2. O [Usuario](./Léxicos#usuario) deve entrar em configurações de reprodução.<br/>3. O [Usuario](./Léxicos#usuario) seleciona entre qualidade automática, baixa, média e alta. <b>[FE01]</b><br/>4. O [Usuario](./Léxicos#usuario) clica em salvar.<b>[FA01]</b>
 **Fluxo Alternativo**| <b>[FA01]</b> <br/> [Usuario](./Léxicos#usuario) clica no botão cancelar. <br /> [FA02]</b> <br/> [Usuario](./Léxicos#usuario) clica em outro botão e sai da página sem salvar.
 **Fluxo de exceção**| <b>[FE01]</b> <br/> [Usuario](./Léxicos#usuario) não possuir velocidade de internet boa o bastante para manter a qualidade do [streaming](./Léxicos#streaming) e acabar sem reprodução até carregar o video com a qualidade pré-definida.<br/>[FE02]</b> <br/> [Usuario](./Léxicos#usuario) definir a qualidade como automática.
 ---
 
+**Título**| <a name='UC07'>UC07 - Alterar qualidade do [player](./Léxicos#player) na [plataforma mobile](./Léxicos#mobile)</a>| 
+-|-
+**Descrição**| E a funcionalidade onde é  possivel o [usuário](./Léxicos#usuario) definir previamente a qualidade do [streaming](./Léxicos#streaming) independente da qualidade de conexão, definindo para todos os [streaming](./Léxicos#streaming) que for assistir. 
+**Ator(es)**| [Usuário](./Léxicos#usuario),[plataforma mobile](./Léxicos#mobile).
+**Pré-condições**| [Usuário](./Léxicos#usuario) deve estar logado na aplicação <br/> [Usuário](./Léxicos#usuario) deve estar conectado à internet <br/> [Usuário](./Léxicos#usuario) deve estar em seu [perfil](./Léxicos#perfil)<br/>
+**Pós-condições**| [Usuário](./Léxicos#usuario) assitirá o [trailer](./Léxicos#trailer) do [filme](./Léxicos#filme), [série](./Léxicos#série) ou [documentário](./Léxicos#documentario) desejado |
+**Fluxo Principal**| <b>[FP01]Este fluxo se inicia quando o [usuário](./Léxicos#usuario) deseja definir pela [plataforma mobile](./Léxicos#mobile) a qualidade desejada:</b> <br/> 1. [Usuário](./Léxicos#usuario) deve entrar nas configurações da [Conta](./Léxicos#conta). <br/> 2. O [Usuario](./Léxicos#usuario) deve entrar em configurações de reprodução.<br/>3. O [Usuario](./Léxicos#usuario) seleciona entre qualidade automática, baixa, média e alta. <b>[FE01]</b><br/>4. O [Usuario](./Léxicos#usuario) clica em salvar.<b>[FA01]</b>
+**Fluxo Alternativo**| <b>[FA01]</b> <br/> [Usuario](./Léxicos#usuario) clica no botão cancelar. <br /> [FA02]</b> <br/> [Usuario](./Léxicos#usuario) clica em outro botão e sai da página sem salvar.
+**Fluxo de exceção**| <b>[FE01]</b> <br/> [Usuario](./Léxicos#usuario) não possuir velocidade de internet boa o bastante para manter a qualidade do [streaming](./Léxicos#streaming) e acabar sem reprodução até carregar o video com a qualidade pré-definida.<br/>[FE02]</b> <br/> [Usuario](./Léxicos#usuario) definir a qualidade como automática.
+---
