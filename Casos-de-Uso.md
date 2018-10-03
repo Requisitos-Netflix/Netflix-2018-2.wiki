@@ -38,7 +38,7 @@
 * [Gerenciar conta e perfil](./Gerenciar-Conta-e-Perfil)
 * [Pagamento](./Pagamento)
 * [Downloads](./Downloads)
-* [Reprodução de Vídeo](./ReproducaoVideo)
+* [Reprodução de Vídeo](./Reprodução-de-Vídeo)
 * [Títulos](./Titulos)
 
 ## 4. <a name="4">Conclusão</a>
