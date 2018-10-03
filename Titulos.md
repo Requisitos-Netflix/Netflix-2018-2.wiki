@@ -34,6 +34,17 @@
 **Fluxo de Exceção**| **[FE01]Este fluxo se inicia quando o [usuário](./Léxicos#usuario) pesquisa [títulos](./Léxicos#titulo) inexistentes no [catálogo](./Léxicos#catalogo) do [Netflix](./Léxicos#netflix):**<br> No passo 4 do FP01, o [usuário](./Léxicos#usuario) obtém como retorno uma página com [títulos](./Léxicos#titulo) semelhantes ao pesquisado, mas não é exatamente o desejado.
 ---
 
+### <a name="UC31">UC31 - Ver a descrição de um [Títulos](./Léxicos#titulo) </a>
+| | |  
+-|-
+**Descrição**| Descrever o processo realizado por um [usuário](./Léxicos#usuario) da [Netflix](./Léxicos#netflix) para ver a descrição de um [filme](./Léxicos#filme), [série](./Léxicos#série) ou [documentario](./Léxicos#documentario).
+**Ator(es)**| [Usuário](./Léxicos#usuario).
+**Pré-condições**| Acesso à internet, acesso a [Netflix](./Léxicos#netflix), estar logado, possuir um [perfil](./Léxicos#perfil) na [conta](./Léxicos#conta).
+**Pós-condições**| [Usuário](./Léxicos#usuario) acessando a descrição do [título](./Léxicos#titulo) desejado.
+**Fluxo Principal**| **[FP01]Este fluxo se inicia quando o [usuário](./Léxicos#usuario) deseja visualizar a descrição de um [título](./Léxicos#titulo) da [Netflix](./Léxicos#netflix):** <br>1. [Usuário](./Léxicos#usuario) acessa a [Netflix](./Léxicos#netflix);<br>2. [Usuário](./Léxicos#usuario) escolhe o seu [perfil](./Léxicos#perfil) na [conta](./Léxicos#conta) da [Netflix](./Léxicos#netflix);<br>3. [Usuário](./Léxicos#usuario) escolhe o [título](./Léxicos#titulo) [pesquisando pelo nome](#U010);<b>[FA01]</b><br>4. [Usuário](./Léxicos#usuario) clica na seta para baixo que fica visivel ao passar o mouse na imagem do [título](./Léxicos#titulos);<br>5. O [usuário](./Léxicos#usuario) vê a descrição do [filme](./Léxicos#filme), [série](./Léxicos#série) ou [documentário](./Léxicos#documentario).   
+**Fluxo Alternativo**|**[FA01]**<br>O [usuário](./Léxicos#usuario) encontra o [título](./Léxicos#titulo) na página inicial do [catálogo](./Léxicos#catalogo).
+---
+
 ### <a name= "UC16">UC16 - Classificar Título</a>
 |||
 |--|--|

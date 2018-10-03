@@ -21,6 +21,7 @@
 |03/10/2018|   1.7    |  Adição do UC de Compartilhar título | Vitor Leal |
 |03/10/2018|   1.8    |  Adição do UC de Classificar título | Vitor Leal |
 |03/10/2018|   1.9    |  Adição do UC de Mudar Senha | Vitor Leal |
+|03/10/2018|   2.0    |  Adição do UC de ver a descrição de um título | Gabriela Guedes|
 
 # Sumário
 ----------------
