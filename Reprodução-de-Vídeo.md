@@ -7,6 +7,7 @@
 - [UC05 - Assistir Trailer](#UC05)
 - [UC06 - Alterar qualidade do player na plataforma web](#UC06)
 - [UC07 - Alterar qualidade do player na plataforma mobile](#UC07)
+- [UC08 - Utilizar a função de Audiodescrição](#UC08)
 
 ### <a name="UC01">UC 01 - Assistir Vídeo Por [*Streaming*](./Léxicos#streaming)</a>
 | | |  
@@ -75,4 +76,15 @@
 **Fluxo Principal**| <b>[FP01]Este fluxo se inicia quando o [usuário](./Léxicos#usuario) deseja definir pela [plataforma mobile](./Léxicos#mobile) a qualidade desejada:</b> <br/> 1. [Usuário](./Léxicos#usuario) deve entrar nas configurações da [Conta](./Léxicos#conta). <br/> 2. O [Usuario](./Léxicos#usuario) deve entrar em configurações de reprodução.<br/>3. O [Usuario](./Léxicos#usuario) seleciona entre qualidade automática, baixa, média e alta. <b>[FE01]</b><br/>4. O [Usuario](./Léxicos#usuario) clica em salvar.<b>[FA01]</b>
 **Fluxo Alternativo**| <b>[FA01]</b> <br/> [Usuario](./Léxicos#usuario) clica no botão cancelar. <br /> [FA02]</b> <br/> [Usuario](./Léxicos#usuario) clica em outro botão e sai da página sem salvar.
 **Fluxo de exceção**| <b>[FE01]</b> <br/> [Usuario](./Léxicos#usuario) não possuir velocidade de internet boa o bastante para manter a qualidade do [streaming](./Léxicos#streaming) e acabar sem reprodução até carregar o video com a qualidade pré-definida.<br/>[FE02]</b> <br/> [Usuario](./Léxicos#usuario) definir a qualidade como automática.
+---
+
+**Título**| <a name='UC08'>UC08 - Utilizar a função de [Audiodescrição](./Léxicos#Audiodescricao)</a>| 
+-|-
+**Descrição**| E a funcionalidade que permite o [usuário](./Léxicos#usuario) utilizar a [Audiodescrição](./Léxicos#Audiodescricao) durante o [streaming](./Léxicos#streaming) como forma de acessibilidade ao conteúdo. 
+**Ator(es)**| [Usuário](./Léxicos#usuario).
+**Pré-condições**| [Usuário](./Léxicos#usuario) deve estar logado na aplicação <br/> [Usuário](./Léxicos#usuario) deve estar conectado à internet <br/> [Usuário](./Léxicos#usuario) deve estar em seu [perfil](./Léxicos#perfil)<br/>
+**Pós-condições**| [Usuário](./Léxicos#usuario) assitirá o [trailer](./Léxicos#trailer), [filme](./Léxicos#filme), [série](./Léxicos#série) ou [documentário](./Léxicos#documentario) desejado com a [Audiodescrição](./Léxicos#Audiodescricao)|
+**Fluxo Principal**| <b>[FP01]Este fluxo se inicia quando o [usuário](./Léxicos#usuario) deseja ativar a [Audiodescrição](./Léxicos#Audiodescricao):</b> <br/> 1. [Usuário](./Léxicos#usuario) deve iniciar o [streaming](./Léxicos#streaming) do conteúdo desejado. <br/> 2. O [Usuario](./Léxicos#usuario) deve entrar em configurações de reprodução.<br/>3. O [Usuario](./Léxicos#usuario) habilita a [Audiodescrição](./Léxicos#Audiodescricao). <b>[FE01]</b><br/>4. O [Usuario](./Léxicos#usuario) clica em salvar.<b>[FA01]</b>
+**Fluxo Alternativo**| <b>[FA01]</b> <br/> [Usuario](./Léxicos#usuario) clica no botão cancelar. <br /> [FA02]</b> <br/> [Usuario](./Léxicos#usuario) clica em outro botão e sai da página sem salvar.
+**Fluxo de exceção**| <b>[FE01]</b> <br/> [Usuario](./Léxicos#usuario) não consegue utilizar a [Audiodescrição](./Léxicos#Audiodescricao) caso o [streaming](./Léxicos#streaming) selecionado não possua essa opção.
 ---
