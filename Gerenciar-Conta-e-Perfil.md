@@ -14,11 +14,11 @@
 
 ---
 <br/>
-### UC01 - <a name='cadastrar'>Cadastrar [Conta](./Léxicos#conta) no [Netflix](./Léxicos#netflix)</a>
+### **UC01 - <a name='cadastrar'>Cadastrar [Conta](./Léxicos#conta) no [Netflix](./Léxicos#netflix)</a>**
 ----------------
 
-| |  
--|-
+|||
+|--|--|
 **Descrição**| Processo realizado por um não [Usuario](./Léxicos#usuario) do [Netflix](./Léxicos#netflix), que quer se cadastrar no sistema.
 **Ator(es)**| Não [Usuario](./Léxicos#usuario)
 **Pré-condições**| Acesso à internet, acesso ao [Netflix](./Léxicos#netflix) e não pode ter o email já vinculado à uma [Conta](./Léxicos#conta) do [Netflix](./Léxicos#netflix).
@@ -32,8 +32,8 @@
 ### UC02 - <a name='login'>Fazer [login](./Léxicos#login) no [Netflix](./Léxicos#netflix)</a>
 ----------------
 
-| |  
--|-
+|||
+|--|--|
 **Descrição**|Descrever o processo realizado por um [Usuario](./Léxicos#usuario) do [Netflix](./Léxicos#netflix), que quer fazer [login](./Léxicos#login) no sistema.
 **Ator(es)**| [Usuario](./Léxicos#usuario)
 **Pré-condições**| Acesso à internet, acesso ao [Netflix](./Léxicos#netflix) e estar [cadastrado](#cadastrar) no [Netflix](./Léxicos#netflix).
@@ -48,8 +48,8 @@
 ### UC03 - <a name='perfil'>Criar um [Perfil](./Léxicos#perfil)</a>
 ----------------
 
-| |  
--|-
+|||
+|--|--|
 **Descrição**| Processo realizado por um [usuario](./Léxicos#usuario) do [Netflix](./Léxicos#netflix), que quer criar um [Perfil](./Léxicos#perfil).
 **Ator(es)**| [Usuario](./Léxicos#usuario)
 **Pré-condições**| Acesso à internet, acesso ao [Netflix](./Léxicos#netflix), estar [logado](./Léxicos#login) no [Netflix](./Léxicos#netflix) e haver no máximo 5 [Perfis](./Léxicos#perfil) já cadastrados na [Conta](./Léxicos#conta).
@@ -62,8 +62,8 @@
 ### UC04 - <a name='sperfil'>Selecionar [Perfil](./Léxicos#perfil)</a>
 ----------------
 
-| |  
--|-
+|||
+|--|--|
 **Objetivo**| Descrever o processo realizado por um [Usuario](./Léxicos#usuario) do [Netflix](./Léxicos#netflix), que quer escolher o [Perfil](./Léxicos#perfil) que vai ser usado na sessão.
 **Ator(es)**| [Usuario](./Léxicos#usuario)
 **Pré-condições**| Acesso à internet, acesso ao [Netflix](./Léxicos#netflix), estar logado e possuir um [Perfil](./Léxicos#perfil) na [Conta](./Léxicos#conta).
@@ -75,8 +75,8 @@
 </br>
 ### UC05 - <a name='sperfil'>Editar [Perfil](./Léxicos#perfil)</a>
 
-| |  
--|-
+|||
+|--|--|
 **Objetivo**| Descrever o processo realizado por um [usuario](./Léxicos#usuario) do [Netflix](./Léxicos#netflix), que quer editar um [Perfil](./Léxicos#perfil) no [Netflix](./Léxicos#netflix).
 **Ator(es)**| [Usuario](./Léxicos#usuario)
 **Pré-condições**| Acesso à internet, acesso ao [Netflix](./Léxicos#netflix), estar logado e possuir um [Perfil](./Léxicos#perfil) na [Conta](./Léxicos#conta).
@@ -86,13 +86,10 @@
 **Fluxo de Exceção**| **[FE01] Verificação de conexão à internet.**<br/>Nos passos 1, 4 e 10 e do fluxo principal a aplicação verifica se o [usuario](./Léxicos#usuario) está conectado a internet, se não, o sistema não permitirá o [login](./Léxicos#login) na aplicação.
 
 
-## Especificação de casos de uso
-#### Sumário
-- [UC03 - Acessar seção kids](#UC03)
 
 ### **UC06 - <a name='cancelar'>Cancelar [conta](./Léxicos#conta)</a>**
-| |
--|-
+|||
+|--|--|
 **Descrição**| [Usuario](./Léxicos#usuario) deseja cancelar sua [Conta](./Léxicos#conta) no netflix.
 **Ator(es)**| [Usuario](./Léxicos#usuario), Netflix.
 **Pré-condições**| Acesso à internet, acesso ao Netflix, estar logado e possuir um [Perfil](./Léxicos#perfil) na [Conta](./Léxicos#conta).
@@ -111,15 +108,3 @@
 |**Pós-condições**|[Perfil](./Léxicos#perfil) é excluido|
 |**Fluxo principal**|  Este fluxo se inicia quando o [usuário](./Léxicos#usuario) deseja excluir um [perfil](./Léxicos#perfil):<br>[Usuário](./Léxicos#usuario) deve abrir o menu lateral. <br>[Usuário](./Léxicos#usuario) deve clicar em gerenciar perfis<br>[Usuário](./Léxicos#usuario) deve clicar no [perfil](./Léxicos#perfil) a ser excluido<br>[Usuário](./Léxicos#usuario) deve clicar em excluir [perfil](./Léxicos#perfil) e confirmar a exclusão**[FE01]**|
 |**Fluxo de exceção**|**[FE01] Verificação da quantidade de perfis**<br>No passo 4 do fluxo principal a aplicação verificará se o [usuário](./Léxicos#usuario) possui mais de um [perfil](./Léxicos#perfil), se não, o sistema ocultará a opção de excluir [perfil](./Léxicos#perfil).|
----
-
-**Título**| <a name="UC03">UC03 -Acessar seção kids</a>|
--|-
-**Descrição**| Este caso de uso descreve o processo realizado por um [usuário](./Léxicos#usuario) do [Netflix](./Léxicos#netflix) que deseja acessar o perfil que contém apenas determinados [filmes](./Léxicos#filme) ou  [séries](./Léxicos#série) [infantis](./Léxicos#perfil_infantil).
-**Ator(es)**| [Usuario](./Léxicos#usuario), [Netflix](./Léxicos#netflix).
-**Pré-condições**| Acesso à internet, acesso ao [Netflix](./Léxicos#netflix).
-**Pós-condições**| [Usuário](./Léxicos#usuario) estará em um [perfil](./Léxicos#perfil) somente com [contéudo infantil](./Léxicos#perfil_infantil).
-**Fluxo Principal**| **[FP01]Este fluxo se inicia quando o [usuário](./Léxicos#usuario) deseja acessar [seção kids](./Léxicos#Secao_kids):** <br>**[FE01]**1. [Usuário](./Léxicos#usuario) entra com e-mail e senha na aplicação;<br>**[FA01]**2. [Usuário](./Léxicos#usuario) escolhe o [perfil](./Léxicos#perfil) de [usuário](./Léxicos#usuario) [infantil](./Léxicos#perfil_infantil) da [conta](./Léxicos#conta);  
-**Fluxo Alternativo**| **[FA01]Este fluxo se inicia quando o usuário deseja acessar contéudo infantil:** <br>No segundo passo do FP01, o [usuário](./Léxicos#usuario) pode escolher ou criar outro [perfil](./Léxicos#perfil) que não seja o [infantil](./Léxicos#perfil_infantil);<b />
-**Fluxo de Exceção**| **[FE01] [Usuário](./Léxicos#usuario) Não consegue fazer [login](./Léxicos#login) na [netflix](./Léxicos#netflix) por conta de falta de conexão**<br>No passo 1 do FP01 o [usuário](./Léxicos#usuario) pode não conseguir conexão para completar o [login](./Léxicos#login).
----
