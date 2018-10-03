@@ -1,3 +1,14 @@
+## Especificação de casos de uso
+#### Sumário
+- [UC039 - Fazer Pagamento](#UC039)
+- [UC040 - Fazer Pagamento com Cartão de Crédito](#UC040)
+- [UC041 - Fazer Pagamento com Cartão de Débito](#UC041)
+- [UC042 - Fazer Pagamento por Débito em Conta](#UC04)
+- [UC026 - Renovar Assinatura](#UC026)
+- [UC013 - Alterar Pacote de Assinatura](#UC013)
+
+### <a name="UC039">Fazer Pagamento </a>
+
 **Título**| <a name='fazer_pagamento'>Fazer pagamento</a> |
 -|-
 **Descrição**| Esta funcionalidade é responsável por permitir o usuário a fazer o pagamento da sua assinatura.
@@ -8,6 +19,8 @@
 **Fluxo Alternativo**| <b>[FA01]</b> <br/> Caso o método de pagamento não seja salvo, os passos 1 e 2 do fluxo principal deverão ser feitos periodicamente<br/>
 **Fluxo de exceção**| <b>[FE01]</b> <br/> Caso o método de pagamento seja inválido, o pagamento não poderá ser efetuado
 ---
+
+### <a name="UC040">Fazer Pagamento com Cartão de Crédito</a>
 
 **Título**| <a name='pagamento_cartao_credito'>Fazer pagamento com cartão de crédito</a> |
 -|-
@@ -20,6 +33,7 @@
 **Fluxo de exceção**| <b>[FE01]</b> <br/> Caso o catão de crédito seja inválido, o pagamento não poderá ser efetuado
 ---
 
+### <a name="UC041">Fazer Pagamento com Cartão de Débito</a>
 **Título**| <a name='pagamento_cartao_debito'>Fazer pagamento com cartão de débito</a> |
 -|-
 **Descrição**| Esta funcionalidade é responsável por permitir o usuário a fazer o pagamento da sua assinatura usando cartão de débito.
@@ -30,6 +44,21 @@
 **Fluxo Alternativo**| <b>[FA01]</b> <br/> Caso o método de pagamento não seja salvo, os passos 1 e 2 do fluxo principal deverão ser feitos periodicamente<br/>
 **Fluxo de exceção**| <b>[FE01]</b> <br/> Caso o catão de débito seja inválido, o pagamento não poderá ser efetuado
 ---
+
+### <a name="UC042">Fazer Pagamento por Débito em conta</a>
+
+**Título**| <a name='pagamento_conta'>Fazer pagamento por débito em conta</a> |
+-|-
+**Descrição**| Esta funcionalidade é responsável por permitir o usuário a fazer o pagamento da sua assinatura usando débito em conta.
+**Ator(es)**| [Usuário.](./Léxicos#usuario)
+**Pré-condições**| Usuário deve ter criado uma conta no [Netflix](./Léxicos#netflix).<br/> Usuário deve estar conectado à internet<br/> Usuário deve possuir uma conta bancária
+**Pós-condições**| Usuário efetuará o pagamento usando o débito automatico em conta bancária|
+**Fluxo Principal**| <b>[FP01]Este fluxo se inicia quando o usuário realiza o cadastro e deseja fazer o pagamento do serviço usando débito em conta:</b> <br/>1. Usuário deve escolher a opção de pagamanto por débito em conta <br/>2. Usuário deve informar os dados da sua conta bancária<b>[FE01]</b><br/>3. Os dados da conta bancária serão salvos<b>[FA01]</b><br/>4. O pagamento é realizada automaticamente em um tempo definido <b>[FA01]</b>
+**Fluxo Alternativo**| <b>[FA01]</b> <br/> Caso o método de pagamento não seja salvo, os passos 1 e 2 do fluxo principal deverão ser feitos periodicamente<br/>
+**Fluxo de exceção**| <b>[FE01]</b> <br/> Caso a conta bancária seja inválida ou não tenha saldo suficiente, o pagamento não poderá ser efetuado
+---
+
+### <a name="UC026">Renovar Assinatura</a>
 
 **Título**| <a name='renovaras'>Renovar assinatura</a> |
 -|-
@@ -42,6 +71,7 @@
 **Fluxo de exceção**| <b>[FE01]</b> <br/> Caso o método de pagamento seja inválido, a renovação não poderá ser efetuada
 ---
 
+### <a name="UC013">Alterar Assinatura</a>
 
 **Título**| <a name='assinatura'>Alterar [pacote](./Léxicos#pacotes) da [Assinatura](./Léxicos#assinatura)</a>|
 -|-
