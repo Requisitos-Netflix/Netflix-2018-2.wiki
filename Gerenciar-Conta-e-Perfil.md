@@ -46,7 +46,7 @@
 **Pós-condições**| [Usuario](./Léxicos#usuario) [logado](./Léxicos#login) no sistema.
 **Fluxo Principal**| **[FP01] Este fluxo se inicia quando o [usuario](./Léxicos#usuario) deseja realizar [login](./Léxicos#login) na aplicação:**<br/>**1.**  [Usuario](./Léxicos#usuario) insere email e senha usados durante o [cadastro](#cadastrar).<br/> **2.** [Usuário](./Léxicos#usuario) clica em "Entrar"**[FE01]**
 **Fluxo Alternativo** |**[FA01] [Usuario](./Léxicos#usuario) faz o login com sua [conta](./Léxicos#conta) do Facebook.** **[FE01]**<br/>No passo 1 do fluxo principal o [usuario](./Léxicos#usuario) tem a opção de entrar com seu Facebook caso ele tenha escolhido durante o [cadastro](#cadastrar) e retorna ao fluxo principal no passo 2.
-**Fluxo de Exceção**| **[FE01] Verificação de conexão à internet.**<br/>No passo 2 do fluxo principal e no 1 do fluxo alternativo, a aplicação verifica se o [usuario](./Léxicos#usuario) está conectado a internet, se não, o sistema não permitirá o [login](./Léxicos#login) na aplicação.
+**Fluxo de Exceção**| **[FE01] Verificação de conexão à internet.**<br/>No passo 2 do fluxo principal e no 1 do fluxo alternativo, a aplicação verifica se o [usuario](./Léxicos#usuario) está conectado a internet, se não, o sistema não permitirá o [login](./Léxicos#login) na aplicação. <br/>**[FE02] [Conta](./Léxicos#conta) não existente.**<br/>No passo 2 do fluxo principal e no 1 do fluxo alternativo, a aplicação verifica se o [usuario](./Léxicos#usuario) está [cadastrado](#cadastrar), se não, o sistema não permitirá o [login](./Léxicos#login) na aplicação.
 
 ---
 <br/>
