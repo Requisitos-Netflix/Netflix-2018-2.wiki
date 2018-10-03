@@ -1,4 +1,4 @@
-![imagem](https://i.imgur.com/Fl5H75I.png)
+![imagem](https://raw.githubusercontent.com/Requisitos-Netflix/Netflix-2018-2/master/imagens/Diagrama%20de%20UC/casosdeuso_gerenciar-conta_zoom.jpg)
 
 # Especificação de casos de uso
 ---
