@@ -14,7 +14,7 @@
 - UC09 - [Sair da Netflix](#UC09)
 - UC020 - [Acessar seção kids](#UC020)
 - UC021 - [Historico de reprodução do perfil](#UC021)
-- UC022 - [Mudar Senha](#U22)
+- UC022 - [Mudar Senha](#UC22)
 - UC023 - [Inicio de controle parental](#UC023)
 
 ---
