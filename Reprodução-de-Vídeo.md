@@ -13,11 +13,11 @@
 **Título**| <a name="UC007">UC007 - Assistir Vídeo Por [*Streaming*](./Léxicos#streaming)</a>|
 -|-
 **Descrição**| Este caso de uso descreve o processo realizado por um [usuário](./Léxicos#usuario) do [Netflix](./Léxicos#netflix) que deseja assistir determinado [filme](./Léxicos#filme), [série](./Léxicos#série) ou [documentário](./Léxicos#documentario).
-**Ator(es)**| [Usuário](./Léxicos#usuario).
+**Ator(es)**| [Usuário](./Léxicos#usuario),[Netflix](./Léxicos#netflix).
 **Pré-condições**| Acesso à internet, acesso ao [Netflix](./Léxicos#netflix), estar logado, possuir um [perfil](./Léxicos#perfil) na [conta](./Léxicos#conta).
 **Pós-condições**| [Usuário](./Léxicos#usuario) usando o [perfil](./Léxicos#perfil) escolhido.
-**Fluxo Principal**| **[FP01]Este fluxo se inicia quando o [usuário](./Léxicos#usuario) deseja assistir um [filme](./Léxicos#filme):** <br>1. [Usuário](./Léxicos#usuario) entra com e-mail e senha na aplicação;<br>2. [Usuário](./Léxicos#usuario) escolhe um [perfil](./Léxicos#perfil) de [usuário](./Léxicos#usuario) da [conta](./Léxicos#conta);<br>3. [Usuário](./Léxicos#usuario) seleciona um [filme](./Léxicos#filme) a ser assistido;<br>4. O [filme](./Léxicos#filme) é reproduzido.   
-**Fluxo Alternativo**| **[FA01]Este fluxo se inicia quando o usuário deseja assistir uma [série](./Léxicos#série):** <br>No terceiro passo do FP01, o [usuário](./Léxicos#usuario) pode escolher uma [série](./Léxicos#série) dentro do [catálogo](./Léxicos#catalogo) do [Netflix](./Léxicos#netflix);<br>[Usuário](./Léxicos#usuario) seleciona [episódio](./Léxicos#episodio) da [série](./Léxicos#série) que deseja assistir;<br>[Episódio](./Léxicos#episodio) é reproduzido.
+**Fluxo Principal**| **[FP01]Este fluxo se inicia quando o [usuário](./Léxicos#usuario) deseja assistir um [contéudo](./Léxicos#conteudo):** <br>1. [Usuário](./Léxicos#usuario) entra com e-mail e senha na aplicação;<br>2. [Usuário](./Léxicos#usuario) escolhe um [perfil](./Léxicos#perfil) de [usuário](./Léxicos#usuario) da [conta](./Léxicos#conta);<br>3. [Usuário](./Léxicos#usuario) seleciona um [contéudo](./Léxicos#conteudo) a ser assistido;<br>4. O [contéudo](./Léxicos#conteudo) é reproduzido.    
+**Fluxo Alternativo**| **[FA01]Este fluxo se inicia quando o usuário deseja assistir uma [série](./Léxicos#série):** <br>No terceiro passo do FP01, o [usuário](./Léxicos#usuario) pode escolher uma [série](./Léxicos#série) dentro do [catálogo](./Léxicos#catalogo) do [Netflix](./Léxicos#netflix);<br>[Usuário](./Léxicos#usuario) seleciona [episódio](./Léxicos#episodio) da [série](./Léxicos#série) que deseja assistir;<br>[Episódio](./Léxicos#episodio) é reproduzido. <br>**[FA02]Este fluxo se inicia quando o [usuário](./Léxicos#usuario) deseja assistir um [filme](./Léxicos#filme):** <br>1. [Usuário](./Léxicos#usuario) entra com e-mail e senha na aplicação;<br>2. [Usuário](./Léxicos#usuario) escolhe um [perfil](./Léxicos#perfil) de [usuário](./Léxicos#usuario) da [conta](./Léxicos#conta);<br>3. [Usuário](./Léxicos#usuario) seleciona um [filme](./Léxicos#filme) a ser assistido;<br>4. O [filme](./Léxicos#filme) é reproduzido.    
 **Fluxo de Exceção**| **[FE01]Rede utilizada restringir a reprodução do vídeo por [*streaming*](./Léxicos#streaming)**<br>No passo 4 do FP01 e FA01, o vídeo não é reproduzido e uma mensagem de erro é apresentada.<br/>**[FE02]Vídeo restrito por [controle parental](./Léxicos#controle_dos_pais) que só pode ser acessado via [PIN](./Léxicos#pin).**<br>No passo 4 do FP01 e FA01, o vídeo não é reproduzido enquanto o [PIN](./Léxicos#pin) não for digitado.
 ---
 
@@ -57,7 +57,7 @@
 **Título**| <a name='UC017'>UC017 - Alterar qualidade do [player](./Léxicos#player) na [plataforma web](./Léxicos#web)</a>| 
 -|-
 **Descrição**| E a funcionalidade onde é  possivel o [usuário](./Léxicos#usuario) definir previamente a qualidade do [streaming](./Léxicos#streaming) independente da qualidade de conexão, definindo para todos os [streaming](./Léxicos#streaming) que for assistir. 
-**Ator(es)**| [Usuário](./Léxicos#usuario),[plataforma web](./Léxicos#web).
+**Ator(es)**| [Usuário](./Léxicos#usuario),[Netflix](./Léxicos#netflix),[plataforma web](./Léxicos#web).
 **Pré-condições**| [Usuário](./Léxicos#usuario) deve estar logado na aplicação <br/> [Usuário](./Léxicos#usuario) deve estar conectado à internet <br/> [Usuário](./Léxicos#usuario) deve estar em seu [perfil](./Léxicos#perfil)<br/>
 **Pós-condições**| [Usuário](./Léxicos#usuario) assitirá o [trailer](./Léxicos#trailer) do [filme](./Léxicos#filme), [série](./Léxicos#série) ou [documentário](./Léxicos#documentario) desejado |
 **Fluxo Principal**| <b>[FP01]Este fluxo se inicia quando o [usuário](./Léxicos#usuario) deseja definir pela [plataforma web](./Léxicos#web) a qualidade desejada:</b> <br/> 1. [Usuário](./Léxicos#usuario) deve entrar nas configurações da [Conta](./Léxicos#conta). <br/> 2. O [Usuario](./Léxicos#usuario) deve entrar em configurações de reprodução.<br/>3. O [Usuario](./Léxicos#usuario) seleciona entre qualidade automática, baixa, média e alta. <b>[FE01]</b><br/>4. O [Usuario](./Léxicos#usuario) clica em salvar.<b>[FA01]</b>
@@ -68,7 +68,7 @@
 **Título**| <a name='UC018'>UC018 - Alterar qualidade do [player](./Léxicos#player) na [plataforma mobile](./Léxicos#mobile)</a>| 
 -|-
 **Descrição**| E a funcionalidade onde é  possivel o [usuário](./Léxicos#usuario) definir previamente a qualidade do [streaming](./Léxicos#streaming) independente da qualidade de conexão, definindo para todos os [streaming](./Léxicos#streaming) que for assistir. 
-**Ator(es)**| [Usuário](./Léxicos#usuario),[plataforma mobile](./Léxicos#mobile).
+**Ator(es)**| [Usuário](./Léxicos#usuario),[Netflix](./Léxicos#netflix),[plataforma mobile](./Léxicos#mobile).
 **Pré-condições**| [Usuário](./Léxicos#usuario) deve estar logado na aplicação <br/> [Usuário](./Léxicos#usuario) deve estar conectado à internet <br/> [Usuário](./Léxicos#usuario) deve estar em seu [perfil](./Léxicos#perfil)<br/>
 **Pós-condições**| [Usuário](./Léxicos#usuario) assitirá o [trailer](./Léxicos#trailer) do [filme](./Léxicos#filme), [série](./Léxicos#série) ou [documentário](./Léxicos#documentario) desejado |
 **Fluxo Principal**| <b>[FP01]Este fluxo se inicia quando o [usuário](./Léxicos#usuario) deseja definir pela [plataforma mobile](./Léxicos#mobile) a qualidade desejada:</b> <br/> 1. [Usuário](./Léxicos#usuario) deve entrar nas configurações da [Conta](./Léxicos#conta). <br/> 2. O [Usuario](./Léxicos#usuario) deve entrar em configurações de reprodução.<br/>3. O [Usuario](./Léxicos#usuario) seleciona entre qualidade automática, baixa, média e alta. <b>[FE01]</b><br/>4. O [Usuario](./Léxicos#usuario) clica em salvar.<b>[FA01]</b>
@@ -79,7 +79,7 @@
 **Título**| <a name='UC029'>UC029 - Utilizar a função de [Audiodescrição](./Léxicos#Audiodescricao)</a>| 
 -|-
 **Descrição**| E a funcionalidade que permite o [usuário](./Léxicos#usuario) utilizar a [Audiodescrição](./Léxicos#Audiodescricao) durante o [streaming](./Léxicos#streaming) como forma de acessibilidade ao conteúdo. 
-**Ator(es)**| [Usuário](./Léxicos#usuario).
+**Ator(es)**| [Usuário](./Léxicos#usuario),[Netflix](./Léxicos#netflix).
 **Pré-condições**| [Usuário](./Léxicos#usuario) deve estar logado na aplicação <br/> [Usuário](./Léxicos#usuario) deve estar conectado à internet <br/> [Usuário](./Léxicos#usuario) deve estar em seu [perfil](./Léxicos#perfil)<br/>
 **Pós-condições**| [Usuário](./Léxicos#usuario) assitirá o [trailer](./Léxicos#trailer), [filme](./Léxicos#filme), [série](./Léxicos#série) ou [documentário](./Léxicos#documentario) desejado com a [Audiodescrição](./Léxicos#Audiodescricao)|
 **Fluxo Principal**| <b>[FP01]Este fluxo se inicia quando o [usuário](./Léxicos#usuario) deseja ativar a [Audiodescrição](./Léxicos#Audiodescricao):</b> <br/> 1. [Usuário](./Léxicos#usuario) deve iniciar o [streaming](./Léxicos#streaming) do conteúdo desejado. <br/> 2. O [Usuario](./Léxicos#usuario) deve entrar em configurações de reprodução.<br/>3. O [Usuario](./Léxicos#usuario) habilita a [Audiodescrição](./Léxicos#Audiodescricao). <b>[FE01]</b><br/>4. O [Usuario](./Léxicos#usuario) clica em salvar.<b>[FA01]</b>
@@ -90,7 +90,7 @@
 **Título**| <a name='UC027'>UC027 - Assistir video no Chrome Cast</a> |  
 -|-
 **Descrição**| E a funcionalidade que permite o [usuário](./Léxicos#usuario) assistir video por [streaming](./Léxicos#streaming) através transmitindo para o Chrome Cast
-**Ator(es)**| [Usuário](./Léxicos#usuario).
+**Ator(es)**| [Usuário](./Léxicos#usuario),[Netflix](./Léxicos#netflix).
 **Pré-condições**| [Usuário](./Léxicos#usuario) deve estar logado na aplicação <br/> [Usuário](./Léxicos#usuario) deve estar conectado à internet <br>Chrome Cast conectado ao mesmo Wifi do dispositivo<br/> [Usuário](./Léxicos#usuario) deve estar em seu [perfil](./Léxicos#perfil)<br>
 **Pós-condições**| [Usuario](./Léxicos#usuario) poderá assistir [streaming](./Léxicos#streaming) na tv através do chrome Cast|
 **Fluxo Principal**| <b>[FP01]Este fluxo se inicia quando o [usuário](./Léxicos#usuario) deseja ativar opção de assistir com Chrome Cast:</b> <br/> 1. [Usuario](./Léxicos#usuario) seleciona um video [streaming](./Léxicos#streaming) para assistir <br> 2. Se um Chrome Cast estiver disponivel, aparecerá a opção de conectar na tela de [streaming](./Léxicos#streaming)[FE01]<br/>3. [Usuario](./Léxicos#usuario) Seleciona a opção de assistir via Chorme Cast [FA01]<br/> 4. [Usuário](./Léxicos#usuario) Seleciona Chrome Cast desejado [FE02]<br/>5. [Usuário](./Léxicos#usuario) Assiste via Chrome Cast [FE03]<br/>
