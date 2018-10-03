@@ -3,6 +3,8 @@
 - [UC008 - Fazer *download* do vídeo](#UC01)
 - [UC015 - Excluir *download* do vídeo](#UC02)
 
+[Imgur](https://i.imgur.com/NxLHR33.png)
+
 ### <a name="UC01">UC 01 - [Fazer *download*](./Léxicos#download) do vídeo </a>
 | | |  
 -|-
