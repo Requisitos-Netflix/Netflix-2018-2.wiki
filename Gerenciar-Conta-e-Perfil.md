@@ -20,7 +20,7 @@
 ---
 <br/>
 
-### UC02 - <a name='cadastrar'>Cadastrar [Conta](./Léxicos#conta) no [Netflix](./Léxicos#netflix)</a>
+### UC01 - <a name='cadastrar'>Cadastrar [Conta](./Léxicos#conta) no [Netflix](./Léxicos#netflix)</a>
 ----------------
 
 |||
@@ -35,7 +35,7 @@
 ---
 <br/>
 
-### UC01 - <a name='login'>Fazer [login](./Léxicos#login) no [Netflix](./Léxicos#netflix)</a>
+### UC02 - <a name='login'>Fazer [login](./Léxicos#login) no [Netflix](./Léxicos#netflix)</a>
 ----------------
 
 |||
