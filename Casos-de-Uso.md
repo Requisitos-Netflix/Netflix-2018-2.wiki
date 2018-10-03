@@ -9,6 +9,8 @@
 |02/10/2018|   0.5    |  Adição dos UCs Criar 'Minha Lista' e Pesquisar Título por Nome |  Guilherme Siqueira|
 |02/10/2018|   0.6    |  Adição do UC Excluir Perfil e atualizando Títulos | Vitor Leal|
 |02/10/2018|   0.7    |  Adição do UC Excluir download do vídeo | Vitor Leal|
+|02/10/2018|   0.8    |  Adição do UC de Assistir o Trailer de um título | Gabriela Guedes |
+|03/10/2018|   0.9    |  Adicção do UC de Buscar Títulos por Gênero | Gabriela Guedes |
 
 # Sumário
 ----------------
