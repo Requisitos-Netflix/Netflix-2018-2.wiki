@@ -4,6 +4,8 @@
 |:--------:|:--------:|:----------------------:|:---------------------------:|
 |02/10/2018|   0.1    |  Criação do documento |  Vitor Leal|
 |02/10/2018|   0.2    |  Adição da Introdução, Metodologia, Casos de Uso |  Guilherme Siqueira|
+|02/10/2018|   0.3    |  Adição de Casos de Uso |  Djorkaeff Pereira|
+
 # Sumário
 ----------------
  1. [Introdução](#1)
