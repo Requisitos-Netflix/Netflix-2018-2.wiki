@@ -1,4 +1,4 @@
-![imagem](https://i.imgur.com/BQwvLQV.jpg)
+![imagem](https://i.imgur.com/mZmVo6a.jpg)
 
 # Especificação de casos de uso
 ---
