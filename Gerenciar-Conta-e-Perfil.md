@@ -14,7 +14,7 @@
 - UC09 - [Sair da Netflix](#UC09)
 - UC020 - [Acessar seção kids](#UC020)
 - UC021 - [Historico de reprodução do perfil](#UC021)
-- UC022 - [Mudar Senha](#U022)
+- UC022 - [Mudar Senha](#U22)
 - UC023 - [Inicio de controle parental](#UC023)
 
 ---
@@ -157,7 +157,7 @@
 |**Pré-condições**|[Usuário](./Léxicos#usuario) deve estar logado na aplicação <br> [Usuário](./Léxicos#usuario) deve estar conectado à internet <br>|
 |**Pós-condições**|Senha é alterada|
 |**Fluxo principal**|  Este fluxo se inicia quando o [usuário](./Léxicos#usuario) deseja alterar sua senha :<br>[Usuário](./Léxicos#usuario) deve entrar nas configurações da conta. <br>[Usuário](./Léxicos#usuario) deve clicar em alterar senha<br>[Usuário](./Léxicos#usuario) deve informar a senha atual **[FE01]** <br>[Usuário](./Léxicos#usuario) deve informar a nova senha <br>[Usuário](./Léxicos#usuario) deve confirmar a nova senha **[FE02]** <br>Senha é alterada|
-|**Fluxo de exceção**|**[FE01] Verificação da senha atual **<br>No passo 3 do fluxo principal a aplicação verificará se a senha atual informada é válida, caso não seja, um alerta informando que a senha atual é inválida será mostrado.<br>**[FE02] Verificação de confirmação da nova senha **<br>No passo 5 do fluxo principal a aplicação verificará se a nova senha inserida no passo 4 é igual a confirmação de nova senha, caso não seja, um alerta informando que as senhas precisam ser iguais em ambos os campos será mostrado.|
+|**Fluxo de exceção**|**[FE01]** Verificação da senha atual<br>No passo 3 do fluxo principal a aplicação verificará se a senha atual informada é válida, caso não seja, um alerta informando que a senha atual é inválida será mostrado.<br>**[FE02]** Verificação de confirmação da nova senha<br>No passo 5 do fluxo principal a aplicação verificará se a nova senha inserida no passo 4 é igual a confirmação de nova senha, caso não seja, um alerta informando que as senhas precisam ser iguais em ambos os campos será mostrado.|
 ---
 
 **Título**| <a name="UC023">UC023 - Inicio de [controle parental](./Léxicos#controle_dos_pais)</a>|
