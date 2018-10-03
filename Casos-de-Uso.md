@@ -34,8 +34,7 @@
 <p align = "justify">Os cenários elicitados anteriormente foram separados em categorias referentes à aplicação, e dentro dessas categorias elicitou-se casos de uso e foi feito um diagrama para cada categoria. </p>
 
 ## 3. <a name="3">Casos de Uso</a>
-* [Gerenciar conta](./GerenciarConta)
-* [Gerenciar perfil](./GerenciarPerfil)
+* [Gerenciar conta e perfil](./Gerenciar-Conta-e-Perfil)
 * [Pagamento](./Pagamento)
 * [Downloads](./Downloads)
 * [Reprodução de Vídeo](./ReproducaoVideo)
