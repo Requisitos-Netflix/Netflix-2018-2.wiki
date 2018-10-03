@@ -27,6 +27,7 @@
 |19/09/2018|   2.3    | Adicionando Léxicos  | Guilherme Aguiar|
 |24/09/2018|   2.4    | Adicionando Léxicos  | Ezequiel De Oliveira|
 |25/09/2018|   2.5    | Adicionando Léxico de compartilhar  | Guilherme Aguiar|
+|02/10/2018|   2.6    | Adicionando léxico: notificação| Guilherme Antonio |
 
 # Sumário
 ----------------
@@ -106,6 +107,8 @@
 - L54 - [HBO GO](#hbo)
 - L55 - [Pirataria](#pirataria)
 - L56 - [Compartilhar](#compartilhar)
+- L57 - [Notificação](#notificacao)
+
 
 ### **<a name="usuario">Usuário</a>**
 
@@ -525,3 +528,10 @@
 **Sinônimos**|Recomendar. </br>
 **Noção**| Ação realizada pelo [usuário](#usuario).</br> O [usuário](#usuario) realiza esta ação no momento em que encaminha um [filme](#filme), [série](#serie) para um amigo.
 **Impacto**|O Amigo recebe a recomendação do [filme](#filme) ou [série](#serie).</br>
+
+### **<a name="notificacao">Notificação</a>**
+|  |  |
+-|-
+**Sinônimos**| Notificações, anunciação, mensagem </br>
+**Noção**| Comunicar; <br>fazer com que uma notícia, um aviso, um informe se torne conhecido
+**Impacto**| [Usuario](https://github.com/Requisitos-Netflix/Netflix-2018-2/wiki/L%C3%A9xicos#usuario) descobre [Novidades](https://github.com/Requisitos-Netflix/Netflix-2018-2/wiki/L%C3%A9xicos#novidade)<br>[Usuario](https://github.com/Requisitos-Netflix/Netflix-2018-2/wiki/L%C3%A9xicos#usuario) visualiza [Sugestões](#)<br>[Usuario](https://github.com/Requisitos-Netflix/Netflix-2018-2/wiki/L%C3%A9xicos#usuario) visualiza novas [Temporadas](https://github.com/Requisitos-Netflix/Netflix-2018-2/wiki/L%C3%A9xicos#temporada) das suas [Séries](https://github.com/Requisitos-Netflix/Netflix-2018-2/wiki/L%C3%A9xicos#série)<br>[Usuario](https://github.com/Requisitos-Netflix/Netflix-2018-2/wiki/L%C3%A9xicos#usuario) descobre novos ícones para seu [Perfil](#)

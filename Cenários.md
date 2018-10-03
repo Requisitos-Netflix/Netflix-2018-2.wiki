@@ -45,6 +45,7 @@
 |19/09/2018| 4.0 | Mudando links do github para links de arquivo | Gabriela Guedes|
 |19/09/2018| 4.1 | Refatorando exceções | Guilherme Aguiar|
 |23/09/2018| 4.2 | refatorando links e adicionando cenario | Ezequiel de oliveira |
+|02/10/2018| 4.3 | adicionando cenarios: Ver notificações, Sair da Netflix | Guilherme Antonio |
 
 # Sumário
 ----------------
@@ -87,6 +88,8 @@
 - C033 - [Alterar forma de pagamento](#alterar_pagamento)
 - C034 - [Concorrẽncia](#concorrencia)
 - C035 - [Indústria cinematográfica](#industriacinema)
+- C036 - [Ver Notificações (Mobile)](#notificacoes)
+- C037 - [Sair da Netflix](#sair)
 
 
 ## 1. <a name="1"> Introdução</a>
@@ -480,4 +483,24 @@
 **Pré-condições**| Estúdios, produtoras de cinema e video, distribuidoras, figurinos, cenários, equipamentos de fotografia, luz e som, animais treinados,dublês.
 **Pós-condições**| Mercado competitivo entre grandes produtoras, onde a concorrencia acontece com frequência, gerando lucro para a indústria, e sempre mais [contéudo](./Léxicos#conteudo) para conquistar o maximo de [clientes](./Léxicos#cliente) possivel, impulsionando a indústria que gera diariamente varios novos [contéudos](./Léxicos#conteudo), e tem grandes problemas com [pirataria](./Léxicos#pirataria) póis o investimento em uma produção pode ser muito alto.
 **Episódios**|Empresa contrata equipe de som, luz e video<br>Roteirista escreve o roteiro a ser seguido no [filme](./Léxicos#filme)<br> O produtor começa a preparação da produção<br>cénario, figurino, dublês entre outras coisas iniciais sao providenciadas<br>[filme](./Léxicos#filme) e produzido<br>É feito o lançamento<br>É distribuido em plataformas online como o [Netflix](./Léxicos#netflix), ou em canais de TV<br>
+---
+
+**Título**| <a name='notificacoes'>Ver Notificações (Mobile)</a> |  
+-|-
+**Objetivo**| Ver [Notificações](./lexicos.html#notificacao) do [Netflix](https://github.com/Requisitos-Netflix/Netflix-2018-2/wiki/L%C3%A9xicos#netflix) através da aplicação mobile
+**Ator(es)**| [Usuário.](https://github.com/Requisitos-Netflix/Netflix-2018-2/wiki/L%C3%A9xicos#usuario)
+**Recursos**| Dispositivo que possibilite a utilização da plataforma ou [mobile](https://github.com/Requisitos-Netflix/Netflix-2018-2/wiki/L%C3%A9xicos#mobile)
+**Pré-condições**| Dispositivo Conectado na Internet e aberto no aplicativo do Netflix
+**Pós-condições**| [Usuario](https://github.com/Requisitos-Netflix/Netflix-2018-2/wiki/L%C3%A9xicos#usuario) terá visto as [Notificações](./lexicos.html#notificacao) do Netflix
+**Episódios**| [Usuario](https://github.com/Requisitos-Netflix/Netflix-2018-2/wiki/L%C3%A9xicos#usuario) Escolhe [Perfil](https://github.com/Requisitos-Netflix/Netflix-2018-2/wiki/L%C3%A9xicos#perfil) desejado <br>[Usuario](https://github.com/Requisitos-Netflix/Netflix-2018-2/wiki/L%C3%A9xicos#usuario) Seleciona a opção "Mais" no canto direito em baixo<br/> [Usuário](https://github.com/Requisitos-Netflix/Netflix-2018-2/wiki/L%C3%A9xicos#usuario) Seleciona a Opção "Notificações" dentro da aba "Mais"<br/>[Usuário](https://github.com/Requisitos-Netflix/Netflix-2018-2/wiki/L%C3%A9xicos#usuario) Visualiza as [Notificações](./lexicos.html#notificacao) enviadas pelo Netflix<br/>
+---
+
+**Título**| <a name='sair'>Sair da Netflix</a> |  
+-|-
+**Objetivo**| Deslogar do Netflix no atual Navegador
+**Ator(es)**| [Usuário.](https://github.com/Requisitos-Netflix/Netflix-2018-2/wiki/L%C3%A9xicos#usuario)
+**Recursos**| Dispositivo que possibilite a utilização da [plataforma web](https://github.com/Requisitos-Netflix/Netflix-2018-2/wiki/L%C3%A9xicos#web)
+**Pré-condições**| Dispositivo Conectado na Internet e aberto em uma [conta Netflix](https://github.com/Requisitos-Netflix/Netflix-2018-2/wiki/L%C3%A9xicos#conta)
+**Pós-condições**| [Usuario](https://github.com/Requisitos-Netflix/Netflix-2018-2/wiki/L%C3%A9xicos#usuario) terá deslogado do [Netflix](https://github.com/Requisitos-Netflix/Netflix-2018-2/wiki/L%C3%A9xicos#netflix) no navegador atual
+**Episódios**| [Usuario](https://github.com/Requisitos-Netflix/Netflix-2018-2/wiki/L%C3%A9xicos#usuario) Vai para pagina inicial<br>[Usuario](https://github.com/Requisitos-Netflix/Netflix-2018-2/wiki/L%C3%A9xicos#usuario) Coloca o mouse sobre o ícone do seu [Perfil](https://github.com/Requisitos-Netflix/Netflix-2018-2/wiki/L%C3%A9xicos#perfil)<br/>Aparecerá algumas opções logo abaixo<br> [Usuário](https://github.com/Requisitos-Netflix/Netflix-2018-2/wiki/L%C3%A9xicos#usuario) Seleciona a Opção "Sair da Netflix" dentro da aba "Mais"<br/>Aparecerá na tela "Sessão Encerrada"<br>[Usuário](https://github.com/Requisitos-Netflix/Netflix-2018-2/wiki/L%C3%A9xicos#usuario) espera 30 segundos para sair ou aperta em "continuar"<br>[Usuário](https://github.com/Requisitos-Netflix/Netflix-2018-2/wiki/L%C3%A9xicos#usuario) é deslogado
 ---
