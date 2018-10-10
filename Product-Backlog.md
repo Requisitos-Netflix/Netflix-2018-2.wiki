@@ -33,8 +33,8 @@
 
 ## 3. <a name="3">Product Backlog</a>
 * [Gerenciar conta e perfil](./Gerenciar)
-* [Pagamento](Pagamento2)
-* [Downloads](./Downloads2)
+* [Pagamento](./Product-BackLog-Pagamento)
+* [Downloads](./Product-BackLog-Downloads)
 * [Reprodução de Vídeo](./Reproducao)
 * [Títulos](./Catalogo)
 
