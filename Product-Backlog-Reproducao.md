@@ -76,10 +76,10 @@
 ---
 
 ## US08 <a name="8">  Habilitar fullscreen no computador e em tablets</a>
-- [ ] A funcionalidade só deve estar presente no Netflix em computadores.
-- [ ] A funcionalidade deve ser acessada a partir do menu de configurações.
-- [ ] A funcionalidade deve exigir uma confirmação da ação após o clique.
-- [ ] A funcionalidade deve interromper o acesso ao aplicativo de todos os aparelhos logados.
+- [ ] A funcionalidade deve conter um botão para acionar a a exibição em fullscreen
+- [ ] A funcionalidade deve ter um botão visivel durante a reprodução do vídeo
+- [ ] A funcionalidade deve ocupar toda a tela do dispositivo após o usuário clicar no botão
+- [ ] A funcionalidade deve permitir que a tela volte a sua configuração inicial após o botão ser clicado novamente
 
 ## <a name="9"> US09 - Continuar reprodução do vídeo de onde parou</a>
 - [ ] A funcionalidade deve salvar o tempo do vídeo em que o usuário saiu da
