@@ -12,13 +12,13 @@
    * US17 [Efetuar login do usuário](#1_2)
    * US18 [Ter controle parental](#1_3)
    * US19 [Deslogar todos os dispositivos ativos](#1_4)
+2. [Configurações](#2)
    * US20 [Alterar dados de conta](#1_5)
    * US21 [Cancelar assinatura](#1_6)
+3. [Perfis](#3)
    * US22 [Gerenciar perfis](#1_7)
    * US23 [Criar perfis de usuários](#1_8)
    * US24 [Editar informações do perfil](#1_9)
-2. [Configurações](#2)
-3. [Perfis](#3)
 
 
 ---
