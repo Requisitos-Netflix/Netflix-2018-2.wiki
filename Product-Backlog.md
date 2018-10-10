@@ -37,7 +37,7 @@
 * [Pagamento](./Product-Backlog-Pagamento)
 * [Downloads](./Product-Backlog-Downloads)
 * [Reprodução de Vídeo](./Product-Backlog-Reproducao)
-* [Títulos](./Product-Backlog-Catalogo)
+* [Catálogos](./Product-Backlog-Catalogo)
 
 ## 4. <a name="4">Conclusão</a>
 <p align = "justify"></p>
