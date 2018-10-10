@@ -1,7 +1,7 @@
 # Product Backlog: Gerenciar Conta e Perfil
 
 
-[<img src="https://i.imgur.com/1phW9FA.png">](https://i.imgur.com/1phW9FA.png)
+[<img src="https://i.imgur.com/53qkujW.png">](https://i.imgur.com/53qkujW.png)
 
 
 
