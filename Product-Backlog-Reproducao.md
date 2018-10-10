@@ -40,18 +40,16 @@
 ---
 
 ## US03 <a name="3">  Pausar/continuar/avançar/voltar reprodução de vídeo </a>
-- [ ] A funcionalidade deve pausar a reprodução do vídeo.
-- [ ] A funcionalidade deve continuar a reprodução do vídeo.
-- [ ] A funcionalidade deve avançar a reprodução do vídeo.
-- [ ] A funcionalidade deve voltar a reprodução do vídeo.
+- [ ] A funcionalidade deve pausar a reprodução do vídeo. </br>
+- [ ] A funcionalidade deve continuar a reprodução do vídeo. </br>
+- [ ] A funcionalidade deve avançar a reprodução do vídeo. </br>
+- [ ] A funcionalidade deve voltar a reprodução do vídeo. </br>
 
 ---
 
 ## US04 <a name="4">  Aumentar/Diminuir volume</a>
-- [ ] A funcionalidade só deve estar presente no Netflix em computadores.
-- [ ] A funcionalidade deve ser acessada a partir do menu de configurações.
-- [ ] A funcionalidade deve exigir uma confirmação da ação após o clique.
-- [ ] A funcionalidade deve interromper o acesso ao aplicativo de todos os aparelhos logados.
+- [ ] A funcionalidade deve possuir um botão na tela que permita aumentar o volume do vídeo. </br>
+- [ ] A funcionalidade deve possuir um botão na tela que permita diminuir o volume do vídeo </br>
 
 ## US05 <a name="5">  Ter opção para selecionar outros episódios </a>
 - [ ] A funcionalidade deve ser acessada a partir do menu de configurações.
