@@ -12,6 +12,11 @@
    * US17 [Efetuar login do usuário](#1_2)
    * US18 [Ter controle parental](#1_3)
    * US19 [Deslogar todos os dispositivos ativos](#1_4)
+   * US20 [Alterar dados de conta](#1_5)
+   * US21 [Cancelar assinatura](#1_6)
+   * US22 [Gerenciar perfis](#1_7)
+   * US23 [Criar perfis de usuários](#1_8)
+   * US24 [Editar informações do perfil](#1_9)
 2. [Configurações](#2)
 3. [Perfis](#3)
 
@@ -39,7 +44,7 @@
 
 ## US18 <a name="1_3">  Ter controle parental</a>
 - [ ] A funcionalidade deve ser acessada a partir do menu de configurações.
-- [ ] A funcinalidade deve demandar a senha da conta para ser acessada.
+- [ ] A funcionalidade deve demandar a senha da conta para ser acessada.
 - [ ] A funcionalidade deve permitir a criação de um PIN para restringir acesso a filmes e séries específicos.
 - [ ] A funcionalidade deve possibilitar a restrição por PIN de acordo com a classificação etária da série.
 - [ ] A funcionalidade deve possibilitar a restrição por PIN de títulos específicos.
@@ -51,3 +56,45 @@
 - [ ] A funcionalidade deve ser acessada a partir do menu de configurações.
 - [ ] A funcionalidade deve exigir uma confirmação da ação após o clique.
 - [ ] A funcionalidade deve interromper o acesso ao aplicativo de todos os aparelhos logados.
+
+---
+
+## US20 <a name="1_5">  Alterar dados de conta</a>
+- [ ] A funcionalidade deve ser acessada a partir do menu de configurações.
+- [ ] A funcionalidade deve permitir a troca de e-mail, senha, telefone cadastrado, plano e dados bancários.
+- [ ] A funcionalidade deve permitir alternação entre cartões pré-pagos e cartões de crédito.
+- [ ] A fins de segurança, a funcionalidade deve demandar a senha para confirmar as alterações de dados.
+---
+
+## US21 <a name="1_6">  Cancelar assinatura</a>
+- [ ] A funcionalidade deve ser acessada a partir do menu de configurações.
+- [ ] A fins de segurança, a funcionalidade deve demandar a senha para confirmar o cancelamento da assinatura.
+- [ ] A funcionalidade deve exibir uma tela perguntando se realmente deseja cancelar a conta.
+- [ ] A funcionalidade deve exibir, na tela de confirmação de cancelamento, outros planos de conta para tentar convencer o usuário a não cancelar a conta.
+- [ ] A funcionalidade não deve apagar a conta do usuário do banco de dados, mas apenas congelar a conta, para caso o usuário assinar novamente os serviços, não perderia seus perfis, históricos, favoritos e preferências.
+---
+
+## US22 <a name="1_7">  Gerenciar perfis</a>
+- [ ] A funcionalidade deve ser exibida na tela inicial, antes da escolha do perfil.
+- [ ] A funcionalidade também pode ser acessada a partir do menu de configurações.
+- [ ] A funcionalidade também pode ser acessada a partir da navbar da aplicação.
+- [ ] A funcionalidade deve permitir selecionar a faixa etária do conteúdo exibido ao perfil.
+- [ ] A funcionalidade deve permitir transformar perfil padrão em perfil *kids*.
+- [ ] A funcionalidade deve permitir excluir o perfil.
+---
+
+## US23 <a name="1_8">  Criar perfis de usuários</a>
+- [ ] A funcionalidade deve ser exibida na tela inicial, antes da escolha do perfil.
+- [ ] A funcionalidade também pode ser acessada a partir do menu de configurações, no mesmo menu de [gerenciar perfis](#1_7).
+- [ ] A funcionalidade deve permitir a criação de no máximo 5 perfis.
+- [ ] A funcionalidade deve exibir um ícone para indicar que há possibilidade de criação de perfis novos.
+- [ ] Caso não tenha a possibilidade de criar perfis novos, deve-se omitir o ícone.
+---
+
+## US24 <a name="1_9">  Editar informações do perfil</a>
+- [ ] A funcionalidade deve ser exibida ao clicar em [gerenciar perfil](#1_7) e selecionar um perfil para editar.
+- [ ] A funcionalidade deve permitir a troca do nome do perfil.
+- [ ] A funcionalidade deve permitir a troca da foto do perfil.
+- [ ] A funcionalidade deve permitir a troca do idioma preferêncial do usuário do perfil.
+- [ ] A funcionalidade deve permitir selecionar a faixa etária do conteúdo exibido ao perfil.
+---
