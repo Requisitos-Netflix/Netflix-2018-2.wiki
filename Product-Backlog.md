@@ -36,7 +36,7 @@
 * [Pagamento](https://github.com/Requisitos-Netflix/Netflix-2018-2/wiki/Product-Backlog/Pagamento)
 * [Downloads](https://github.com/Requisitos-Netflix/Netflix-2018-2/wiki/Product-Backlog/Downloads)
 * [Reprodução de Vídeo](https://github.com/Requisitos-Netflix/Netflix-2018-2/wiki/Product-Backlog/Reproducao)
-* [Títulos](https://github.com/Requisitos-Netflix/Netflix-2018-2/wiki/Product-Backlog/Titulos)
+* [Títulos](./Catalogo)
 
 ## 4. <a name="4">Conclusão</a>
 <p align = "justify"></p>
