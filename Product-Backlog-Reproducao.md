@@ -1,7 +1,7 @@
 # Product Backlog: Reprodução
 
 
-[<img src="https://i.imgur.com/t8xP7No.png">](https://i.imgur.com/t8xP7No.png)
+[<img src="https://i.imgur.com/oJEsuuf.png">](https://i.imgur.com/oJEsuuf.png)
 
 
 
@@ -22,12 +22,20 @@
 ---
 
 ## US01 <a name="1">  Ter um player funcional</a>
-
-
+- [ ] A funcionalidade deve permitir a reprodução de vídeos.<br/>
+- [ ] A funcionalidade deve exibir a opção de seleção de idiomas. </br>
+- [ ] A funcionalidade deve exibir o botão de pausar o vídeo. </br>
+- [ ] A funcionalidade deve exibir o botão de avançar o vídeo. </br>
+- [ ] A funcionalidade deve exibir o botão de voltar o vídeo. </br>
+- [ ] A funcionalidade deve exibir o botão de continuar o vídeo. </br>
+- [ ] A funcionalidade deve exibir o botão de aumentar o volume do vídeo. </br>
+- [ ] A funcionalidade deve exibir o botão de diminuir o volume do vídeo. </br>
+- [ ] A funcionalidade deve exibir o botão de selecionar outros episódios. </br>
+- [ ] A funcionalidade deve exibir o botão de tela cheia. </br>
+- [ ] A funcionalidade deve exibir o botão de pular abertura. </br>
 ---
 
 ## US02 <a name="2">  Selecionar idiomas (áudio e legenda)</a>
-- [ ] A funcionalidade deve ser exibida no player.<br/>
 - [ ] A funcionalidade deve exibir os possíveis idiomas de áudios.<br/>
 - [ ] A funcionalidade deve exibir os possíveis idiomas de legendas.<br/>
 - [ ] A funcionalidade deve permitir a seleção do idioma desejado de áudio<br/>
@@ -49,12 +57,17 @@
 - [ ] A funcionalidade deve possuir um botão no player que permita diminuir o volume do vídeo </br>
 
 ## US05 <a name="5">  Ter opção para selecionar outros episódios </a>
-
+- [ ] A funcionalidade deve possuir um botão para mostrar a lista de episódios e temporadas. </br>
+- [ ] A funcionalidade deve permitir a seleção do episódio desejado. </br>
+- [ ] A funcionalidade deve permitir o clique para iniciar a reprodução do vídeo. </br>
 
 ---
 
 ## US06 <a name="6">  Pular abertura</a>
-
+- [ ] A funcionalidade deve marcar o tempo em que a abertura de cada episódio se inicia </br>
+- [ ] A funcionalidade deve marcar o tempo em que a abertura de cada episódio termina </br>
+- [ ] A funcionalidade deve permitir que o tempo do episódio seja avançado até o fim da abertura. </br>
+- [ ] A funcionalidade deve continuar a reprodução do vídeo a partir do fim da abertura. </br>
 
 ---
 
