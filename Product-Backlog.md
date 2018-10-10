@@ -6,6 +6,7 @@
 |09/10/2018|   0.2    | Adição do Backlog do catálogo | Gabriela Guedes| 
 |10/10/2018|   0.3    | Adicionando a metodologia | Gabriela Guedes| 
 |10/10/2018|   0.4    | Adicionando backlog de pagamento, configuração e perfil| Guilherme Siqueira| 
+|10/10/2018| 0.5  | Adicionando a conclusão | Gabriela Guedes|
 # Sumário
 ----------------
  1. [Introdução](#1)
@@ -40,4 +41,6 @@
 * [Catálogos](./Product-Backlog-Catalogo)
 
 ## 4. <a name="4">Conclusão</a>
-<p align = "justify"></p>
+<p align = "justify">Obtivemos 6 Épicos e 27 Histórias de Usuário com seus respectivos critérios de aceitação.</p>
+
+Drive: https://docs.google.com/spreadsheets/d/1E_YmwIHEcfPawwJlMLzS49Hn01_nywspHOV3a6FDS8k/edit?usp=sharing
