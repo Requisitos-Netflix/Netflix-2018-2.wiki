@@ -32,10 +32,10 @@
 <p align = "justify"> </p>
 
 ## 3. <a name="3">Product Backlog</a>
-* [Gerenciar conta e perfil](https://github.com/Requisitos-Netflix/Netflix-2018-2/wiki/Product-Backlog/Gerenciar)
-* [Pagamento](https://github.com/Requisitos-Netflix/Netflix-2018-2/wiki/Product-Backlog/Pagamento)
-* [Downloads](https://github.com/Requisitos-Netflix/Netflix-2018-2/wiki/Product-Backlog/Downloads)
-* [Reprodução de Vídeo](https://github.com/Requisitos-Netflix/Netflix-2018-2/wiki/Product-Backlog/Reproducao)
+* [Gerenciar conta e perfil](./Gerenciar)
+* [Pagamento](Pagamento2)
+* [Downloads](./Downloads2)
+* [Reprodução de Vídeo](./Reproducao)
 * [Títulos](./Catalogo)
 
 ## 4. <a name="4">Conclusão</a>
