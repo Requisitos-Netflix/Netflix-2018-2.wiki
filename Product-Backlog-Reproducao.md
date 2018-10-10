@@ -7,7 +7,7 @@
 
 ## Reprodução
 ----------------
-1. [Conta](#1)
+1. [Reprodução de vídeo](#1)
    * US01 [Ter um player funcional](#1)
    * US02 [Selecionar idiomas (áudio e legenda)](#2)
    * US03 [Pausar/continuar/avançar/voltar reprodução de vídeo](#3)
@@ -17,8 +17,6 @@
    * US07 [Selecionar qualidade de reprodução do video](#7)
    * US08 [Habilitar fullscreen no computador e em tablets](#8)
    * US09 [Continuar reprodução do vídeo de onde parou](#9)
-2. [Configurações](#2.0)
-3. [Perfis](#3.0)
 
 
 ---
