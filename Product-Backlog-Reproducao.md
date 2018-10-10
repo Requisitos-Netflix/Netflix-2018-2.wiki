@@ -34,16 +34,20 @@
 ---
 
 ## US02 <a name="2">  Selecionar idiomas (áudio e legenda)</a>
-- [ ] A funcionalidade deve exibir os possíveis idiomas de áudios e legendas.<br/>
-- [ ] A funcionalidade deve permitir a seleção do idioma desejado de áudio e legenda.<br/>
+- [ ] A funcionalidade deve ser exibida no player.<br/>
+- [ ] A funcionalidade deve exibir os possíveis idiomas de áudios.<br/>
+- [ ] A funcionalidade deve exibir os possíveis idiomas de legendas.<br/>
+- [ ] A funcionalidade deve permitir a seleção do idioma desejado de áudio<br/>
+- [ ] A funcionalidade deve permitir a seleção do idioma desejado de legenda.<br/>
 
 ---
 
 ## US03 <a name="3">  Pausar/continuar/avançar/voltar reprodução de vídeo </a>
-- [ ] A funcionalidade deve pausar a reprodução do vídeo. </br>
-- [ ] A funcionalidade deve continuar a reprodução do vídeo. </br>
-- [ ] A funcionalidade deve avançar a reprodução do vídeo. </br>
-- [ ] A funcionalidade deve voltar a reprodução do vídeo. </br>
+- [ ] As funcionalidades devem ser exibidas no player.<br/>
+- [ ] A funcionalidade deve possuir um botão para pausar a reprodução do vídeo. </br>
+- [ ] A funcionalidade deve possuir um botão para continuar a reprodução do vídeo. </br>
+- [ ] A funcionalidade deve possuir um botão para avançar a reprodução do vídeo. </br>
+- [ ] A funcionalidade deve possuir um botão para voltar a reprodução do vídeo. </br>
 
 ---
 
