@@ -1,13 +1,12 @@
 ## Catálogo
-* [US09 - Listar títulos](#US09)
-* [US10 - Separar títulos em categorias](#US10)
-* [US11 - Criar lista reprodução do usuário](#US11)
-* [US12 - Continuar reprodução do vídeo onde parou](#US12)
+* [US10 - Listar títulos](#US10)
+* [US11 - Separar títulos em categorias](#US11)
+* [US12 - Criar lista reprodução do usuário](#US12)
 * [US13 - Exibir sinopse do vídeo](#US13)
 * [US14 - Pesquisar no catálogo](#US14)
 * [US15 - Avaliar títulos](#US15)
 
-## <a name="US09">US09 - Listar títulos</a>
+## <a name="US10">US10 - Listar títulos</a>
 - [ ] A funcionalidade deve exibir cada título com uma imagem do vídeo na
 thumbnail
 - [ ] A funcionalidade deve permitir a visualização do nome dos títulos ao passar
@@ -25,7 +24,7 @@ inicial
 - [ ] A funcionalidade deve exibir os títulos divididos nas categorias na página
 inicial
 
-## <a name="US10"> US10 - Separar títulos em categorias</a>
+## <a name="US11"> US11 - Separar títulos em categorias</a>
 - [ ] A funcionalidade deve separar os títulos do catálogo em categorias
 - [ ] A funcionalidade deve apresentar uma separação de titúlos de acordo com o
 conteúdo dos mesmos
@@ -42,7 +41,7 @@ para a página da categoria
 - [ ] A funcionalidade deve conter paginação na exibição dos titulos na tela
 inicial da aplicação
 
-## <a name="US11"> US11 - Criar lista de reprodução do usuário</a>
+## <a name="US12"> US12 - Criar lista de reprodução do usuário</a>
 - [ ] A funcionalidade deve adicionar um botão na thumbnail de cada título para
 o usuário adiciona-lo a sua lista
 - [ ] A funcionalidade deve ter uma página separada para os títulos adicionados
@@ -54,16 +53,6 @@ da aplicação
 à lista
 - [ ] A funcionalidade deve criar uma categoria para a lista do usuário na página
 inicial
-
-## <a name="US12"> US12 - Continuar reprodução do vídeo de onde parou</a>
-- [ ] A funcionalidade deve salvar o tempo do vídeo em que o usuário saiu da
-reprodução
-- [ ] A funcionalidade deve permitir que o usuário continue a reprodução a partir
-do tempo salvo
-- [ ] A funcionalidade deve ter a opção de não ser utilizada, permitindo que o 
-usuário assista o vídeo do início
-- [ ] A funcionalidade deve, em caso de séries, salvar também o último episodio
-assistido pelo usuário
 
 ## <a name="US13"> US13 - Exibir sinopse do vídeo</a>
 - [ ] A funcionalidade deve estar visualmente aparente ao passar o mouse sobre

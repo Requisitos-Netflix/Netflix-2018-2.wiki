@@ -3,6 +3,7 @@
 |   Data   |  Versão  |        Descrição       |          Autor(es)          |
 |:--------:|:--------:|:----------------------:|:---------------------------:|
 |09/10/2018|   0.1    |  Criação do documento |  Guilherme Aguiar|
+|09/10/2018|   0.2    | Adição do Backlog do catálogo | Gabriela Guedes| 
 
 # Sumário
 ----------------
