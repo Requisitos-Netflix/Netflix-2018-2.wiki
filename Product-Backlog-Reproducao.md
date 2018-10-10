@@ -34,20 +34,16 @@
 ---
 
 ## US02 <a name="2">  Selecionar idiomas (áudio e legenda)</a>
-- [ ] A funcionalidade deve exibir os campos de email ou número de telefone e o campo senha para inserção de dados.<br/>
-- [ ] A funcionalidade deve apresentar opção do usuário se logar a partir de uma conta vinculada ao Facebook.<br/>
-- [ ] A funcionalidade deve exibir mensagem de erro, caso o usuário insira dados incorretos.<br/>
-- [ ] A funcionalidade deve indicar o campo a ser corrigido pelo usuário no momento da tentativa de login.<br/>
-- [ ] A funcionalidade deve direcionar o usuário para a tela de seleção de perfil da aplicação.<br/>
+- [ ] A funcionalidade deve exibir os possíveis idiomas de áudios e legendas.<br/>
+- [ ] A funcionalidade deve permitir a seleção do idioma desejado de áudio e legenda.<br/>
 
 ---
 
 ## US03 <a name="3">  Pausar/continuar/avançar/voltar reprodução de vídeo </a>
-- [ ] A funcionalidade deve ser acessada a partir do menu de configurações.
-- [ ] A funcinalidade deve demandar a senha da conta para ser acessada.
-- [ ] A funcionalidade deve permitir a criação de um PIN para restringir acesso a filmes e séries específicos.
-- [ ] A funcionalidade deve possibilitar a restrição por PIN de acordo com a classificação etária da série.
-- [ ] A funcionalidade deve possibilitar a restrição por PIN de títulos específicos.
+- [ ] A funcionalidade deve pausar a reprodução do vídeo.
+- [ ] A funcionalidade deve continuar a reprodução do vídeo.
+- [ ] A funcionalidade deve avançar a reprodução do vídeo.
+- [ ] A funcionalidade deve voltar a reprodução do vídeo.
 
 ---
 
@@ -87,7 +83,7 @@
 - [ ] A funcionalidade deve exigir uma confirmação da ação após o clique.
 - [ ] A funcionalidade deve interromper o acesso ao aplicativo de todos os aparelhos logados.
 
-## <a name="US09"> US09 - Continuar reprodução do vídeo de onde parou</a>
+## <a name="9"> US09 - Continuar reprodução do vídeo de onde parou</a>
 - [ ] A funcionalidade deve salvar o tempo do vídeo em que o usuário saiu da
 reprodução
 - [ ] A funcionalidade deve permitir que o usuário continue a reprodução a partir
