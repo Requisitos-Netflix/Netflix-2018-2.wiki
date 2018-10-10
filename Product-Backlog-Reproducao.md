@@ -44,7 +44,6 @@
 ---
 
 ## US03 <a name="3">  Pausar/continuar/avançar/voltar reprodução de vídeo </a>
-- [ ] As funcionalidades devem ser exibidas no player.<br/>
 - [ ] A funcionalidade deve possuir um botão para pausar a reprodução do vídeo. </br>
 - [ ] A funcionalidade deve possuir um botão para continuar a reprodução do vídeo. </br>
 - [ ] A funcionalidade deve possuir um botão para avançar a reprodução do vídeo. </br>
