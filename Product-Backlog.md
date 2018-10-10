@@ -5,7 +5,7 @@
 |09/10/2018|   0.1    |  Criação do documento |  Guilherme Aguiar|
 |09/10/2018|   0.2    | Adição do Backlog do catálogo | Gabriela Guedes| 
 |10/10/2018|   0.3    | Adicionando a metodologia | Gabriela Guedes| 
-
+|10/10/2018|   0.4    | Adicionando backlog de pagamento, configuração e perfil| Guilherme Siqueira| 
 # Sumário
 ----------------
  1. [Introdução](#1)
