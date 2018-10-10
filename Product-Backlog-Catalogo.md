@@ -1,3 +1,4 @@
+![image](https://i.imgur.com/6auLI2I.png)
 ## Catálogo
 * [US10 - Listar títulos](#US10)
 * [US11 - Separar títulos em categorias](#US11)
