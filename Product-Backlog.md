@@ -4,6 +4,7 @@
 |:--------:|:--------:|:----------------------:|:---------------------------:|
 |09/10/2018|   0.1    |  Criação do documento |  Guilherme Aguiar|
 |09/10/2018|   0.2    | Adição do Backlog do catálogo | Gabriela Guedes| 
+|10/10/2018|   0.3    | Adicionando a metodologia | Gabriela Guedes| 
 
 # Sumário
 ----------------
@@ -30,7 +31,7 @@
 
 
 ## 2. <a name="2">Metodologia</a>
-<p align = "justify"> </p>
+<p align = "justify"> Dividimos as funcionalidades obtidas no <a href="./MoSCoW">MoscoW</a> em uma planilha. A partir disso, separamos os épicos e <i>User Stories</i>  e indentificamos os objetivos de cada ação. As <i>User Stories</i> foram pontuadas e tiveram sua prioridade definida. Com a tabela montada foi dividido entre os integrantes a mesma quantidade de <i>User Stories</i> a ser feita</p>
 
 ## 3. <a name="3">Product Backlog</a>
 * [Gerenciar conta e perfil](./Product-Backlog-Conta)
