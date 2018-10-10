@@ -32,7 +32,7 @@
 <p align = "justify"> </p>
 
 ## 3. <a name="3">Product Backlog</a>
-* [Gerenciar conta e perfil](./Product-Backlog-Gerenciar)
+* [Gerenciar conta e perfil](./Product-Backlog-Conta)
 * [Pagamento](./Product-Backlog-Pagamento)
 * [Downloads](./Product-Backlog-Downloads)
 * [Reprodução de Vídeo](./Product-Backlog-Reproducao)
