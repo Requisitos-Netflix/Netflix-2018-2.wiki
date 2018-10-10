@@ -78,9 +78,10 @@
 
 ## US08 <a name="8">  Habilitar fullscreen no computador e em tablets</a>
 - [ ] A funcionalidade deve conter um botão para acionar a a exibição em fullscreen
-- [ ] A funcionalidade deve ter um botão visivel durante a reprodução do vídeo
+- [ ] A funcionalidade deve ter um botão visivel no player de reprodução do vídeo
 - [ ] A funcionalidade deve ocupar toda a tela do dispositivo após o usuário clicar no botão
 - [ ] A funcionalidade deve permitir que a tela volte a sua configuração inicial após o botão ser clicado novamente
+- [ ] A funcionalidade deve ser ativada ou desativada pelo duplo clique do usuário na tela
 
 ## <a name="9"> US09 - Continuar reprodução do vídeo de onde parou</a>
 - [ ] A funcionalidade deve salvar o tempo do vídeo em que o usuário saiu da
