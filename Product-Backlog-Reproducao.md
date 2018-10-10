@@ -66,12 +66,13 @@
 - [ ] A funcionalidade deve exigir uma confirmação da ação após o clique.
 - [ ] A funcionalidade deve interromper o acesso ao aplicativo de todos os aparelhos logados.
 
-## US07 <a name="7">  Selecionar qualidade de reprodução do video </a>
+---
+
+## US07 <a name="7">  Selecionar qualidade de reprodução do video</a>
 - [ ] A funcionalidade deve ser acessada a partir do menu de configurações.
-- [ ] A funcinalidade deve demandar a senha da conta para ser acessada.
-- [ ] A funcionalidade deve permitir a criação de um PIN para restringir acesso a filmes e séries específicos.
-- [ ] A funcionalidade deve possibilitar a restrição por PIN de acordo com a classificação etária da série.
-- [ ] A funcionalidade deve possibilitar a restrição por PIN de títulos específicos.
+- [ ] A funcionalidade deve selecionar o nível da qualidade de reprodução e o uso de dados.
+- [ ] A funcinalidade deve selecionar o nível de qualidade em baixo, médio e alto.
+- [ ] A funcionalidade deve possuir a opção de modo automático, para que a qualidade do vídeo se adapte à velocidade da internet
 
 ---
 
