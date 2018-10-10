@@ -24,12 +24,7 @@
 ---
 
 ## US01 <a name="1">  Ter um player funcional</a>
-- [ ] A funcionalidade deve exibir os campos de telefone ou email assim como um botão que permite ao usuário avançar caso tenha inserido dados válidos.<br/>
-- [ ] A funcionalidade deve exibir mensagem de erro, caso o usuário insira dados incorretos.<br/>
-- [ ] A funcionalidade deve exibir caso o usuário avance no cadastro na aplicação os campos de Email e Senha assim como um botão de avançar caso o usuário tenha inserido dados válidos.<br/>
-- [ ] A funcionalidade deve exibir a opção de adicionar avatar do perfil assim como a opção alterar as opções de perfil.<br/>
-- [ ] A funcionalidade deve exibir a opção de salvar informações de login para que o usuário tenha comodidade de não ter que ficar se logando a cada vez que desejar navegar pela aplicação.<br/>
-- [ ] A funcionalidade deve direcionar o usuário para a tela de selecionar perfil da aplicação.<br/>
+
 
 ---
 
@@ -52,23 +47,16 @@
 ---
 
 ## US04 <a name="4">  Aumentar/Diminuir volume</a>
-- [ ] A funcionalidade deve possuir um botão na tela que permita aumentar o volume do vídeo. </br>
-- [ ] A funcionalidade deve possuir um botão na tela que permita diminuir o volume do vídeo </br>
+- [ ] A funcionalidade deve possuir um botão no player que permita aumentar o volume do vídeo. </br>
+- [ ] A funcionalidade deve possuir um botão no player que permita diminuir o volume do vídeo </br>
 
 ## US05 <a name="5">  Ter opção para selecionar outros episódios </a>
-- [ ] A funcionalidade deve ser acessada a partir do menu de configurações.
-- [ ] A funcinalidade deve demandar a senha da conta para ser acessada.
-- [ ] A funcionalidade deve permitir a criação de um PIN para restringir acesso a filmes e séries específicos.
-- [ ] A funcionalidade deve possibilitar a restrição por PIN de acordo com a classificação etária da série.
-- [ ] A funcionalidade deve possibilitar a restrição por PIN de títulos específicos.
+
 
 ---
 
 ## US06 <a name="6">  Pular abertura</a>
-- [ ] A funcionalidade só deve estar presente no Netflix em computadores.
-- [ ] A funcionalidade deve ser acessada a partir do menu de configurações.
-- [ ] A funcionalidade deve exigir uma confirmação da ação após o clique.
-- [ ] A funcionalidade deve interromper o acesso ao aplicativo de todos os aparelhos logados.
+
 
 ---
 
