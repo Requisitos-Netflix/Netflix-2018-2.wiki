@@ -1,0 +1,43 @@
+### Histórico de Revisões
+
+|   Data   |  Versão  |        Descrição       |          Autor(es)          |
+|:--------:|:--------:|:----------------------:|:---------------------------:|
+|16/09/2018|   0.1    |  Criação do documento |  Guilherme Siqueira|
+|16/09/2018|   0.2    |  Adicionando escopo de segurança |  Guilherme Siqueira|
+
+
+# Sumário
+----------------
+ 1. [Introdução](#1)
+    * 1.1 [Finalidade](#1_1)
+    * 1.2 [Escopo](#1_2)
+    * 1.3 [Visão Geral](#1_3)
+2. [Metodologia](#2)
+3. [*NFR Framework*](#3)
+4. [Conclusão](#4)
+
+## 1. <a name="1"> Introdução</a>
+
+### 1.1 <a name="1_1">Finalidade</a>
+ <p align = "justify">Este documento possui como finalidade o uso do <i>NFR Framework</i> para foco nos requisitos não funcionais do Netflix.</p>
+
+### 1.2 <a name="1_2">Escopo</a>
+ <p align = "justify"> Foi utilizado o <i>NFR Framework</i> junto com o modelo <i>Softgoal Interdependency Graph - SIG</i> para focagem nos requisitos não funcionais do Netflix. </p>
+
+ META GERAL|META|OBSERVAÇÕES
+:-:|:-:|:-:|
+||Proteção de dados sensíveis|- Criptografar senha;<br>- Proteger dados de cartão de crédito;<br>- Proteger dados de conta bancária cadastrada em débito em conta.|
+|**Segurança**|Autenticação do Usuário|- Utilizar login e senha para acesso.|
+||Verificação da autenticidade da forma de pagamento|- Verificar em tempo real os dados dos cartões de créditos junto à central do cartão de crédito;<br>- Verificar validade do cartão pré-pago;<br>- Comunicar com bancos Bradesco, Santander e Caixa para comprovação dos dados bancários. |
+
+
+
+
+### 1.3 <a name="1_3">Visão Geral</a>
+<p align = "justify">O objetivo deste artefato é focar em requisitos não funcionais, pois existe uma dificuldade em elicitar e documentar esses requisitos.</p>
+
+## 2. <a name="2">Metodologia</a>
+<p align = "justify">Para modelar os requisitos com <i>NFR Framework</i>, utilizou-se requisitos não-funcionais já elicitados anteriormente. Porém, utilizou-se a aplicação para fins de separação dos requisitos não-funcionais em <b>metas</b>. </p>
+
+## 3. <a name="3"><i>NFR Framework</i></a>
+
