@@ -9,6 +9,7 @@
 |16/10/2018|   0.5    |  Adicionando NFR de organização da página inicial do catálogo |Gabriela Guedes|
 |17/10/2018|   0.6    |  Adicionando SIG de qualidade de streaming |  Guilherme Antonio|
 |17/10/2018|   0.7    |  Adicionando NFR de Uso contínuo | Bruno Rodrigues Santos |
+|17/10/2018|   0.8    |  Adicionando organização da página de catpalogo na tabela | Gabriela Guedes|
 # Sumário
 ----------------
  1. [Introdução](#1)
@@ -39,11 +40,19 @@
 ||Proteção de dados sensíveis|- Criptografar senha;<br>- Proteger dados de cartão de crédito;<br>- Proteger dados de conta bancária cadastrada em débito em conta.|
 |**Segurança**|Autenticação do Usuário|- Utilizar e-mail e senha para acesso;<br>- Utilizar número de celular e senha para acesso|
 ||Verificação da autenticidade da forma de pagamento|- Verificar em tempo real os dados dos cartões de créditos junto à central do cartão de crédito;<br>- Verificar validade do cartão pré-pago;<br>- Comunicar com bancos Bradesco, Santander e Caixa para comprovação dos dados bancários.|
+|||
 ||Velocidade rápida de Download de streaming online|- CDN (Content Delivery Network);<br>- Open Connect (Criado pela Netflix).|
 |**Qualidade de Streaming**|Boa qualidade de vídeo|- Possibilidade de baixar streaming no dispositivo;<br>- CDN (Content Delivery Network)|
 ||Boa usabilidade no streaming|- Opções de play/Pause;<br>- Opção de ir para próximo episódio (séries/documentarios);<br>- Opção de ver Episodios e temporadas (Serie/ Documentario);<br>- Escolher idioma/legenda;<br>- Descrição do streaming após algum tempo pausado;<br>- Opção de fullscream<br>- ter thumbnail|
+|||
 |**Usabilidade**| Uso contínuo da plataforma sem interrupções | Renovação de assinatura automática para que não haja interrupções no uso do serviço. |
+|||
 |**Qualidade de conteúdo**| Manter o padrão de qualidade de conteúdo | - Diversificar catálogo<br>- Investir em contéudo original<br> - Assimilar feedback do usuário |
+|||
+||Seleção de títulos relevantes para cada perfil| - Mostrar títulos parcialmente assistidos<br> - Lista de títulos criada pelo usuário <br> - Algorítimo de recomendação baseando-se em títulos já assistidos|
+|**Organização do Catálogo**|Facilidade em encontrar novos títulos| - Divisão de títulos por categoria <br> - Barra de pesquisa<br> - Algorítimo de recomendação baseando-se em títulos já assistidos|
+||Visualização simples dos títulos, de forma que possa ser mostrado mais de um na mesma página| - Divisão de títulos por categoria <br> - Fácil visualização do nome, descrição, avaliação e faixa etária dos títulos|
+
 
 ### 1.3 <a name="1_3">Objetivo</a>
 <p align = "justify">O objetivo deste artefato é focar em requisitos não funcionais, pois existe uma dificuldade em elicitar e documentar esses requisitos.</p>
