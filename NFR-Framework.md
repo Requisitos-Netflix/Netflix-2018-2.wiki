@@ -64,6 +64,10 @@
 
 ## 3.5 <a name="3_5"><i>Qualidade do Conteúdo</i></a>
 [<img src="https://i.imgur.com/wMDZTor.png">](https://i.imgur.com/wMDZTor.png)
+
+## 3.6 <a name="3_6"><i>Uso contínuo da plataforma</i></a>
+[<img src="https://i.imgur.com/XpeDYLq.png">](https://i.imgur.com/XpeDYLq.png)
+
 ## 4. <a name="4"><i>Resultados</i></a>
 <p align = "justify">Com os <i>Softgoal Interdependency Graph - SIG</i> elaborados, foi possível modularizar a aplicação, e de quebra elicitou-se mais alguns requisitos. São eles:
 </p>
