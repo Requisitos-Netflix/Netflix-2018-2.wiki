@@ -22,6 +22,7 @@
     * 3.3 [Qualidade de Streaming](#3_3)
     * 3.4 [Organização do catálogo](#3_4)
     * 3.5 [Qualidade do conteúdo](#3_5)
+    * 3.6 [Uso contínuo da plataforma](#3_6)
 4. [Resultados](#4)
 5. [Conclusão](#5)
 
