@@ -13,6 +13,8 @@
 |17/10/2018|   0.9    |  Adicionando requisitos encontrados | Gabriela Guedes|
 |17/10/2018|   1.0    |  Adicionando NFR satisfação do usuário | Gabriel Carvalho|
 |17/10/2018|   1.1    |  Adicionando NFR de escalabilidade | Vitor Leal|
+|17/10/2018|   1.2    |  Pequenas correções | Djorkaeff Alexandre|
+
 # Sumário
 ----------------
  1. [Introdução](#1)
