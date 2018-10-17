@@ -41,6 +41,7 @@
 ||Velocidade rápida de Download de streaming online|- CDN (Content Delivery Network);<br>- Open Connect (Criado pela Netflix).|
 |**Qualidade de Streaming**|Boa qualidade de vídeo|- Possibilidade de baixar streaming no dispositivo;<br>- CDN (Content Delivery Network)|
 ||Boa usabilidade no streaming|- Opções de play/Pause;<br>- Opção de ir para próximo episódio (séries/documentarios);<br>- Opção de ver Episodios e temporadas (Serie/ Documentario);<br>- Escolher idioma/legenda;<br>- Descrição do streaming após algum tempo pausado;<br>- Opção de fullscream<br>- ter thumbnail|
+|**Usabilidade**| Uso contínuo da plataforma sem interrupções | Renovação de assinatura automática para que não haja interrupções no uso do serviço. |
 
 ### 1.3 <a name="1_3">Objetivo</a>
 <p align = "justify">O objetivo deste artefato é focar em requisitos não funcionais, pois existe uma dificuldade em elicitar e documentar esses requisitos.</p>
