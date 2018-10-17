@@ -26,6 +26,7 @@
     * 3.5 [Qualidade do conteúdo](#3_5)
     * 3.6 [Uso contínuo da plataforma](#3_6)
     * 3.7 [Escalabilidade](#3_7)
+    * 3.8 [Performance App](#3_8)
 4. [Resultados](#4)
 5. [Conclusão](#5)
 
@@ -54,6 +55,19 @@
 ||Seleção de títulos relevantes para cada perfil| - Mostrar títulos parcialmente assistidos<br> - Lista de títulos criada pelo usuário <br> - Algorítimo de recomendação baseando-se em títulos já assistidos|
 |**Organização do Catálogo**|Facilidade em encontrar novos títulos| - Divisão de títulos por categoria <br> - Barra de pesquisa<br> - Algorítimo de recomendação baseando-se em títulos já assistidos|
 ||Visualização simples dos títulos, de forma que possa ser mostrado mais de um na mesma página| - Divisão de títulos por categoria <br> - Fácil visualização do nome, descrição, avaliação e faixa etária dos títulos|
+|||
+|| Tecnologia que ajude no desempenho | - Desenvolvimento em uma tecnologia focada em performance |
+|**Desempenho do app**| manter a qualidade de streaming | - Disponibilizar Download para diminuir o processamento durante o streaming;<br >- Carregamento mais rapido; <br > - Boa conexão como servidore;<br >- Grande quantidade de servidores;<br >- Servidores em varias regiões diferentes;<br >
+|| Pouca exigência do sistema | - Armazenamento em cache de disco; <br >- Diminuir o custo de processamento do sistema; <br > - Baixa drenagem de bateria do aparelho
+|| Redução do uso de memória | - Evitar requisições desnecessárias; <br > - diminuir a resolução de imagens e animações ;
+
+
+
+
+
+
+
+
 
 
 ### 1.3 <a name="1_3">Objetivo</a>
@@ -82,6 +96,9 @@
 
 ## 3.7 <a name="3_7"><i> Escalabilidade </i> </a>
 [<img src="https://i.imgur.com/vFHR4En.png">](https://i.imgur.com/vFHR4En.png)
+## 3.8 <a name="3_8"><i>Performance app</i></a>
+[<img src="https://github.com/Requisitos-Netflix/Netflix-2018-2/blob/master/imagens/performanceapp.png?raw=true">](https://github.com/Requisitos-Netflix/Netflix-2018-2/blob/master/imagens/performanceapp.png?raw=true)
+
 
 ## 4. <a name="4"><i>Resultados</i></a>
 <p align = "justify">Com os <i>Softgoal Interdependency Graph - SIG</i> elaborados, foi possível modularizar a aplicação, e de quebra elicitou-se mais alguns requisitos. São eles:
