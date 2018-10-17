@@ -4,7 +4,7 @@
 |:--------:|:--------:|:----------------------:|:---------------------------:|
 |16/09/2018|   0.1    |  Criação do documento |  Guilherme Siqueira|
 |16/09/2018|   0.2    |  Adicionando escopo de segurança |  Guilherme Siqueira|
-|16/09/2018|   0.3    |  Adicionando SIG de segurança |  Guilherme Siqueira|
+|16/09/2018|   0.3    |  Adicionando SIG de segurança e requisitos elicitados|  Guilherme Siqueira|
 |16/09/2018|   0.4    |  Adicionando NFR de qualidade de streaming |  Guilherme Antonio|
 
 
