@@ -65,7 +65,7 @@
 [<img src="https://i.imgur.com/wMDZTor.png">](https://i.imgur.com/wMDZTor.png)
 
 ### 3.6 <a name="3_4"><i>Uso contínuo da plataforma</i></a>
-![img](https://i.imgur.com/knmcjoj.png)
+![img](https://i.imgur.com/XpeDYLq.png)
 
 ## 4. <a name="4"><i>Resultados</i></a>
 <p align = "justify">Com os <i>Softgoal Interdependency Graph - SIG</i> elaborados, foi possível modularizar a aplicação, e de quebra elicitou-se mais alguns requisitos. São eles:
