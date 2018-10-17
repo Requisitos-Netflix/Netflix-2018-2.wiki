@@ -88,21 +88,21 @@
 ### 3.4 <a name="3_4"><i>Organização do Catálogo</i></a>
 [![img](https://i.imgur.com/LHTk29G.png)](https://i.imgur.com/LHTk29G.png)
 
-## 3.5 <a name="3_5"><i>Qualidade do Conteúdo</i></a>
+### 3.5 <a name="3_5"><i>Qualidade do Conteúdo</i></a>
 [<img src="https://i.imgur.com/wMDZTor.png">](https://i.imgur.com/wMDZTor.png)
 
-## 3.6 <a name="3_6"><i>Uso contínuo da plataforma</i></a>
+### 3.6 <a name="3_6"><i>Uso contínuo da plataforma</i></a>
 [<img src="https://i.imgur.com/XpeDYLq.png">](https://i.imgur.com/XpeDYLq.png)
 
-## 3.7 <a name="3_7"><i> Escalabilidade </i> </a>
+### 3.7 <a name="3_7"><i> Escalabilidade </i> </a>
 [<img src="https://i.imgur.com/vFHR4En.png">](https://i.imgur.com/vFHR4En.png)
-## 3.8 <a name="3_8"><i>Performance app</i></a>
+### 3.8 <a name="3_8"><i>Performance app</i></a>
 [<img src="https://github.com/Requisitos-Netflix/Netflix-2018-2/blob/master/imagens/performanceapp.png?raw=true">](https://github.com/Requisitos-Netflix/Netflix-2018-2/blob/master/imagens/performanceapp.png?raw=true)
 
-# 3.9 <a name="3_9"><i>Usabilidade</i></a>
+### 3.9 <a name="3_9"><i>Usabilidade</i></a>
 [<img src="https://i.imgur.com/GIMz8GH.jpg">](https://i.imgur.com/GIMz8GH.jpg)
 
-## 3.10 <a name="3_10"><i> Satisfação do Usuário </i> </a>
+### 3.10 <a name="3_10"><i> Satisfação do Usuário </i> </a>
 [<img src="https://i.imgur.com/hPdCVDo.jpg">](https://i.imgur.com/hPdCVDo.jpg)
 
 ## 4. <a name="4"><i>Resultados</i></a>
