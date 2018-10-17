@@ -11,6 +11,7 @@
 |17/10/2018|   0.7    |  Adicionando NFR de Uso contínuo | Bruno Rodrigues Santos |
 |17/10/2018|   0.8    |  Adicionando organização da página de catpalogo na tabela | Gabriela Guedes|
 |17/10/2018|   0.9    |  Adicionando requisitos encontrados | Gabriela Guedes|
+|17/10/2018|   0.10    |  Adicionando NFR satisfação do usuário | Gabriel Carvalho|
 # Sumário
 ----------------
  1. [Introdução](#1)
@@ -28,6 +29,7 @@
     * 3.7 [Escalabilidade](#3_7)
     * 3.8 [Performance App](#3_8)
     * 3.9 [Usabilidade](#3_9)
+    * 3.10 [Satisfação do Usuário](#3_10)
 4. [Resultados](#4)
 5. [Conclusão](#5)
 
@@ -99,6 +101,8 @@
 # 3.9 <a name="3_9"><i>Usabilidade</i></a>
 [<img src="https://i.imgur.com/GIMz8GH.jpg">](https://i.imgur.com/GIMz8GH.jpg)
 
+## 3.10 <a name="3_10"><i> Satisfação do Usuário </i> </a>
+[<img src="https://i.imgur.com/srm6jF7.jpg">](https://imgur.com/a/uCk30OZ)
 
 ## 4. <a name="4"><i>Resultados</i></a>
 <p align = "justify">Com os <i>Softgoal Interdependency Graph - SIG</i> elaborados, foi possível modularizar a aplicação, e de quebra elicitou-se mais alguns requisitos. São eles:
