@@ -12,6 +12,7 @@
 |17/10/2018|   0.8    |  Adicionando organização da página de catpalogo na tabela | Gabriela Guedes|
 |17/10/2018|   0.9    |  Adicionando requisitos encontrados | Gabriela Guedes|
 |17/10/2018|   1.0    |  Adicionando NFR satisfação do usuário | Gabriel Carvalho|
+|17/10/2018|   1.1    |  Adicionando NFR de escalabilidade | Vitor Leal|
 # Sumário
 ----------------
  1. [Introdução](#1)
