@@ -2,12 +2,12 @@
 
 |   Data   |  Versão  |        Descrição       |          Autor(es)          |
 |:--------:|:--------:|:----------------------:|:---------------------------:|
-|16/09/2018|   0.1    |  Criação do documento |  Guilherme Siqueira|
-|16/09/2018|   0.2    |  Adicionando escopo de segurança |  Guilherme Siqueira|
-|16/09/2018|   0.3    |  Adicionando SIG de segurança e requisitos elicitados|  Guilherme Siqueira|
-|16/09/2018|   0.4    |  Adicionando NFR de qualidade de streaming |  Guilherme Antonio|
-|16/09/2018|  0.5   | Adicionando NFR de organização da página inicial do catálogo |Gabriela Guedes|
-
+|16/10/2018|   0.1    |  Criação do documento |  Guilherme Siqueira|
+|16/10/2018|   0.2    |  Adicionando escopo de segurança |  Guilherme Siqueira|
+|16/10/2018|   0.3    |  Adicionando SIG de segurança e requisitos elicitados|  Guilherme Siqueira|
+|16/10/2018|   0.4    |  Adicionando NFR de qualidade de streaming |  Guilherme Antonio|
+|16/10/2018|   0.5    |  Adicionando NFR de organização da página inicial do catálogo |Gabriela Guedes|
+|17/10/2018|   0.6    |  Adicionando SIG de qualidade de streaming |  Guilherme Antonio|
 # Sumário
 ----------------
  1. [Introdução](#1)
@@ -37,7 +37,9 @@
 ||Proteção de dados sensíveis|- Criptografar senha;<br>- Proteger dados de cartão de crédito;<br>- Proteger dados de conta bancária cadastrada em débito em conta.|
 |**Segurança**|Autenticação do Usuário|- Utilizar e-mail e senha para acesso;<br>- Utilizar número de celular e senha para acesso|
 ||Verificação da autenticidade da forma de pagamento|- Verificar em tempo real os dados dos cartões de créditos junto à central do cartão de crédito;<br>- Verificar validade do cartão pré-pago;<br>- Comunicar com bancos Bradesco, Santander e Caixa para comprovação dos dados bancários.|
-
+||Velocidade rápida de Download de streaming online|- CDN (Content Delivery Network);<br>- Open Connect (Criado pela Netflix).|
+|**Qualidade de Streaming**|Boa qualidade de vídeo|- Possibilidade de baixar streaming no dispositivo;<br>- CDN (Content Delivery Network)|
+||Boa usabilidade no streaming|- Opções de play/Pause;<br>- Opção de ir para próximo episódio (séries/documentarios);<br>- Opção de ver Episodios e temporadas (Serie/ Documentario);<br>- Escolher idioma/legenda;<br>- Descrição do streaming após algum tempo pausado;<br>- Opção de fullscream<br>- ter thumbnail|
 
 ### 1.3 <a name="1_3">Objetivo</a>
 <p align = "justify">O objetivo deste artefato é focar em requisitos não funcionais, pois existe uma dificuldade em elicitar e documentar esses requisitos.</p>
