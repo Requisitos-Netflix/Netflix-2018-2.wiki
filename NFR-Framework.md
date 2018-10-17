@@ -10,6 +10,7 @@
 |17/10/2018|   0.6    |  Adicionando SIG de qualidade de streaming |  Guilherme Antonio|
 |17/10/2018|   0.7    |  Adicionando NFR de Uso contínuo | Bruno Rodrigues Santos |
 |17/10/2018|   0.8    |  Adicionando organização da página de catpalogo na tabela | Gabriela Guedes|
+|17/10/2018|   0.9    |  Adicionando requisitos encontrados | Gabriela Guedes|
 # Sumário
 ----------------
  1. [Introdução](#1)
@@ -96,4 +97,7 @@ Requisito|Tipo|
 |Boa usabilidade no streaming|Não Funcional
 |Velocidade rápida de Download de streaming online|Não Funcional
 |Ter thumbnail no streaming|Funcional
-
+|Facilidade de encontrar títulos | Não Funcional|
+|Seleção de títulos relevantes para cada perfil|Não Funcional|
+|Mostrar títulos parcialmente assistidos|Funcional|
+|Visualização simplificada dos títulos|Não Funcional|
