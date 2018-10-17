@@ -20,6 +20,7 @@
     * 3.2 [Segurança](#3_2)
     * 3.3 [Qualidade de Streaming](#3_3)
     * 3.4 [Organização do catálogo](#3_4)
+    * 3.5 [Qualidade do conteúdo](#3_5)
 4. [Resultados](#4)
 5. [Conclusão](#5)
 
@@ -56,6 +57,8 @@
 ### 3.4 <a name="3_4"><i>Organização do Catálogo</i></a>
 ![img](https://i.imgur.com/LHTk29G.png)
 
+## 3.5 <a name="3_5"><i>Qualidade do Conteúdo</i></a>
+[<img src="https://i.imgur.com/wMDZTor.png">](https://i.imgur.com/wMDZTor.png)
 ## 4. <a name="4"><i>Resultados</i></a>
 <p align = "justify">Com os <i>Softgoal Interdependency Graph - SIG</i> elaborados, foi possível modularizar a aplicação, e de quebra elicitou-se mais alguns requisitos. São eles:
 </p>
