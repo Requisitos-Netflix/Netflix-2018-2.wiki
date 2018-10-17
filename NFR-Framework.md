@@ -42,6 +42,7 @@
 |**Qualidade de Streaming**|Boa qualidade de vídeo|- Possibilidade de baixar streaming no dispositivo;<br>- CDN (Content Delivery Network)|
 ||Boa usabilidade no streaming|- Opções de play/Pause;<br>- Opção de ir para próximo episódio (séries/documentarios);<br>- Opção de ver Episodios e temporadas (Serie/ Documentario);<br>- Escolher idioma/legenda;<br>- Descrição do streaming após algum tempo pausado;<br>- Opção de fullscream<br>- ter thumbnail|
 |**Usabilidade**| Uso contínuo da plataforma sem interrupções | Renovação de assinatura automática para que não haja interrupções no uso do serviço. |
+|**Qualidade de conteúdo**| Manter o padrão de qualidade de conteúdo | - Diversificar catálogo<br>- Investir em contéudo original<br> - Assimilar feedback do usuário |
 
 ### 1.3 <a name="1_3">Objetivo</a>
 <p align = "justify">O objetivo deste artefato é focar em requisitos não funcionais, pois existe uma dificuldade em elicitar e documentar esses requisitos.</p>
@@ -63,10 +64,6 @@
 
 ## 3.5 <a name="3_5"><i>Qualidade do Conteúdo</i></a>
 [<img src="https://i.imgur.com/wMDZTor.png">](https://i.imgur.com/wMDZTor.png)
-
-### 3.6 <a name="3_4"><i>Uso contínuo da plataforma</i></a>
-![img](https://i.imgur.com/XpeDYLq.png)
-
 ## 4. <a name="4"><i>Resultados</i></a>
 <p align = "justify">Com os <i>Softgoal Interdependency Graph - SIG</i> elaborados, foi possível modularizar a aplicação, e de quebra elicitou-se mais alguns requisitos. São eles:
 </p>
