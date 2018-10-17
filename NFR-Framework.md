@@ -8,6 +8,7 @@
 |16/10/2018|   0.4    |  Adicionando NFR de qualidade de streaming |  Guilherme Antonio|
 |16/10/2018|   0.5    |  Adicionando NFR de organização da página inicial do catálogo |Gabriela Guedes|
 |17/10/2018|   0.6    |  Adicionando SIG de qualidade de streaming |  Guilherme Antonio|
+|17/10/2018|   0.7    |  Adicionando NFR de Uso contínuo | Bruno Rodrigues Santos |
 # Sumário
 ----------------
  1. [Introdução](#1)
