@@ -23,4 +23,8 @@ Modelagem
 - [:sunrise_over_mountains: Cenários](https://github.com/Requisitos-Netflix/Netflix-2018-2/wiki/Cenários)
 - [:mens: Casos de Uso](https://github.com/Requisitos-Netflix/Netflix-2018-2/wiki/Casos-de-Uso)
 - [:book:Product Backlog](https://github.com/Requisitos-Netflix/Netflix-2018-2/wiki/Product-Backlog)
+    * [Gerenciar conta e perfil](https://github.com/Requisitos-Netflix/Netflix-2018-2/wiki/Product-Backlog-Conta)
+    * [Pagamento](https://github.com/Requisitos-Netflix/Netflix-2018-2/wiki/Product-Backlog-Pagamento)
+    * [Reprodução de Video](https://github.com/Requisitos-Netflix/Netflix-2018-2/wiki/Product-Backlog-Reproducao)
+    * [Catálogos](https://github.com/Requisitos-Netflix/Netflix-2018-2/wiki/Product-Backlog-Catalogo)
 - [NFR Framework](https://github.com/Requisitos-Netflix/Netflix-2018-2/wiki/NFR-Framework)
