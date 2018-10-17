@@ -60,14 +60,10 @@
 |**Desempenho do app**| manter a qualidade de streaming | - Disponibilizar Download para diminuir o processamento durante o streaming;<br >- Carregamento mais rapido; <br > - Boa conexão como servidore;<br >- Grande quantidade de servidores;<br >- Servidores em varias regiões diferentes;<br >
 || Pouca exigência do sistema | - Armazenamento em cache de disco; <br >- Diminuir o custo de processamento do sistema; <br > - Baixa drenagem de bateria do aparelho
 || Redução do uso de memória | - Evitar requisições desnecessárias; <br > - diminuir a resolução de imagens e animações ;
-
-
-
-
-
-
-
-
+|||
+||Diversidade de catálogo nas diferentes regiões| - Utilizar múltiplos bancos de dados|
+|**Escalabilidade**|Ferramenta de fácil acesso e disponibilidade| - Utilizar múltiplos bancos de dados <br> - Ajustar idioma padrão de acordo com a localização <br> - Maior confiabilidade|
+||Maior confiabilidade| - Desenvolvimento automatizado <br> - Testar cada Funcionalidade|
 
 
 ### 1.3 <a name="1_3">Objetivo</a>
