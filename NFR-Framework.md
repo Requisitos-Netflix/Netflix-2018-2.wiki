@@ -21,15 +21,16 @@
     * 1.3 [Visão Geral](#1_3)
 2. [Metodologia](#2)
 3. [*NFR Framework*](#3)
-    * 3.1 [Segurança](#3_2)
-    * 3.2 [Qualidade de Streaming](#3_3)
-    * 3.3 [Organização do catálogo](#3_4)
-    * 3.4 [Qualidade do conteúdo](#3_5)
-    * 3.5 [Uso contínuo da plataforma](#3_6)
-    * 3.6 [Escalabilidade](#3_7)
-    * 3.7 [Performance App](#3_8)
-    * 3.8 [Usabilidade](#3_9)
-    * 3.9 [Satisfação do Usuário](#3_10)
+    * 3.1 [Geral](#3_1)
+    * 3.2 [Segurança](#3_2)
+    * 3.3 [Qualidade de Streaming](#3_3)
+    * 3.4 [Organização do catálogo](#3_4)
+    * 3.5 [Qualidade do conteúdo](#3_5)
+    * 3.6 [Uso contínuo da plataforma](#3_6)
+    * 3.7 [Escalabilidade](#3_7)
+    * 3.8 [Performance App](#3_8)
+    * 3.9 [Usabilidade](#3_9)
+    * 3.10 [Satisfação do Usuário](#3_10)
 4. [Resultados](#4)
 5. [Conclusão](#5)
 
@@ -76,30 +77,32 @@
 <p align = "justify">Para modelar os requisitos com <i>NFR Framework</i>, utilizou-se requisitos não-funcionais já elicitados anteriormente. Porém, utilizou-se a aplicação para fins de separação dos requisitos não-funcionais em <b>metas</b>. </p>
 
 ## 3. <a name="3"><i>NFR Framework</i></a>
-### 3.1 <a name="3_2"><i>Segurança</i></a>
+### 3.1 <a name="3_1">Geral<i></i></a>
+[![img](https://i.imgur.com/5uIf47q.jpg)](https://i.imgur.com/5uIf47q.jpg)
+### 3.2 <a name="3_2"><i>Segurança</i></a>
 [<img src="https://raw.githubusercontent.com/Requisitos-Netflix/Netflix-2018-2/master/imagens/segurancaNFR.png">](https://raw.githubusercontent.com/Requisitos-Netflix/Netflix-2018-2/master/imagens/segurancaNFR.png)
 
-### 3.2 <a name="3_3"><i>Qualidade de Streaming</i></a>
+### 3.3 <a name="3_3"><i>Qualidade de Streaming</i></a>
 [<img src="https://github.com/Requisitos-Netflix/Netflix-2018-2/blob/master/imagens/Diagrama-NFR-qualidade-streaming.png?raw=true">](https://github.com/Requisitos-Netflix/Netflix-2018-2/blob/master/imagens/Diagrama-NFR-qualidade-streaming.png?raw=true)
 
-### 3.3 <a name="3_4"><i>Organização do Catálogo</i></a>
+### 3.4 <a name="3_4"><i>Organização do Catálogo</i></a>
 [![img](https://i.imgur.com/LHTk29G.png)](https://i.imgur.com/LHTk29G.png)
 
-## 3.4 <a name="3_5"><i>Qualidade do Conteúdo</i></a>
+## 3.5 <a name="3_5"><i>Qualidade do Conteúdo</i></a>
 [<img src="https://i.imgur.com/wMDZTor.png">](https://i.imgur.com/wMDZTor.png)
 
-## 3.5 <a name="3_6"><i>Uso contínuo da plataforma</i></a>
+## 3.6 <a name="3_6"><i>Uso contínuo da plataforma</i></a>
 [<img src="https://i.imgur.com/XpeDYLq.png">](https://i.imgur.com/XpeDYLq.png)
 
-## 3.6 <a name="3_7"><i> Escalabilidade </i> </a>
+## 3.7 <a name="3_7"><i> Escalabilidade </i> </a>
 [<img src="https://i.imgur.com/vFHR4En.png">](https://i.imgur.com/vFHR4En.png)
-## 3.7 <a name="3_8"><i>Performance app</i></a>
+## 3.8 <a name="3_8"><i>Performance app</i></a>
 [<img src="https://github.com/Requisitos-Netflix/Netflix-2018-2/blob/master/imagens/performanceapp.png?raw=true">](https://github.com/Requisitos-Netflix/Netflix-2018-2/blob/master/imagens/performanceapp.png?raw=true)
 
-# 3.8 <a name="3_9"><i>Usabilidade</i></a>
+# 3.9 <a name="3_9"><i>Usabilidade</i></a>
 [<img src="https://i.imgur.com/GIMz8GH.jpg">](https://i.imgur.com/GIMz8GH.jpg)
 
-## 3.9 <a name="3_10"><i> Satisfação do Usuário </i> </a>
+## 3.10 <a name="3_10"><i> Satisfação do Usuário </i> </a>
 [<img src="https://i.imgur.com/hPdCVDo.jpg">](https://i.imgur.com/hPdCVDo.jpg)
 
 ## 4. <a name="4"><i>Resultados</i></a>
