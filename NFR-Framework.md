@@ -98,7 +98,7 @@
 # 3.8 <a name="3_9"><i>Usabilidade</i></a>
 [<img src="https://i.imgur.com/GIMz8GH.jpg">](https://i.imgur.com/GIMz8GH.jpg)
 
-## 3.10 <a name="3_9"><i> Satisfação do Usuário </i> </a>
+## 3.9 <a name="3_10"><i> Satisfação do Usuário </i> </a>
 [<img src="https://i.imgur.com/hPdCVDo.jpg">](https://i.imgur.com/hPdCVDo.jpg)
 
 ## 4. <a name="4"><i>Resultados</i></a>
