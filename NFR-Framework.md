@@ -6,7 +6,7 @@
 |16/09/2018|   0.2    |  Adicionando escopo de segurança |  Guilherme Siqueira|
 |16/09/2018|   0.3    |  Adicionando SIG de segurança e requisitos elicitados|  Guilherme Siqueira|
 |16/09/2018|   0.4    |  Adicionando NFR de qualidade de streaming |  Guilherme Antonio|
-
+|16/09/2018|  0.5   | Adicionando NFR de organização da página inicial do catálogo |Gabriela Guedes|
 
 # Sumário
 ----------------
@@ -19,6 +19,7 @@
     * 3.1 [Geral](#3_1)
     * 3.2 [Segurança](#3_2)
     * 3.3 [Qualidade de Streaming](#3_3)
+    * 3.4 [Organização do catálogo](#3_4)
 4. [Resultados](#4)
 5. [Conclusão](#5)
 
@@ -51,6 +52,9 @@
 
 ### 3.3 <a name="3_3"><i>Qualidade de Streaming</i></a>
 [<img src="https://github.com/Requisitos-Netflix/Netflix-2018-2/blob/master/imagens/Diagrama-NFR-qualidade-streaming.png?raw=true">](https://github.com/Requisitos-Netflix/Netflix-2018-2/blob/master/imagens/Diagrama-NFR-qualidade-streaming.png?raw=true)
+
+### 3.4 <a name="3_4"><i>Organização do Catálogo</i></a>
+![img](https://i.imgur.com/LHTk29G.png)
 
 ## 4. <a name="4"><i>Resultados</i></a>
 <p align = "justify">Com os <i>Softgoal Interdependency Graph - SIG</i> elaborados, foi possível modularizar a aplicação, e de quebra elicitou-se mais alguns requisitos. São eles:
