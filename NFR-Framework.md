@@ -55,7 +55,7 @@
 ### 3.1 <a name="3_1"><i>Geral</i></a>
 
 ### 3.2 <a name="3_2"><i>Segurança</i></a>
-[<img src="https://i.imgur.com/XUEMS1u.png">](https://i.imgur.com/XUEMS1u.png)
+[<img src="https://raw.githubusercontent.com/Requisitos-Netflix/Netflix-2018-2/master/imagens/segurancaNFR.png">](https://raw.githubusercontent.com/Requisitos-Netflix/Netflix-2018-2/master/imagens/segurancaNFR.png)
 
 ### 3.3 <a name="3_3"><i>Qualidade de Streaming</i></a>
 [<img src="https://github.com/Requisitos-Netflix/Netflix-2018-2/blob/master/imagens/Diagrama-NFR-qualidade-streaming.png?raw=true">](https://github.com/Requisitos-Netflix/Netflix-2018-2/blob/master/imagens/Diagrama-NFR-qualidade-streaming.png?raw=true)
