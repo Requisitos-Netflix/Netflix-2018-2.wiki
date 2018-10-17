@@ -34,7 +34,7 @@
 :-:|:-:|:-:|
 ||Proteção de dados sensíveis|- Criptografar senha;<br>- Proteger dados de cartão de crédito;<br>- Proteger dados de conta bancária cadastrada em débito em conta.|
 |**Segurança**|Autenticação do Usuário|- Utilizar e-mail e senha para acesso;<br>- Utilizar número de celular e senha para acesso|
-||Verificação da autenticidade da forma de pagamento|- Verificar em tempo real os dados dos cartões de créditos junto à central do cartão de crédito;<br>- Verificar validade do cartão pré-pago;<br>- Comunicar com bancos Bradesco, Santander e Caixa para comprovação dos dados bancários. |
+||Verificação da autenticidade da forma de pagamento|- Verificar em tempo real os dados dos cartões de créditos junto à central do cartão de crédito;<br>- Verificar validade do cartão pré-pago;<br>- Comunicar com bancos Bradesco, Santander e Caixa para comprovação dos dados bancários.|
 
 
 ### 1.3 <a name="1_3">Objetivo</a>
@@ -49,5 +49,16 @@
 ### 3.2 <a name="3_2"><i>Segurança</i></a>
 [<img src="https://i.imgur.com/XUEMS1u.png">](https://i.imgur.com/XUEMS1u.png)
 
-### 3.1 <a name="3_3"><i>Qualidade de Streaming</i></a>
+### 3.3 <a name="3_3"><i>Qualidade de Streaming</i></a>
 [<img src="https://github.com/Requisitos-Netflix/Netflix-2018-2/blob/master/imagens/Diagrama-NFR-qualidade-streaming.png?raw=true">](https://github.com/Requisitos-Netflix/Netflix-2018-2/blob/master/imagens/Diagrama-NFR-qualidade-streaming.png?raw=true)
+
+## 4. <a name="4"><i>Resultados</i></a>
+<p align = "justify">Com os <i>Softgoal Interdependency Graph - SIG</i> elaborados, foi possível modularizar a aplicação, e de quebra elicitou-se mais alguns requisitos. São eles:
+</p>
+
+Requisito|Tipo|
+:-:|:-:|
+|Utilizar e-mail e senha para acesso|Não Funcional|
+|Utilizar celular e senha para acesso|Não Funcional|
+|Verificar validade do cartão pré-pago|Não Funcional|
+|Comunicar com bancos Bradesco, Santander e Caixa para comprovação dos dados bancários|Não Funcional
