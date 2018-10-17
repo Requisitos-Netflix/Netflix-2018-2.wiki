@@ -50,4 +50,4 @@
 [<img src="https://i.imgur.com/XUEMS1u.png">](https://i.imgur.com/XUEMS1u.png)
 
 ### 3.1 <a name="3_3"><i>Qualidade de Streaming</i></a>
-![imagem](https://github.com/Requisitos-Netflix/Netflix-2018-2/blob/master/imagens/Diagrama-NFR-qualidade-streaming.png?raw=true)
+[<img src="https://github.com/Requisitos-Netflix/Netflix-2018-2/blob/master/imagens/Diagrama-NFR-qualidade-streaming.png?raw=true">](https://github.com/Requisitos-Netflix/Netflix-2018-2/blob/master/imagens/Diagrama-NFR-qualidade-streaming.png?raw=true)
