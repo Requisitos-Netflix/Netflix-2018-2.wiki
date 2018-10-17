@@ -118,3 +118,6 @@ Requisito|Tipo|
 |Seleção de títulos relevantes para cada perfil|Não Funcional|
 |Mostrar títulos parcialmente assistidos|Funcional|
 |Visualização simplificada dos títulos|Não Funcional|
+|Disponibilização da linguagem de cada país|Não Funcional|
+|Dispinibilização da aplicação nas plataformas mais populares|Não Funcional|
+|Interface de utilização intuitiva|Não Funcional|
