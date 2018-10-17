@@ -27,6 +27,7 @@
     * 3.6 [Uso contínuo da plataforma](#3_6)
     * 3.7 [Escalabilidade](#3_7)
     * 3.8 [Performance App](#3_8)
+    * 3.9 [Usabilidade](#3_9)
 4. [Resultados](#4)
 5. [Conclusão](#5)
 
@@ -95,10 +96,8 @@
 ## 3.8 <a name="3_8"><i>Performance app</i></a>
 [<img src="https://github.com/Requisitos-Netflix/Netflix-2018-2/blob/master/imagens/performanceapp.png?raw=true">](https://github.com/Requisitos-Netflix/Netflix-2018-2/blob/master/imagens/performanceapp.png?raw=true)
 
-# 3.9 <a name="3_8"><i>Usabilidade</i></a>
-[<img src="https://i.imgur.com/GIMz8GH.jpg
-">](https://i.imgur.com/GIMz8GH.jpg
-)
+# 3.9 <a name="3_9"><i>Usabilidade</i></a>
+[<img src="https://i.imgur.com/GIMz8GH.jpg">](https://i.imgur.com/GIMz8GH.jpg)
 
 
 ## 4. <a name="4"><i>Resultados</i></a>
