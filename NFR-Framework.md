@@ -60,7 +60,7 @@
 [<img src="https://github.com/Requisitos-Netflix/Netflix-2018-2/blob/master/imagens/Diagrama-NFR-qualidade-streaming.png?raw=true">](https://github.com/Requisitos-Netflix/Netflix-2018-2/blob/master/imagens/Diagrama-NFR-qualidade-streaming.png?raw=true)
 
 ### 3.4 <a name="3_4"><i>Organização do Catálogo</i></a>
-![img](https://i.imgur.com/LHTk29G.png)
+[![img](https://i.imgur.com/LHTk29G.png)](https://i.imgur.com/LHTk29G.png)
 
 ## 3.5 <a name="3_5"><i>Qualidade do Conteúdo</i></a>
 [<img src="https://i.imgur.com/wMDZTor.png">](https://i.imgur.com/wMDZTor.png)
