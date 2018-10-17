@@ -95,6 +95,11 @@
 ## 3.8 <a name="3_8"><i>Performance app</i></a>
 [<img src="https://github.com/Requisitos-Netflix/Netflix-2018-2/blob/master/imagens/performanceapp.png?raw=true">](https://github.com/Requisitos-Netflix/Netflix-2018-2/blob/master/imagens/performanceapp.png?raw=true)
 
+# 3.9 <a name="3_8"><i>Usabilidade</i></a>
+[<img src="https://i.imgur.com/GIMz8GH.jpg
+">](https://i.imgur.com/GIMz8GH.jpg
+)
+
 
 ## 4. <a name="4"><i>Resultados</i></a>
 <p align = "justify">Com os <i>Softgoal Interdependency Graph - SIG</i> elaborados, foi possível modularizar a aplicação, e de quebra elicitou-se mais alguns requisitos. São eles:
