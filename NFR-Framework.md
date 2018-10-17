@@ -62,7 +62,7 @@
 || Redução do uso de memória | - Evitar requisições desnecessárias; <br > - diminuir a resolução de imagens e animações ;
 |||
 ||Diversidade de catálogo nas diferentes regiões| - Utilizar múltiplos bancos de dados|
-|**Escalabilidade**|Ferramenta de fácil acesso e disponibilidade| - Utilizar múltiplos bancos de dados <br> - Ajustar idioma padrão de acordo com a localização <br> - Maior confiabilidade|
+|**Escalabilidade**|Ferramen|||ta de fácil acesso e disponibilidade| - Utilizar múltiplos bancos de dados <br> - Ajustar idioma padrão de acordo com a localização <br> - Maior confiabilidade|
 ||Maior confiabilidade| - Desenvolvimento automatizado <br> - Testar cada Funcionalidade|
 
 
