@@ -5,6 +5,8 @@
 |16/09/2018|   0.1    |  Criação do documento |  Guilherme Siqueira|
 |16/09/2018|   0.2    |  Adicionando escopo de segurança |  Guilherme Siqueira|
 |16/09/2018|   0.3    |  Adicionando SIG de segurança |  Guilherme Siqueira|
+|16/09/2018|   0.4    |  Adicionando NFR de qualidade de streaming |  Guilherme Antonio|
+
 
 # Sumário
 ----------------
@@ -16,6 +18,7 @@
 3. [*NFR Framework*](#3)
     * 3.1 [Geral](#3_1)
     * 3.2 [Segurança](#3_2)
+    * 3.3 [Qualidade de Streaming](#3_3)
 4. [Resultados](#4)
 5. [Conclusão](#5)
 
@@ -46,3 +49,5 @@
 ### 3.2 <a name="3_2"><i>Segurança</i></a>
 [<img src="https://i.imgur.com/XUEMS1u.png">](https://i.imgur.com/XUEMS1u.png)
 
+### 3.1 <a name="3_3"><i>Qualidade de Streaming</i></a>
+![imagem](https://github.com/Requisitos-Netflix/Netflix-2018-2/blob/master/imagens/Diagrama-NFR-qualidade-streaming.png?raw=true)
