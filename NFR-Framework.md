@@ -67,6 +67,9 @@
 <p align = "justify">Com os <i>Softgoal Interdependency Graph - SIG</i> elaborados, foi possível modularizar a aplicação, e de quebra elicitou-se mais alguns requisitos. São eles:
 </p>
 
+### 3.6 <a name="3_4"><i>Uso contínuo da plataforma</i></a>
+![img](https://i.imgur.com/knmcjoj.png)
+
 Requisito|Tipo|
 :-:|:-:|
 |Utilizar e-mail e senha para acesso|Não Funcional|
