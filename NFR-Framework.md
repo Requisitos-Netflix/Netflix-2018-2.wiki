@@ -24,6 +24,7 @@
     * 3.4 [Organização do catálogo](#3_4)
     * 3.5 [Qualidade do conteúdo](#3_5)
     * 3.6 [Uso contínuo da plataforma](#3_6)
+    * 3.7 [Escalabilidade](#3_7)
 4. [Resultados](#4)
 5. [Conclusão](#5)
 
@@ -77,6 +78,9 @@
 
 ## 3.6 <a name="3_6"><i>Uso contínuo da plataforma</i></a>
 [<img src="https://i.imgur.com/XpeDYLq.png">](https://i.imgur.com/XpeDYLq.png)
+
+## 3.7 <a name="3_7"><i> Escalabilidade </i> </a>
+[<img src="https://i.imgur.com/vFHR4En.png">](https://i.imgur.com/vFHR4En.png)
 
 ## 4. <a name="4"><i>Resultados</i></a>
 <p align = "justify">Com os <i>Softgoal Interdependency Graph - SIG</i> elaborados, foi possível modularizar a aplicação, e de quebra elicitou-se mais alguns requisitos. São eles:
