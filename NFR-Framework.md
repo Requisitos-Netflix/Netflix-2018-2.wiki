@@ -71,3 +71,8 @@ Requisito|Tipo|
 |Utilizar celular e senha para acesso|Não Funcional|
 |Verificar validade do cartão pré-pago|Não Funcional|
 |Comunicar com bancos Bradesco, Santander e Caixa para comprovação dos dados bancários|Não Funcional
+|Boa qualidade de vídeo|Não Funcional
+|Boa usabilidade no streaming|Não Funcional
+|Velocidade rápida de Download de streaming online|Não Funcional
+|Ter thumbnail no streaming|Funcional
+
