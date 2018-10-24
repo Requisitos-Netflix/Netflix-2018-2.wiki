@@ -14,6 +14,7 @@
 |17/10/2018|   1.0    |  Adicionando NFR satisfação do usuário | Gabriel Carvalho|
 |17/10/2018|   1.1    |  Adicionando NFR de escalabilidade | Vitor Leal|
 |17/10/2018|   1.2    |  Pequenas correções | Djorkaeff Alexandre|
+|24/10/2018|   1.3    |  Pequenas correções | Djorkaeff Alexandre|
 
 # Sumário
 ----------------
@@ -46,9 +47,9 @@
 
  META GERAL|META|OBSERVAÇÕES
 :-:|:-:|:-:|
-||Proteção de dados sensíveis|- Criptografar senha;<br>- Proteger dados de cartão de crédito;<br>- Proteger dados de conta bancária cadastrada em débito em conta.|
-|**Segurança**|Autenticação do Usuário|- Utilizar e-mail e senha para acesso;<br>- Utilizar número de celular e senha para acesso|
-||Verificação da autenticidade da forma de pagamento|- Verificar em tempo real os dados dos cartões de créditos junto à central do cartão de crédito;<br>- Verificar validade do cartão pré-pago;<br>- Comunicar com bancos Bradesco, Santander e Caixa para comprovação dos dados bancários.|
+||Proteger os dados sensíveis|- Criptografar senha;<br>- Proteger dados de cartão de crédito;<br>- Proteger dados de conta bancária cadastrada em débito em conta.|
+|**Segurança**|Logar com conta autenticada|- Utilizar e-mail e senha para acesso;<br>- Utilizar número de celular e senha para acesso|
+||Verificar autenticidade de pagamento|- Verificar em tempo real os dados dos cartões de créditos junto à central do cartão de crédito;<br>- Verificar validade do cartão pré-pago;<br>- Comunicar com bancos Bradesco, Santander e Caixa para comprovação dos dados bancários.|
 |||
 ||Velocidade rápida de Download de streaming online|- CDN (Content Delivery Network);<br>- Open Connect (Criado pela Netflix).|
 |**Qualidade de Streaming**|Boa qualidade de vídeo|- Possibilidade de baixar streaming no dispositivo;<br>- CDN (Content Delivery Network)|
