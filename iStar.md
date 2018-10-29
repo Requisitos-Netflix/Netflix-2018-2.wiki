@@ -2,8 +2,8 @@
 
 Data|Versão|Descrição|Autor(es)|
 -|-|-|-
-26/05/2018|Guilherme Aguiar|Criação do documento|Guilherme Aguiar|
-
+26/10/2018|0.1|Criação do documento|Guilherme Aguiar|
+28/10/2018|0.2| Adicionando iStar de Catálogo |Gabriela Guedes|
 
 # Sumário
 1. [Introdução](#1-introdução)  
