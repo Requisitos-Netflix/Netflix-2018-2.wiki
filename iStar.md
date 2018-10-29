@@ -4,7 +4,7 @@ Data|Versão|Descrição|Autor(es)|
 -|-|-|-
 26/10/2018|0.1|Criação do documento|Guilherme Aguiar|
 28/10/2018|0.2| Adicionando iStar de Catálogo |Gabriela Guedes|
-28/10/2018|0.3| Adicionando iStar de Pagamento |Gabriel Carvalho|
+29/10/2018|0.3| Adicionando iStar de Pagamento |Gabriel Carvalho|
 
 # Sumário
 1. [Introdução](#1-introdução)  
