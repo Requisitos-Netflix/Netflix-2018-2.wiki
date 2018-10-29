@@ -12,6 +12,7 @@ Data|Versão|Descrição|Autor(es)|
 2. [Objetivos](#2-objetivos)  
 3. [Metodologia](#3-metodologia)  
 4. [iStar](#4-istar)  
+* [Catalogo](./iStar_Catalogo)
 5. [Resultados](#5-resultados)  
 6. [Conclusão](#6-conclusão)  
 
