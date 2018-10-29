@@ -1,5 +1,5 @@
 ## SD Catálogo
-[![image](https://i.imgur.com/3sKB6m3.jpg)](https://i.imgur.com/3sKB6m3.jpg)
+[![image](https://raw.githubusercontent.com/Requisitos-Netflix/Netflix-2018-2/master/imagens/iStar/catalogo/IstarCatalogo.png)](https://raw.githubusercontent.com/Requisitos-Netflix/Netflix-2018-2/master/imagens/iStar/catalogo/IstarCatalogo.png)
 
 ## SR Usuário
 [![image](https://i.imgur.com/xJMORNU.png)](https://i.imgur.com/xJMORNU.png)
