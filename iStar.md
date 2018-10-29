@@ -5,6 +5,8 @@ Data|Versão|Descrição|Autor(es)|
 26/10/2018|0.1|Criação do documento|Guilherme Aguiar|
 28/10/2018|0.2| Adicionando iStar de Catálogo |Gabriela Guedes|
 29/10/2018|0.3| Adicionando iStar de Pagamento |Gabriel Carvalho|
+29/10/2018|0.4| Adicionando SD de perfil e SR do ator usuário ao iStar de Perfil |Guilherme Siqueira|
+29/10/2018|0.5| Adicionando SR do ator Netflix ao iStar de Perfil |Djorkaeff Pereira|
 
 # Sumário
 1. [Introdução](#1-introdução)  
@@ -34,7 +36,6 @@ Para fazer os modelos SD e SR aqui presentes, foram utilizados artefatos produzi
 
 ## 4. iStar
 * [Conta](./iStar_Conta)
-* [Perfil](./iStar_Perfil)
 * [Perfil](./iStar_Perfil)
 * [Catalogo](./iStar_Catalogo)
 * [Reprodução](./iStar_Reproducao)
