@@ -44,7 +44,7 @@ Para fazer os modelos SD e SR aqui presentes, foram utilizados artefatos produzi
 
 
 ## 5. Resultados
-Os resultados encontrados com o framework iStar foram 4 SD (Strategic Dependency Model) e o 9 SR (Strategic Rationale Model), buscando representar as funcionalidades principais do Netflix.
+Os resultados encontrados com o framework iStar foram 5 SD (Strategic Dependency Model) e o 12 SR (Strategic Rationale Model), buscando representar as funcionalidades principais do Netflix.
 
 ## 6. Conclusões
 O framework iStar foi de extrema importância para a identificação de metas e tarefas juntos, visto que o NFR não é tão abrangente quanto o iStar.
