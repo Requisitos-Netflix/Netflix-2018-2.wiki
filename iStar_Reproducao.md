@@ -2,7 +2,7 @@
 ![https://i.imgur.com/65Z609t.png](https://i.imgur.com/65Z609t.png)
 
 ## SR Usuário
-![https://i.imgur.com/FZauRqy.png](https://i.imgur.com/FZauRqy.png)
+![https://i.imgur.com/sIALwld.png](https://i.imgur.com/sIALwld.png)
 
 
 ## SR Player de vídeo
