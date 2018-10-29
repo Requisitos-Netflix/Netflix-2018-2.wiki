@@ -3,3 +3,6 @@
 
 ## SR Usuário
 [![image](https://i.imgur.com/xJMORNU.png)](https://i.imgur.com/xJMORNU.png)
+
+## SR Netflix
+[![image](https://i.imgur.com/RoRQzzj.png)](https://i.imgur.com/RoRQzzj.png)
