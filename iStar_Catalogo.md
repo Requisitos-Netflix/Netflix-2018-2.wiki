@@ -5,4 +5,4 @@
 [![image](https://i.imgur.com/xJMORNU.png)](https://i.imgur.com/xJMORNU.png)
 
 ## SR Netflix
-[![image](https://i.imgur.com/RoRQzzj.png)](https://i.imgur.com/RoRQzzj.png)
+[![image](https://i.imgur.com/5HCLSwN.png)](https://i.imgur.com/5HCLSwN.png)
