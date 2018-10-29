@@ -28,3 +28,4 @@ Modelagem
     * [Reprodução de Video](https://github.com/Requisitos-Netflix/Netflix-2018-2/wiki/Product-Backlog-Reproducao)
     * [Catálogos](https://github.com/Requisitos-Netflix/Netflix-2018-2/wiki/Product-Backlog-Catalogo)
 - [:cloud: NFR Framework](https://github.com/Requisitos-Netflix/Netflix-2018-2/wiki/NFR-Framework)
+- [:star: iStar ](https://github.com/Requisitos-Netflix/Netflix-2018-2/wiki/iStar)
