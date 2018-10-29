@@ -31,7 +31,7 @@ Data|Versão|Descrição|Autor(es)|
 
 ## 4. iStar
 * [Catalogo](./iStar_Catalogo)
-
+* [Perfil](./iStar_Perfil)
 
 
 ## 5. Resultados
