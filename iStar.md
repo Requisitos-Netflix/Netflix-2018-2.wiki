@@ -33,8 +33,10 @@ Para fazer os modelos SD e SR aqui presentes, foram utilizados artefatos produzi
 
 
 ## 4. iStar
-* [Catalogo](./iStar_Catalogo)
+* [Conta](./iStar_Conta)
 * [Perfil](./iStar_Perfil)
+* [Perfil](./iStar_Perfil)
+* [Catalogo](./iStar_Catalogo)
 * [Reprodução](./iStar_Reproducao)
 * [Pagamento](./iStar_Pagamento)
 
