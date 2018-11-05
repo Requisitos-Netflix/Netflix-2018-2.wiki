@@ -37,6 +37,8 @@
 **Fluxo de exceção**| <b>[FE01]</b> <br/> Caso o catão de crédito seja inválido, o pagamento não poderá ser efetuado
 ---
 
+![](https://i.imgur.com/U8inAp6.png)
+
 ### <a name="UC041">UC041 - Pagar com Cartão de Débito</a>
 **Título**| <a name='pagamento_cartao_debito'>Pagar com cartão de débito</a> |
 -|-
@@ -48,6 +50,8 @@
 **Fluxo Alternativo**| <b>[FA01]</b> <br/> Caso o método de pagamento não seja salvo, os passos 1 e 2 do fluxo principal deverão ser feitos periodicamente<br/>
 **Fluxo de exceção**| <b>[FE01]</b> <br/> Caso o catão de débito seja inválido, o pagamento não poderá ser efetuado
 ---
+
+![](https://i.imgur.com/lP9g9UX.png)
 
 ### <a name="UC042">UC042 - Pagar por Débito em conta</a>
 **Título**| <a name='pagamento_conta'>Pagar por débito em conta</a> |
@@ -61,6 +65,8 @@
 **Fluxo de exceção**| <b>[FE01]</b> <br/> Caso a conta bancária seja inválida ou não tenha saldo suficiente, o pagamento não poderá ser efetuado
 ---
 
+![](https://i.imgur.com/DS9awOC.png)
+
 ### <a name="UC043">UC043 - Pagar com Cartão pré-pago</a>
 **Título**| <a name='pagamento_pre-pago'>Pagar com cartão pré-pago</a> |
 -|-
@@ -72,6 +78,8 @@
 **Fluxo Alternativo**| <b>[FA01]</b> <br/> Caso o [usuário](./Léxicos#usuario) tenha digitado o código errado, deverá digitar novamente<br/>
 **Fluxo de exceção**| <b>[FE01]</b> <br/> Caso o cartão já tenha sido utilizado anteriormente, o pagamento não será realizado
 ---
+
+![](https://i.imgur.com/KSE7fFK.png)
 
 ### <a name="UC026">UC026 - Renovar Assinatura</a>
 
