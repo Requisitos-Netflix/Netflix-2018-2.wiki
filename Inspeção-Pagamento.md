@@ -23,6 +23,7 @@
 ---
 
 ![](https://i.imgur.com/fKxv5dK.png)
+![](https://i.imgur.com/yY5IkKL.png)
 
 ### <a name="UC040">UC040 - Pagar com Cartão de Crédito</a>
 
@@ -38,6 +39,7 @@
 ---
 
 ![](https://i.imgur.com/U8inAp6.png)
+![](https://i.imgur.com/NcjzaUd.png)
 
 ### <a name="UC041">UC041 - Pagar com Cartão de Débito</a>
 **Título**| <a name='pagamento_cartao_debito'>Pagar com cartão de débito</a> |
@@ -52,6 +54,7 @@
 ---
 
 ![](https://i.imgur.com/lP9g9UX.png)
+![](https://i.imgur.com/CASoi8r.png)
 
 ### <a name="UC042">UC042 - Pagar por Débito em conta</a>
 **Título**| <a name='pagamento_conta'>Pagar por débito em conta</a> |
@@ -66,6 +69,7 @@
 ---
 
 ![](https://i.imgur.com/DS9awOC.png)
+![](https://i.imgur.com/Pfy3jN9.png)
 
 ### <a name="UC043">UC043 - Pagar com Cartão pré-pago</a>
 **Título**| <a name='pagamento_pre-pago'>Pagar com cartão pré-pago</a> |
@@ -80,6 +84,7 @@
 ---
 
 ![](https://i.imgur.com/KSE7fFK.png)
+![](https://i.imgur.com/WASxVH7.png)
 
 ### <a name="UC026">UC026 - Renovar Assinatura</a>
 
@@ -95,6 +100,7 @@
 ---
 
 ![](https://i.imgur.com/KXWrR7R.png)
+![](https://i.imgur.com/j9PlY7P.png)
 
 ### <a name="UC013"> UC013 - Alterar Pacote da Assinatura</a>
 
@@ -109,3 +115,4 @@
 ---
 
 ![](https://i.imgur.com/oqM41sR.png)
+![](https://i.imgur.com/OXo7ME9.png)
