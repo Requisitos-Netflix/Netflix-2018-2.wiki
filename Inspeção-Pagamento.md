@@ -84,6 +84,8 @@
 **Fluxo de exceção**| <b>[FE01]</b> <br/> Caso o método de pagamento seja inválido, a renovação não poderá ser efetuada
 ---
 
+![](https://i.imgur.com/KXWrR7R.png)
+
 ### <a name="UC013"> UC013 - Alterar Pacote da Assinatura</a>
 
 **Título**| <a name='assinatura'>Alterar [pacote](./Léxicos#pacotes) da [Assinatura](./Léxicos#assinatura)</a>|
