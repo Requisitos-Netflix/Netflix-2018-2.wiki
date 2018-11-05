@@ -31,4 +31,4 @@ Modelagem
 - [:star: iStar ](https://github.com/Requisitos-Netflix/Netflix-2018-2/wiki/iStar)
 
 ### [Módulo V - Engenharia de Requisitos - Análise]()
-- [:heavy_check_mark: Verificação](https://github.com/Requisitos-Netflix/Netflix-2018-2/wiki/Verifica%C3%A7%C3%A3o---Inspe%C3%A7%C3%A3o)
+- [:ballot_box_with_check: Verificação](https://github.com/Requisitos-Netflix/Netflix-2018-2/wiki/Verifica%C3%A7%C3%A3o---Inspe%C3%A7%C3%A3o)
