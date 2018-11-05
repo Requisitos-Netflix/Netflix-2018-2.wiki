@@ -75,10 +75,11 @@
 ---
 
 #### Registro da Inspeção - UC16
-[![image]()]()
+[![image](https://i.imgur.com/AHwa97O.png)](https://i.imgur.com/AHwa97O.png)
+[![image](https://i.imgur.com/Qh4O4QF.png)](https://i.imgur.com/Qh4O4QF.png)
 
 #### Medição da Inspeção - UC16
-[![image]()]()
+[![image](https://i.imgur.com/3bXGA2C.png)](https://i.imgur.com/3bXGA2C.png)
 
 ### <a name= "UC19">UC19 - Compartilhar Título</a>
 |||
@@ -92,10 +93,11 @@
 ---
 
 #### Registro da Inspeção - UC19
-[![image]()]()
+[![image](https://i.imgur.com/bXy8D2y.png)](https://i.imgur.com/bXy8D2y.png)
+[![image](https://i.imgur.com/EBk61hK.png)](https://i.imgur.com/EBk61hK.png)
 
 #### Medição da Inspeção - UC19
-[![image]()]()
+[![image](https://i.imgur.com/ZtEbipd.png)](https://i.imgur.com/ZtEbipd.png)
 
 ### <a name="UC09">UC09 - Criar ['Minha Lista'](./Léxicos#minha_lista)</a>
 | | |  
@@ -109,9 +111,11 @@
 ---
 
 #### Registro da Inspeção - UC09
-[![image]()]()
+[![image](https://i.imgur.com/AkdoomQ.png)](https://i.imgur.com/AkdoomQ.png)
+[![image](https://i.imgur.com/GxJmm0y.png)](https://i.imgur.com/GxJmm0y.png)
+
 #### Medição da Inspeção - UC09
-[![image]()]()
+[![image](https://i.imgur.com/4xck3pp.png)](https://i.imgur.com/4xck3pp.png)
 
 ### <a name="UC25">UC25 - Solicitar séries e filmes </a>
 | | |  
@@ -125,10 +129,11 @@
 ---
 
 #### Registro da Inspeção - UC25
-[![image]()]()
+[![image](https://i.imgur.com/prI1wZc.png)](https://i.imgur.com/prI1wZc.png)
+[![image](https://i.imgur.com/dexbxha.png)](https://i.imgur.com/dexbxha.png)
 
 #### Medição da Inspeção - UC25
-[![image]()]()
+[![image](https://i.imgur.com/7cLZFSL.png)](https://i.imgur.com/7cLZFSL.png)
 
 ### <a name="UC38">UC38 - Acessar o [Centro de Ajuda](./Léxicos#centro_ajuda) </a>
 | | |  
@@ -142,7 +147,8 @@
 ---
 
 #### Registro da Inspeção - UC38
-[![image]()]()
+[![image](https://i.imgur.com/w0WkiYc.png)](https://i.imgur.com/w0WkiYc.png)
+[![image](https://i.imgur.com/WSLdkBW.png)](https://i.imgur.com/WSLdkBW.png)
 
 #### Medição da Inspeção - UC38
-[![image]()]()
+[![image](https://i.imgur.com/mxh4oxo.png)](https://i.imgur.com/mxh4oxo.png)
