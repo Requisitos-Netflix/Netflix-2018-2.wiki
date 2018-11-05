@@ -20,8 +20,7 @@
 
 ### Registro da Inspeção - UC08
 ![uc08](https://i.imgur.com/VD1Et31.jpg)
-![uc08_2](https://i.imgur.com/UZrRy9tg.jpg)
-
+![uc08.2](https://i.imgur.com/UZrRy9t.jpg)
 ### Medição da Inspeção - UC08
 ![uc08Medicao](https://i.imgur.com/8t95L4I.jpg)
 ---
