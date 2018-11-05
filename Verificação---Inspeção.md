@@ -67,7 +67,7 @@ Para realizar o cálculo da medição, deve-se seguir o seguinte procedimento (p
 
 ## 4. Inspeções de casos de uso
 * [Gerenciar conta e perfil](https://github.com/Requisitos-Netflix/Netflix-2018-2/wiki/Inspe%C3%A7%C3%A3o-Gerenciar-Conta-e-Perfil)
-* [Pagamento](./)
+* [Pagamento](https://github.com/Requisitos-Netflix/Netflix-2018-2/wiki/Inspe%C3%A7%C3%A3o-Pagamento)
 * [Downloads](./)
 * [Reprodução de Vídeo](./)
 * [Títulos](./)
