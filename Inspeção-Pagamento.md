@@ -22,6 +22,8 @@
 **Fluxo de exceção**| <b>[FE01]</b> <br/> Caso o método de pagamento seja inválido, o pagamento não poderá ser efetuado
 ---
 
+![](https://i.imgur.com/fKxv5dK.png)
+
 ### <a name="UC040">UC040 - Pagar com Cartão de Crédito</a>
 
 **Título**| <a name='pagamento_cartao_credito'>Pagar com cartão de crédito</a> |
