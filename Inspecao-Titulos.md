@@ -57,10 +57,11 @@
 ---
 
 #### Registro da Inspeção - UC31
-[![image]()]()
+[![image](https://i.imgur.com/xIL38tV.png)](https://i.imgur.com/xIL38tV.png)
+[![image](https://i.imgur.com/oJJchOS.png)](https://i.imgur.com/oJJchOS.png)
 
 #### Medição da Inspeção - UC31
-[![image]()]()
+[![image](https://i.imgur.com/5cGJzn4.png)](https://i.imgur.com/5cGJzn4.png)
 
 ### <a name= "UC16">UC16 - Classificar Título</a>
 |||
