@@ -20,6 +20,12 @@
 **Fluxo de Exceção**| **[FE01]**<br>A opção <i>"Ver Tudo"</i> só é encontrada na [plataforma web](./Léxicos#web)
 ---
 
+#### Registro da Inspeção - UC28
+[![image]()]()
+
+#### Medição da Inspeção - UC28
+[![image]()]()
+
 ### <a name="UC10">UC10 - Pesquisar [Título](./Léxicos#titulo) por Nome </a>
 | | |  
 -|-
@@ -30,6 +36,12 @@
 **Fluxo Principal**| **[FP01]Este fluxo se inicia quando o [usuário](./Léxicos#usuario) deseja pesquisar [títulos](./Léxicos#titulo) no [catálogo](./Léxicos#catalogo) do [Netflix](./Léxicos#netflix):** <br>1. [Usuário](./Léxicos#usuario) entra com e-mail e senha na aplicação;<br>2. [Usuário](./Léxicos#usuario) escolhe um [perfil](./Léxicos#perfil) de [usuário](./Léxicos#usuario) da [conta](./Léxicos#conta);<br>3. [Usuário](./Léxicos#usuario) pesquisa um [título](./Léxicos#titulo) desejado;<br>4. [Títulos](./Léxicos#titulo) encontrados são exibidos na tela.   
 **Fluxo de Exceção**| **[FE01]Este fluxo se inicia quando o [usuário](./Léxicos#usuario) pesquisa [títulos](./Léxicos#titulo) inexistentes no [catálogo](./Léxicos#catalogo) do [Netflix](./Léxicos#netflix):**<br> No passo 4 do FP01, o [usuário](./Léxicos#usuario) obtém como retorno uma página com [títulos](./Léxicos#titulo) semelhantes ao pesquisado, mas não é exatamente o desejado.
 ---
+
+#### Registro da Inspeção - UC10
+[![image]()]()
+
+#### Medição da Inspeção - UC10
+[![image]()]()
 
 ### <a name="UC31">UC31 - Ver a descrição de um [Título](./Léxicos#titulo) </a>
 | | |  
@@ -42,6 +54,12 @@
 **Fluxo Alternativo**|**[FA01]**<br>O [usuário](./Léxicos#usuario) encontra o [título](./Léxicos#titulo) na página inicial do [catálogo](./Léxicos#catalogo).
 ---
 
+#### Registro da Inspeção - UC31
+[![image]()]()
+
+#### Medição da Inspeção - UC31
+[![image]()]()
+
 ### <a name= "UC16">UC16 - Classificar Título</a>
 |||
 |--|--|
@@ -51,6 +69,13 @@
 |**Pós-condições**|[Título](./Léxicos#titulo) é avaliado|
 |**Fluxo principal**|  Este fluxo se inicia quando o [usuário](./Léxicos#usuario) deseja avaliar um [título](./Léxicos#titulo):<br> 1 .[Usuário](./Léxicos#usuario) deve pesquisar o título que quer avaliar. **[FE01]** <br> 2. [Usuário](./Léxicos#usuario) deve clicar em Classificar<br> 3.[Usuário](./Léxicos#usuario) deve clicar na avaliação que deseja dar ao [título](./Léxicos#titulo) pesquisado<br> 4.[Título](./Léxicos#titulo) é avaliado|
 |**Fluxo de exceção**|**[FE01]** Verificação do [Título](./Léxicos#titulo)<br>No passo 1 do fluxo principal a aplicação verificará se o [título](./Léxicos#titulo) existe no [catálogo](./Léxicos#catalogo), caso não exista, a avaliação não poderá ser feita.|
+---
+
+#### Registro da Inspeção - UC16
+[![image]()]()
+
+#### Medição da Inspeção - UC16
+[![image]()]()
 
 ### <a name= "UC19">UC19 - Compartilhar Título</a>
 |||
@@ -61,6 +86,13 @@
 |**Pós-condições**|[Título](./Léxicos#titulo) é compartilhado|
 |**Fluxo principal**|  Este fluxo se inicia quando o [usuário](./Léxicos#usuario) deseja avaliar um [título](./Léxicos#titulo): <br> 1.[Usuário](./Léxicos#usuario) deve pesquisar o título que quer avaliar. **[FE01]** <br> 2. [Usuário](./Léxicos#usuario) deve clicar em Compartilhar<br> 3.[Usuário](./Léxicos#usuario) deve escolher a forma que deseja compartilhar o [título](./Léxicos#titulo) pesquisado<br> 4.[Título](./Léxicos#titulo) é compartilhado|
 |**Fluxo de exceção**|**[FE01]** Verificação do nome do [Título](./Léxicos#titulo)<br>No passo 1 do fluxo principal a aplicação verificará se o [título](./Léxicos#titulo) existe no [catálogo](./Léxicos#catalogo), caso não exista, o [título](./Léxicos#titulo) não poderá ser compartilhado.|
+---
+
+#### Registro da Inspeção - UC19
+[![image]()]()
+
+#### Medição da Inspeção - UC19
+[![image]()]()
 
 ### <a name="UC09">UC09 - Criar ['Minha Lista'](./Léxicos#minha_lista)</a>
 | | |  
@@ -73,6 +105,11 @@
 **Fluxo de Exceção**| **[FE01]Este fluxo se inicia quando o [usuário](./Léxicos#usuario) deseja adicionar [títulos](./Léxicos#titulo) à ['Minha Lista'](./Léxicos#minha_lista) e esse [título](./Léxicos#titulo) já existe na lista:**<br> No passo 3 do FP01, o [usuário](./Léxicos#usuario) vê na tela que o [título](./Léxicos#titulo) já está em '[Minha Lista](./Léxicos#minha_lista)', não sendo possível adicioná-lo novamente.
 ---
 
+#### Registro da Inspeção - UC09
+[![image]()]()
+#### Medição da Inspeção - UC09
+[![image]()]()
+
 ### <a name="UC25">UC25 - Solicitar séries e filmes </a>
 | | |  
 -|-
@@ -83,6 +120,12 @@
 **Fluxo Principal**| **[FP01]Este fluxo se inicia quando o [usuário](./Léxicos#usuario) deseja visualizar solicitar adição de séries e filmes no catálogo da [Netflix](./Léxicos#netflix):** <br>1. [Usuário](./Léxicos#usuario) acessa a [Netflix](./Léxicos#netflix) <b>[FA01]</b>;<br>2. [Usuário](./Léxicos#usuario) escolhe o seu [perfil](./Léxicos#perfil) na [conta](./Léxicos#conta);<br>3. [Usuário](./Léxicos#usuario) passa o mouse sobre o icone do seu [perfil](./Léxicos#perfil);<br>4. [Usuário](./Léxicos#usuario) seleciona a opção <i>"Centro de Ajuda"</i>;<br>5. O [usuário](./Léxicos#usuario) é redirecionado para a página de [Centro de Ajuda](./Léxicos#centro_ajuda) da [Netflix](./Léxicos#netflix)<br/>6. O [Usuário](./Léxicos#usuario) clica em "Solicitação de [séries](./Léxicos#série) de TV ou [filmes](./Léxico#filme)" .<br/>7. O [Usuario](./Léxicos#usuario) insere o título da série ou filme.<br/>8. O [Usuario](./Léxicos#usuario) clica em "Enviar sugestão".
 **Fluxo Alternativo**|**[FA01]**<br>O [usuário](./Léxicos#usuario) também pode acessar o [Centro de Ajuda](./Léxicos#centro_ajuda) simplesmente ao acessar o site help.netflix.com pelo seu navegador, sem ter que acessar a [plataforma de _streaming_](./Léxicos#streaming)
 ---
+
+#### Registro da Inspeção - UC25
+[![image]()]()
+
+#### Medição da Inspeção - UC25
+[![image]()]()
 
 ### <a name="UC38">UC38 - Acessar o [Centro de Ajuda](./Léxicos#centro_ajuda) </a>
 | | |  
@@ -95,3 +138,8 @@
 **Fluxo Alternativo**|**[FA01]**<br>O [usuário](./Léxicos#usuario) também pode acessar o [Centro de Ajuda](./Léxicos#centro_ajuda) simplesmente ao acessar o site help.netflix.com pelo seu navegador, sem ter que acessar a [plataforma de _streaming_](./Léxicos#streaming)
 ---
 
+#### Registro da Inspeção - UC38
+[![image]()]()
+
+#### Medição da Inspeção - UC38
+[![image]()]()
