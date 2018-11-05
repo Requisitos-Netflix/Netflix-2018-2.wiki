@@ -3,6 +3,7 @@
 Data|Versão|Descrição|Autor(es)|
 -|-|-|-
 04/11/2018|0.1|Criação do documento com tópicos 1, 2 e 3|Guilherme Siqueira|
+05/11/2018|0.2|Adicionando registro de inspeção dos UC01 até o UC06 e adicionando medição completa do UC01|Guilherme Siqueira|
 
 # Sumário
 1. [Introdução](#1-introdução)  
@@ -65,11 +66,11 @@ Para realizar o cálculo da medição, deve-se seguir o seguinte procedimento (p
   * TotalPT = Somatória do Total do peso das questões aplicadas
 
 ## 4. Inspeções de casos de uso
-* [Gerenciar conta e perfil](./Gerenciar-Conta-e-Perfil)
-* [Pagamento](./Pagamento)
-* [Downloads](./Downloads)
-* [Reprodução de Vídeo](./Reprodução-de-Vídeo)
-* [Títulos](./Titulos)
+* [Gerenciar conta e perfil](https://github.com/Requisitos-Netflix/Netflix-2018-2/wiki/Inspe%C3%A7%C3%A3o-Gerenciar-Conta-e-Perfil)
+* [Pagamento](./)
+* [Downloads](./)
+* [Reprodução de Vídeo](./)
+* [Títulos](./)
 
 
 
