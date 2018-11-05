@@ -27,6 +27,7 @@
 
 ### Registro da Inspeção - UC01
 ![uc01](https://i.imgur.com/qG0UZf9.png)
+![uc01](https://i.imgur.com/pOuFbWh.png)
 
 ### Medição da Inspeção - UC01
 ![uc02Medicao](https://i.imgur.com/Qg3BtW1.png)
@@ -51,8 +52,10 @@
 
 ### Registro da Inspeção - UC02
 ![uc02](https://i.imgur.com/ZYPFF4y.png)
+![uc02](https://i.imgur.com/IZ5oCxm.png)
 
 ### Medição da Inspeção - UC02
+![uc02](https://i.imgur.com/Ei0qlKa.png)
 
 ---
 <br/>
@@ -74,9 +77,10 @@
 
 ### Registro da Inspeção - UC03
 ![uc03Registro](https://i.imgur.com/hAEAS8J.png)
+![uc03Registro](https://i.imgur.com/t73j0Rj.png)
 
 ### Medição da Inspeção - UC03
-
+![uc03Registro](https://i.imgur.com/Hrl8oiS.png)
 
 ---
 <br/>
@@ -98,8 +102,10 @@
 
 ### Registro da Inspeção - UC04
 ![uc04Registro](https://i.imgur.com/q7WQweS.png)
+![uc04Registro](https://i.imgur.com/EKNegxx.png)
 
 ### Medição da Inspeção - UC04
+![uc04Registro](https://i.imgur.com/grwSFoA.png)
 
 ---
 </br>
@@ -118,8 +124,10 @@
 
 ### Registro da Inspeção - UC05
 ![uc05Registro](https://i.imgur.com/hzK81wI.png)
+![uc05Registro](https://i.imgur.com/M2Dao0G.png)
 
 ### Medição da Inspeção - UC05
+![uc05](https://i.imgur.com/awBz3BW.png)
 
 ---
 </br>
