@@ -29,3 +29,6 @@ Modelagem
     * [Catálogos](https://github.com/Requisitos-Netflix/Netflix-2018-2/wiki/Product-Backlog-Catalogo)
 - [:cloud: NFR Framework](https://github.com/Requisitos-Netflix/Netflix-2018-2/wiki/NFR-Framework)
 - [:star: iStar ](https://github.com/Requisitos-Netflix/Netflix-2018-2/wiki/iStar)
+
+### [Módulo V - Engenharia de Requisitos - Análise]()
+- [Verificação](https://github.com/Requisitos-Netflix/Netflix-2018-2/wiki/Verifica%C3%A7%C3%A3o---Inspe%C3%A7%C3%A3o)
