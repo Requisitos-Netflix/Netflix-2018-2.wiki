@@ -52,7 +52,17 @@ Para a realização da inspeção, foi necessário criar um questionário a ser 
 
 Após a realização deste questionário, foi realizada a medição da inspeção, que é realizada aplicando pesos para cada nível de impacto e calculando a proporção de questões aplicadas na inspeção e a quantidade de questões em que o caso de uso não estava na conformidade especificada. Após essa medição ser realizada, essa proporção é comparada com um percentual anteriormente definido como tolerância. Se a proporção for menor ou igual ao critério de aceitação do caso de uso, o mesmo é aprovado. Caso contrário, o caso de uso é reprovado.
 
+Para realizar o cálculo da medição, deve-se seguir o seguinte procedimento (para esse procedimento, o peso de um impacto alto é 3, de um impacto médio é 2 e de um impacto baixo é 1):
+* Para cada impacto deve-se fazer o seguinte procedimento:
+1. Determinar o número total de questões que foram utilizadas no questionário em relação ao caso de uso;
+2. Determinar o número de não-conformidades encontradas;
+3. Multiplicar o **peso do impacto** pelo **total de questões em que foi atribuído este impacto no questionário**, chegando ao **peso total**;
+4. Multiplicar o número de **não-conformidades** pelo peso do impacto em questão, chegando ao **peso do impacto**.
 
+* Após fazer isso para cada um dos três impactos (Alto, médio e baixo), deve-se seguir a seguinte fórmula:
+**MQ = TotalNC*100/TotalPT**, em quê: 
+  *  TotalNC = Somatória do Total do peso das não-confomidades e
+  * TotalPT = Somatória do Total do peso das questões aplicadas
 
 ## 4. Inspeções de casos de uso
 * [Gerenciar conta e perfil](./Gerenciar-Conta-e-Perfil)
