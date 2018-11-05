@@ -70,7 +70,7 @@ Para realizar o cálculo da medição, deve-se seguir o seguinte procedimento (p
 * [Pagamento](https://github.com/Requisitos-Netflix/Netflix-2018-2/wiki/Inspe%C3%A7%C3%A3o-Pagamento)
 * [Downloads](./)
 * [Reprodução de Vídeo](./)
-* [Títulos](./)
+* [Títulos](./Inspecao-Titulos)
 
 
 
