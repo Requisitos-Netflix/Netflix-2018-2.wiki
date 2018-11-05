@@ -39,10 +39,11 @@
 ---
 
 #### Registro da Inspeção - UC10
-[![image]()]()
+[![image](https://i.imgur.com/nLJUWIi.png)](https://i.imgur.com/nLJUWIi.png)
+[![image](https://i.imgur.com/znxvge3.png)](https://i.imgur.com/znxvge3.png)
 
 #### Medição da Inspeção - UC10
-[![image]()]()
+[![image](https://i.imgur.com/1I5BB3k.png)](https://i.imgur.com/1I5BB3k.png)
 
 ### <a name="UC31">UC31 - Ver a descrição de um [Título](./Léxicos#titulo) </a>
 | | |  
