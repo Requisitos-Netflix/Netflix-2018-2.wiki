@@ -4,6 +4,7 @@ Data|Versão|Descrição|Autor(es)|
 -|-|-|-
 04/11/2018|0.1|Criação do documento com tópicos 1, 2 e 3|Guilherme Siqueira|
 05/11/2018|0.2|Adicionando registro de inspeção dos UC01 até o UC06 e adicionando medição completa do UC01|Guilherme Siqueira|
+05/11/2018|0.3|Adicionando registro de inspeção dos UC01 até o UC06 e adicionando medição completa da UC01 a UC06|Djorkaeff Pereira|
 
 # Sumário
 1. [Introdução](#1-introdução)  
