@@ -21,10 +21,11 @@
 ---
 
 #### Registro da Inspeção - UC28
-[![image]()]()
+[![image](https://i.imgur.com/Y9BzB20.png)](https://i.imgur.com/Y9BzB20.png)
+[![image](https://i.imgur.com/k88Qf1F.png)](https://i.imgur.com/k88Qf1F.png)
 
 #### Medição da Inspeção - UC28
-[![image]()]()
+[![image](https://i.imgur.com/yLfSsge.png)](https://i.imgur.com/yLfSsge.png)
 
 ### <a name="UC10">UC10 - Pesquisar [Título](./Léxicos#titulo) por Nome </a>
 | | |  
