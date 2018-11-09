@@ -1,14 +1,18 @@
-## Especificação de casos de uso
-![imagem](https://i.imgur.com/3AbnHsn.png)
-#### Sumário
-- [UC007 - Assistir Vídeo Por *Streaming*](#UC007)
-- [UC012 - Alterar legenda do *Streaming*](#UC012)
-- [UC011 - Alterar idioma do *Streaming*](#UC011)
-- [UC030 - Assistir Trailer](#UC030)
-- [UC017 - Alterar qualidade do player na plataforma web](#UC017)
-- [UC018 - Alterar qualidade do player na plataforma mobile](#UC018)
-- [UC029 - Utilizar a função de Audiodescrição](#UC029)
-- [UC027 - Assistir video no Chrome Cast](#UC027)
+### Sumário
+
+- UC007 - [UC007 - Assistir Vídeo Por *Streaming*](#UC007)
+- UC012 - [UC012 - Alterar legenda do *Streaming*](#UC012)
+- UC011 - [UC011 - Alterar idioma do *Streaming*](#UC011)
+- UC030 - [UC030 - Assistir Trailer](#UC030)
+- UC017 - [UC017 - Alterar qualidade do player na plataforma web](#UC017)
+- UC018 - [UC018 - Alterar qualidade do player na plataforma mobile](#UC018)
+- UC029 - [UC029 - Utilizar a função de Audiodescrição](#UC029)
+- UC027 - [UC027 - Assistir video no Chrome Cast](#UC027)
+
+
+---
+
+<br/>
 
 **Título**| <a name="UC007">UC007 - Assistir Vídeo Por [*Streaming*](./Léxicos#streaming)</a>|
 -|-
@@ -21,6 +25,17 @@
 **Fluxo de Exceção**| **[FE01]Rede utilizada restringir a reprodução do vídeo por [*streaming*](./Léxicos#streaming)**<br>No passo 4 do FP01 e FA01, o vídeo não é reproduzido e uma mensagem de erro é apresentada.<br/>**[FE02]Vídeo restrito por [controle parental](./Léxicos#controle_dos_pais) que só pode ser acessado via [PIN](./Léxicos#pin).**<br>No passo 4 do FP01 e FA01, o vídeo não é reproduzido enquanto o [PIN](./Léxicos#pin) não for digitado.
 ---
 
+<br/>
+
+### Registro da Inspeção - UC007
+![UC007](https://imgur.com/FmXIdPB.png)
+![UC007](https://i.imgur.com/jhCvutX.png)
+
+### Medição da Inspeção - UC007
+<!-- ![UC007](https://i.imgur.com/Qg3BtW1.png) -->
+---
+<br/>
+
 **Título**| <a name='UC012'>UC012 - Alterar legenda do [Streaming](./Léxicos#streaming)</a> |
 -|-
 **Descrição**| Alterar a língua da legenda do [conteúdo](./Léxicos#conteudo) que está sendo assistido.
@@ -32,7 +47,18 @@
 **Fluxo de Exceção**| **[FE001]**<br />Não existir a legenda desejada para o [conteúdo](./Léxicos#titulo) desejado
 ---
 
-**Título**| <a name='UC012'><a name='UC011'>UC011 - Alterar idioma do [Streaming](./Léxicos#streaming)</a>|
+<br/>
+
+### Registro da Inspeção - UC012
+![UC012](https://imgur.com/gKC2niq.png)
+![UC012](https://imgur.com/M9YeDZL.png)
+
+### Medição da Inspeção - UC012
+<!-- ![UC012](https://i.imgur.com/Qg3BtW1.png) -->
+---
+<br/>
+
+**Título**| <a name='UC011'><a name='UC011'>UC011 - Alterar idioma do [Streaming](./Léxicos#streaming)</a>|
 -|-
 **Descrição**| Alterar o idioma do [conteúdo](./Léxicos#conteudo) que está sendo assistido.
 **Ator(es)**| [Usuario](./Léxicos#usuario), Netflix.
@@ -42,6 +68,18 @@
 **Fluxo Alternativo**| <b>[FA01]</b> <br/> Caso a linguagem a ser escolhida já esteja selecionada.
 **Fluxo de Exceção**| **[FE001]**<br />Não existir o idioma desejada para o [conteúdo](./Léxicos#titulo) desejado.
 ---
+
+<br/>
+
+### Registro da Inspeção - UC011
+![UC011](https://imgur.com/7VaTfdm.png)
+![UC011](https://imgur.com/2lx5TZu.png)
+
+### Medição da Inspeção - UC01
+<!-- ![UC011](https://i.imgur.com/Qg3BtW1.png)
+ -->
+ ---
+<br/>
 
 **Título**| <a name='UC030'>UC030 - Assistir [Trailer](./Léxicos#trailer)</a>|  
 -|-
@@ -54,6 +92,17 @@
 **Fluxo de exceção**| <b>[FE01]</b> <br/> Caso não possua a opção <i>"Trailer e mais"</i> o [título](./Léxicos#titulo) não possui [trailers](./Léxicos#trailer) para serem assistidos.
 ---
 
+<br/>
+
+### Registro da Inspeção - UC030
+![UC030](https://imgur.com/di8Zjda.png)
+![UC030](https://imgur.com/V33SO2h.png)
+
+### Medição da Inspeção - UC030
+<!-- ![UC030](https://i.imgur.com/Qg3BtW1.png)
+ -->---
+<br/>
+
 **Título**| <a name='UC017'>UC017 - Alterar qualidade do [player](./Léxicos#player) na [plataforma web](./Léxicos#web)</a>| 
 -|-
 **Descrição**| E a funcionalidade onde é  possivel o [usuário](./Léxicos#usuario) definir previamente a qualidade do [streaming](./Léxicos#streaming) independente da qualidade de conexão, definindo para todos os [streaming](./Léxicos#streaming) que for assistir. 
@@ -64,6 +113,17 @@
 **Fluxo Alternativo**| <b>[FA01]</b> <br/> [Usuario](./Léxicos#usuario) clica no botão cancelar. <br /> [FA02]</b> <br/> [Usuario](./Léxicos#usuario) clica em outro botão e sai da página sem salvar.
 **Fluxo de exceção**| <b>[FE01]</b> <br/> [Usuario](./Léxicos#usuario) não possuir velocidade de internet boa o bastante para manter a qualidade do [streaming](./Léxicos#streaming) e acabar sem reprodução até carregar o video com a qualidade pré-definida.<br/>[FE02]</b> <br/> [Usuario](./Léxicos#usuario) definir a qualidade como automática.
 ---
+
+<br/>
+
+### Registro da Inspeção - UC017
+![UC017](https://imgur.com/o0DX4cA.png)
+![UC017](https://imgur.com/1Bu7qci.png)
+
+### Medição da Inspeção - UC017
+<!-- ![UC017](https://i.imgur.com/Qg3BtW1.png)
+ -->---
+<br/>
 
 **Título**| <a name='UC018'>UC018 - Alterar qualidade do [player](./Léxicos#player) na [plataforma mobile](./Léxicos#mobile)</a>| 
 -|-
@@ -76,6 +136,17 @@
 **Fluxo de exceção**| <b>[FE01]</b> <br/> [Usuario](./Léxicos#usuario) não possuir velocidade de internet boa o bastante para manter a qualidade do [streaming](./Léxicos#streaming) e acabar sem reprodução até carregar o video com a qualidade pré-definida.<br/>[FE02]</b> <br/> [Usuario](./Léxicos#usuario) definir a qualidade como automática.
 ---
 
+<br/>
+
+### Registro da Inspeção - UC018
+![UC018](https://imgur.com/jocjEM2.png)
+![UC018](https://imgur.com/0K75BB4.png)
+
+### Medição da Inspeção - UC018
+<!-- ![UC018](https://i.imgur.com/Qg3BtW1.png)
+ -->---
+<br/>
+
 **Título**| <a name='UC029'>UC029 - Utilizar a função de [Audiodescrição](./Léxicos#Audiodescricao)</a>| 
 -|-
 **Descrição**| E a funcionalidade que permite o [usuário](./Léxicos#usuario) utilizar a [Audiodescrição](./Léxicos#Audiodescricao) durante o [streaming](./Léxicos#streaming) como forma de acessibilidade ao conteúdo. 
@@ -87,6 +158,17 @@
 **Fluxo de exceção**| <b>[FE01]</b> <br/> [Usuario](./Léxicos#usuario) não consegue utilizar a [Audiodescrição](./Léxicos#Audiodescricao) caso o [streaming](./Léxicos#streaming) selecionado não possua essa opção.
 ---
 
+<br/>
+
+### Registro da Inspeção - UC029
+![UC029](https://imgur.com/j7d9qm1.png)
+![UC029](https://imgur.com/iD2a2ET.png)
+
+### Medição da Inspeção - UC029
+<!-- ![UC029](https://i.imgur.com/Qg3BtW1.png)
+ -->---
+<br/>
+
 **Título**| <a name='UC027'>UC027 - Assistir video no Chrome Cast</a> |  
 -|-
 **Descrição**| E a funcionalidade que permite o [usuário](./Léxicos#usuario) assistir video por [streaming](./Léxicos#streaming) através transmitindo para o Chrome Cast
@@ -97,3 +179,14 @@
 **Fluxo Alternativo**|[FA01]</b> <br/> [Usuario](./Léxicos#usuario) clica no botão cancelar. <br />
 **Fluxo de exceção**| [FE01] <br/> [Usuario](./Léxicos#usuario) não consegue utilizar o Chrome Cast caso não tenha disponivel.<br> [FE02] <br>Erro ao conectar ao Chrome Cast<br> [FE03] <br> Dispositivo perde conexão com o Chrome Cast sendo desconectado no meio do [streaming](./Léxicos#streaming)
 ---
+
+<br/>
+
+### Registro da Inspeção - UC027
+![UC027](https://imgur.com/PIUuqGd.png)
+![UC027](https://imgur.com/Gse4KZZ.png)
+
+### Medição da Inspeção - UC027
+<!-- ![UC027](https://i.imgur.com/Qg3BtW1.png)
+ -->---
+<br/>
