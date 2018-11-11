@@ -81,10 +81,10 @@ BS25|Visualizar histórico de vídeos reproduzidos|Funcional||||x|
 BS26|Selecionar qualidade de reprodução do vídeo|Funcional|x||||
 BS27|Customizar legendas (tamanho e cor)|Funcional||||x|
 BS37|Ter centro de ajuda|Não Funcional||x|||
-BS38|Efetuar comunicação com bandeiras de cartões de crédito/débito|x||||
+BS38|Efetuar comunicação com bandeiras de cartões de crédito/débito|Funcional|x|||
 BS39|Ter termos de Uso|Não Funcional|x||||
 BS32|Deslogar todos os dispositivos ativos | Funcional ||x|||
-BS33|Apagar histórico de filmes assistidos | Funcional |||x||
+BS33|Apagar histórico de títulos assistidos | Funcional |||x||
 BS41|Armazenar com segurança os dados cadastrais do usuário | Não Funcional |x||||
 BS42|Armazenar com segurança os dados de pagamento do usuário | Não Funcional |x||||
 
