@@ -4,8 +4,8 @@
 ---
 ### Sumário
 
-- UC01 - [Fazer Login no Netflix](#login)
-- UC02 - [Cadastrar Conta no Netflix](#cadastrar)
+- UC01 - [Cadastrar Conta no Netflix](#cadastrar)
+- UC02 - [Fazer Login no Netflix](#login)
 - UC03 - [Criar um Perfil](#perfil)
 - UC04 - [Selecionar Perfil](#sperfil)
 - UC05 - [Editar Perfil](#eperfil)
