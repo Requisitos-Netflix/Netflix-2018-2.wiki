@@ -47,3 +47,13 @@
 |R43| Avaliar titulo |1
 |R44| Sugerir titulos para o usuário |1
 |R45| Exibir Sinopse do vídeo |1
+
+
+---
+## Imagens
+
+### IMG01 - Cadastrar novos usuários
+
+| Versão Web|
+|--|
+|<a href="https://i.imgur.com/JS8dod1.jpg"><img src="https://i.imgur.com/JS8dod1.jpg" alt="alt text" width="400" height="200"></a><br/><br/><a href="https://i.imgur.com/WqPvtvy.png"><img src="https://i.imgur.com/WqPvtvy.png" alt="alt text" width="400" height="200"></a><br/><br/><a href="https://i.imgur.com/VR1T4Sp.png"><img src="https://i.imgur.com/VR1T4Sp.png" alt="alt text" width="400" height="200"></a>|
