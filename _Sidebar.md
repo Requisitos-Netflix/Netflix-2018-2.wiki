@@ -9,8 +9,8 @@
 Elicitação
  - [:speech_balloon: Brainstorming / :eyes: Observação / :thought_balloon: Introspecção](https://github.com/Requisitos-Netflix/Netflix-2018-2/wiki/Brainstorm,-Observa%C3%A7%C3%A3o-e-Introspec%C3%A7%C3%A3o)
  - [:microphone: Entrevistas](https://github.com/Requisitos-Netflix/Netflix-2018-2/wiki/Entrevista)
- - [:iphone: Protótipo]()
- - [:pencil: Questionário]()
+ - [:iphone: Protótipo](./Prototipo)
+ - [:pencil: Questionário](./Questionario)
 
 Priorização
 - [:pushpin: MoSCoW](https://github.com/Requisitos-Netflix/Netflix-2018-2/wiki/MoSCoW)
