@@ -40,10 +40,10 @@
 > <p align="justify">"<b>Brainstorm</b>  é uma atividade desenvolvida para explorar a potencialidade criativa de um indivíduo ou de um grupo - criatividade em equipe - colocando-a a serviço de objetivos pré-determinados. A técnica propõe que o grupo se reúna e utilize a diversidade de pensamentos e experiências para gerar soluções inovadoras, sugerindo qualquer pensamento ou ideia que vier à mente a respeito do tema tratado. Com isso, espera-se reunir o maior número possível de ideias, visões, propostas e possibilidades que levem a um denominador comum e eficaz para solucionar problemas e entraves que impedem um projeto de seguir adiante."</p>
 <p align="justify">O tema proposto para a realização do brainstorm escolhido pelo grupo foram possiveis novas funcionalidades para o Netflix, escolhemos organizar nossos pensamentos na forma de um mapa mental.</p>
 
-#### Mapa Mental: Novas Funcionalidades
+#### 2.1.1 <a name="2_1_1">Mapa Mental: Novas Funcionalidades</a>
 [<img src="https://raw.githubusercontent.com/Requisitos-Netflix/Netflix-2018-2/master/imagens/elicitacao/Brainstorm/brainstorm1.png">](https://raw.githubusercontent.com/Requisitos-Netflix/Netflix-2018-2/master/imagens/elicitacao/Brainstorm/brainstorm1.png)
 
-#### Mapa Mental: Netflix Atual
+#### 2.1.2 <a name="2_1_2">Mapa Mental: Netflix Atual</a>
 [<img src="https://raw.githubusercontent.com/Requisitos-Netflix/Netflix-2018-2/master/imagens/elicitacao/Brainstorm/brainstorm2.png">](https://raw.githubusercontent.com/Requisitos-Netflix/Netflix-2018-2/master/imagens/elicitacao/Brainstorm/brainstorm2.png)
 
 ## <a name="3">3. Requisitos</a>
