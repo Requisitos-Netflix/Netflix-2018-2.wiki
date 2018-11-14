@@ -53,4 +53,4 @@ Mostra todo fluxo geral que incorpora o Netflix
 ## <a name = "RP06"> RP06 - Assinatura Netflix </a>
 <p align="justify">Mostra a interação dos usuários para assinar Netflix</p>
 
-[![image](https://i.imgur.com/AmeVje8.png)
+![image](https://i.imgur.com/AmeVje8.png)
