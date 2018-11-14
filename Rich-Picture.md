@@ -14,6 +14,7 @@
 * [RP01](#RP01)
 * [RP02](#RP02)
 * [RP03](#RP03)
+* [RP04](#RP04)
 
 ## <a name="RP01"> RP01 - RichPicture Geral </a>
 
@@ -32,3 +33,9 @@ Mostra todo fluxo geral que incorpora o Netflix
 <p align="justify">Fluxo de criação de contéudo original netflix</p>
 
 [![image](https://imgur.com/YgdS1bW.jpg)](https://imgur.com/YgdS1bW.jpg)
+
+## <a name = "RP04"> RP04 - Netflix X Industria Cinematográfica </a>
+<p align="justify">Mostra a interação da netflix com a concorrencia</p>
+
+[![image]https://i.imgur.com/Jzmtnki.png](https://i.imgur.com/Jzmtnki.png)
+
