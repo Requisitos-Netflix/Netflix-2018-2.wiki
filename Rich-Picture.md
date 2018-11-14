@@ -6,7 +6,8 @@
 |14/09/2018|   0.2    |  Adicionando Rich Picture | Gabriela Guedes |
 |14/09/2018|   0.3    |  Adicionando Rich Picture | Ezequiel de Oliveira |
 |14/09/2018|   0.4    |  Adicionando Rich Picture | Felipe Campos |
-|14/09/2018|   0.3    |  Adicionando Rich Picture de Interação | Guilherme Antonio |
+|14/09/2018|   0.5    |  Adicionando Rich Picture de Interação | Guilherme Antonio |
+|14/09/2018|   0.6    |  Adicionando Rich Picture de Assinatura | Vitor Leal |
 
 ## RichPicture
 
@@ -47,3 +48,9 @@ Mostra todo fluxo geral que incorpora o Netflix
 <p align="justify"> Mostra como os usuarios interagem com a Netflix</p>
 
 [![image](https://github.com/Requisitos-Netflix/Netflix-2018-2/blob/master/imagens/rich_picture_Guilherme_Antonio_160122996.jpg?raw=true)](https://github.com/Requisitos-Netflix/Netflix-2018-2/blob/master/imagens/rich_picture_Guilherme_Antonio_160122996.jpg?raw=true)
+
+
+## <a name = "RP06"> RP06 - Assinatura Netflix </a>
+<p align="justify">Mostra a interação dos usuários para assinar Netflix</p>
+
+[![image](https://i.imgur.com/AmeVje8.png)
