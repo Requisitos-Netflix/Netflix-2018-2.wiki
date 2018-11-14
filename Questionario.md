@@ -3,6 +3,7 @@
 |   Data   |  Versão  |        Descrição       |          Autor(es)          |
 |:--------:|:--------:|:----------------------:|:---------------------------:|
 |14/11/2018|   0.1    |  Criação do documento |  Gabriela Guedes|
+|14/11/2018|   0.2    |  Adicionando links    |  Felipe Campos  |
 
 ## 1. Introdução
 
