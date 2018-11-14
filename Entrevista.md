@@ -2,6 +2,7 @@
 |:--------:|:--------:|:----------------------:|:---------------------------:|
 |15/09/2018|   0.1    |  Criação do documento |  Felipe Campos|
 |16/09/2018|   0.2    |  Adicionando Entrevistas Realizadas |  Felipe Campos|
+|14/09/2018|   0.3    |  Adicionando Entrevistas | Gabriela Guedes |
 
 # Sumário
 ----------------
@@ -29,6 +30,10 @@
 - ENT02 - [Entrevista realizada com Arnon Caio](#arnon)
 - ENT03 - [Entrevista realizada com Gustavo Queiroz](#gustavo)
 - ENT04 - [Entrevista realizada com Ingrid Lima](#ingrid)
+- ENT05 - [Entrevista realizada com Renato](#renato)
+- ENT06 - [Entrevista realizada com Esther](#esther)
+- ENT07 - [Entrevista realizada com Deborah](#deborah)
+- ENT08 - [Entrevista realizada com Julia](#julia)
 
 ### **<a name="arnon">Entrevista realizada com Arnon Caio</a>**
         
@@ -46,3 +51,16 @@
 
 - [Download PDF](https://doc-14-2s-docs.googleusercontent.com/docs/securesc/ha0ro937gcuc7l7deffksulhg5h7mbp1/d81562upb2mk5eo7n1crvn9jm6bvhns9/1537315200000/07666243565905941417/*/1FEH_N0gar3Ms9rsUZZzeCaFJyiq7s_E9?e=download)
 - [Ler PDF](https://github.com/Requisitos-Netflix/Netflix-2018-2/blob/master/ENTREVISTAS/Entrevista%20com%20Ingrid%20Lima.pdf)
+
+### **<a name="renato">Entrevista realizada com Renato</a>**
+- [Ler Entrevista](https://docs.google.com/document/d/13bVfit4eGeLCyp-by-GS4Evd3xStgsAUbeGDfJeKh0g/edit?usp=sharing)
+
+### **<a name="esther">Entrevista realizada com Esther</a>**
+- [Ler Entrevista](https://docs.google.com/document/d/13bVfit4eGeLCyp-by-GS4Evd3xStgsAUbeGDfJeKh0g/edit?usp=sharing)
+
+### **<a name="deborah">Entrevista realizada com Deborah</a>**
+- [Ler Entrevista](https://docs.google.com/document/d/13bVfit4eGeLCyp-by-GS4Evd3xStgsAUbeGDfJeKh0g/edit?usp=sharing)
+
+### **<a name="julia">Entrevista realizada com Julia</a>**
+- [Ler Entrevista](https://docs.google.com/document/d/13bVfit4eGeLCyp-by-GS4Evd3xStgsAUbeGDfJeKh0g/edit?usp=sharing)
+
