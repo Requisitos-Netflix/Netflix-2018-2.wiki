@@ -19,6 +19,7 @@
 * [RP03](#RP03)
 * [RP04](#RP04)
 * [RP05](#RP05)
+* [RP06](#RP06)
 
 
 ## <a name="RP01"> RP01 - RichPicture Geral </a>
