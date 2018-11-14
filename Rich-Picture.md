@@ -4,6 +4,7 @@
 |:--------:|:--------:|:----------------------:|:---------------------------:|
 |02/09/2018|   0.1    |  Criação do documento |  Guilherme Aguiar  |
 |14/09/2018|   0.2    |  Adicionando Rich Picture | Gabriela Guedes |
+|14/09/2018|   0.3    |  Adicionando Rich Picture | Ezequiel de Oliveira |
 
 ## RichPicture
 
@@ -12,7 +13,7 @@
 ## Sumário
 * [RP01](#RP01)
 * [RP02](#RP02)
-
+* [RP03](#RP03)
 
 ## <a name="RP01"> RP01 - RichPicture Geral </a>
 
@@ -26,3 +27,8 @@ Mostra todo fluxo geral que incorpora o Netflix
 <p align="justify"> Mostra os problemas que os não usuários da Netflix enfrentam</p>
 
 [![image](https://i.imgur.com/bqH8eLT.jpg)](https://i.imgur.com/bqH8eLT.jpg)
+
+## <a name = "RP03"> RP03 - Contéudo original </a>
+<p align="justify">Fluxo de criação de contéudo original netflix</p>
+
+[![image](https://imgur.com/YgdS1bW.jpg)](https://imgur.com/YgdS1bW.jpg)
