@@ -5,6 +5,7 @@
 |02/09/2018|   0.1    |  Criação do documento |  Guilherme Aguiar  |
 |14/09/2018|   0.2    |  Adicionando Rich Picture | Gabriela Guedes |
 |14/09/2018|   0.3    |  Adicionando Rich Picture | Ezequiel de Oliveira |
+|14/09/2018|   0.4    |  Adicionando Rich Picture | Felipe Campos |
 
 ## RichPicture
 
@@ -37,5 +38,5 @@ Mostra todo fluxo geral que incorpora o Netflix
 ## <a name = "RP04"> RP04 - Netflix X Industria Cinematográfica </a>
 <p align="justify">Mostra a interação da netflix com a concorrencia</p>
 
-[![image]https://i.imgur.com/Jzmtnki.png](https://i.imgur.com/Jzmtnki.png)
+[![image](https://i.imgur.com/Jzmtnki.png)](https://i.imgur.com/Jzmtnki.png)
 
