@@ -8,6 +8,8 @@
 |14/09/2018|   0.4    |  Adicionando Rich Picture | Felipe Campos |
 |14/09/2018|   0.5    |  Adicionando Rich Picture de Interação | Guilherme Antonio |
 |14/09/2018|   0.6    |  Adicionando Rich Picture de Assinatura | Vitor Leal |
+|14/09/2018|   0.7    |  Adicionando Rich Picture de Controle Parental | Guilherme Siqueira |
+
 
 ## RichPicture
 
@@ -20,6 +22,7 @@
 * [RP04](#RP04)
 * [RP05](#RP05)
 * [RP06](#RP06)
+* [RP07](#RP07)
 
 
 ## <a name="RP01"> RP01 - RichPicture Geral </a>
@@ -55,3 +58,9 @@ Mostra todo fluxo geral que incorpora o Netflix
 <p align="justify">Mostra a interação dos usuários para assinar Netflix</p>
 
 ![image](https://i.imgur.com/AmeVje8.png)
+
+
+## <a name = "RP07"> RP07 - Assinatura Netflix </a>
+<p align="justify">Mostra a interação dos usuários para realizar controle parental</p>
+
+![image](https://i.imgur.com/20iJeoo.png)
