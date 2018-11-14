@@ -60,7 +60,7 @@ Mostra todo fluxo geral que incorpora o Netflix
 ![image](https://i.imgur.com/AmeVje8.png)
 
 
-## <a name = "RP07"> RP07 - Assinatura Netflix </a>
+## <a name = "RP07"> RP07 - Controle Parental </a>
 <p align="justify">Mostra a interação dos usuários para realizar controle parental</p>
 
 ![image](https://i.imgur.com/20iJeoo.png)
