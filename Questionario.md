@@ -6,7 +6,8 @@
 
 ## 1. Introdução
 
-Para a elicitação dos requisitos, foi realizado um questionário. Como o Netflix é uma plataforma muito ustilizada, que contem muitos usuários, não há dificuldades em encontrar usuários para responder a pesquisa.
+Para a elicitação dos requisitos, foi realizado um questionário. Como o Netflix é uma plataforma muito utilizada, que contem muitos usuários, não há dificuldades em encontrar usuários para responder a pesquisa.
+
 Para responder o qustionário acesse: https://goo.gl/forms/VSNzcBwKm29Iasf02
 
 ## 2. Objetivos
