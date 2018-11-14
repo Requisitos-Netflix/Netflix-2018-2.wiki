@@ -17,5 +17,5 @@ O objetivo da produção dos protótipos é de aplicar os requisitos elicitados 
 
 [![image](https://i.imgur.com/lT19TSb.jpg)](https://i.imgur.com/lT19TSb.jpg)
 
-## <name="P02">P02 - Mudar Qualidade de Vídep</a>
+## <a name="P02">P02 - Mudar Qualidade de Vídeo</a>
 [![image](https://i.imgur.com/D8utJl4.png)](https://i.imgur.com/D8utJl4.png)
