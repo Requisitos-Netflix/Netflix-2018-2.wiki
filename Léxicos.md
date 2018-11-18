@@ -29,6 +29,7 @@
 |25/09/2018|   2.5    | Adicionando Léxico de compartilhar  | Guilherme Aguiar|
 |02/10/2018|   2.6    | Adicionando léxico: notificação| Guilherme Antonio |
 |03/10/2018|   2.7    | Adicionando léxico de Centro de Ajuda | Gabriela Guedes |
+|18/11/2018|   2.8    | Linkando léxicos faltantes | Guilherme Siqueira |
 
 # Sumário
 ----------------
@@ -116,7 +117,7 @@
 |  |  |
 -|-
 **Sinônimos**|Usuários
-**Noção**|Pessoa que utiliza o Netflix;<br/>  Quem acessa uma [conta](#conta) no Netflix para assistir [Filmes](#filme), [séries](#serie) e [documentários](#documentario) via [*streaming*](#streaming), ou realiza [*download*](#download);<br/>  Pessoa que pode fazer o gerenciamento dos [perfis](#perfil).
+**Noção**|Pessoa que utiliza o [Netflix](#netflix);<br/>  Quem acessa uma [conta](#conta) no [Netflix](#netflix) para assistir [Filmes](#filme), [séries](#serie) e [documentários](#documentario) via [*streaming*](#streaming), ou realiza [*download*](#download);<br/>  Pessoa que pode fazer o gerenciamento dos [perfis](#perfil).
 **Impacto**|O usuário pode acessar uma [conta](#conta);<br/> O usuário pode assistir um vídeo via [*streaming*](#streaming);<br/> O usuário pode fazer o [*download*](#download) de um vídeo;<br/> O usuário pode [Gerenciar Perfis](#gerenciar_perfis) da [conta](#conta).
 
 ### **<a name="conta">Conta</a>**
@@ -124,7 +125,7 @@
 |  |  |
 -|-
 **Sinônimos**|Contas
-**Noção**|Onde o [usuário](#usuario) do Netflix tem acesso às funcionalidades do serviço;<br/>  Acessando a conta, o usuário pode assistir vídeos e realizar configurações da conta e dos [perfis](#pefil);<br/>
+**Noção**|Onde o [usuário](#usuario) do [Netflix](#netflix) tem acesso às funcionalidades do serviço;<br/>  Acessando a conta, o [usuário](#usuario) pode assistir vídeos e realizar configurações da conta e dos [perfis](#pefil);<br/>
 **Impacto**|O [usuário](#usuario), quando possui uma conta, realiza as tarefas:</br> assiste ao [*streaming*](#streaming);<br/> muda a senha da conta;<br/>exclui a conta;<br/> faz [*download*](#download) de um vídeo;<br/> gerencia [perfis](#perfil) da conta.
 
 ### **<a name="perfil">Perfil</a>**
@@ -132,65 +133,65 @@
 |  |  |
 -|-
 **Sinônimos**|Perfis
-**Noção**|Onde o [Usuário](#usuario) acessa painel com [catálogo](#catalogo) de [Filmes](#filme), [séries](#serie) do Netflix <br/>Ocorre quando há a necessidade de separação de [conteúdo personalizado](#conteudo_personalizado) a um [usuário](#usuario) da [conta](#conta)<br/>
+**Noção**|Onde o [Usuário](#usuario) acessa painel com [catálogo](#catalogo) de [Filmes](#filme), [séries](#serie) do [Netflix](#netflix) <br/>Ocorre quando há a necessidade de separação de [conteúdo personalizado](#conteudo_personalizado) a um [usuário](#usuario) da [conta](#conta)<br/>
 **Impacto**|O [usuário](#usuario) pode criar um perfil do tipo [perfil infantil](#perfil_infantil);<br/>O [usuário](#usuario) pode criar até 5 perfis, podendo alternar entre perfil padrão e [perfil infantil](#perfil_infantil);<br/>O [usuário](#usuario) pode modificar/excluir qualquer perfil vinculado à [conta](#conta)
 
 ### **<a name="perfil_infantil">Perfil Infantil</a>**
 |  |  |
 -|-
-**Sinônimos**|Perfis Infantis, perfil direcionado para crianças
-**Noção**|Um tipo de [perfil](#perfil) disponível para o [usuário](#usuario) em que o conteúdo é restrito para crianças.<br/>
+**Sinônimos**|Perfis Infantis, [perfil](#perfil) direcionado para crianças
+**Noção**|Um tipo de [perfil](#perfil) disponível para o [usuário](#usuario) em que o [conteúdo](#conteudo) é restrito para crianças.<br/>
 **Impacto**|O [usuário](#usuario) cria um perfil infantil para as crianças;<br/>O [conteúdo](#conteudo) de um [perfil infantil](#perfil_infantil) é restrito com base na [faixa etária](#faixa_etaria);
 
 ### **<a name="streaming">*Streaming*</a>**
 |  |  |
 -|-
 **Sinônimos**|Transmissão de vídeo
-**Noção**|Tecnologia que permite ao [usuário](#usuario) reproduzir o vídeo disponível na plataforma Netflix de forma instântanea via rede.<br/>
+**Noção**|Tecnologia que permite ao [usuário](#usuario) reproduzir o vídeo disponível na plataforma [Netflix](#netflix) de forma instantânea via rede.<br/>
 **Impacto**|O [usuário](#usuario) assiste um [Filme](#filme)/[série](#serie)/[documentário](#documentario) via *streaming*;<br/>O [usuário](#usuario) tem a opção de assistir o [conteúdo](#conteudo) do Netflix via *streaming* ou fazer o [*download*](#download) do vídeo;
 
 ### **<a name="download">*Download*</a>**
 |  |  |
 -|-
 **Sinônimos**|Baixar vídeo, baixado, realiza *download*, fazer *download*.
-**Noção**|Tecnologia que permite ao [usuário](#usuario) armazenar o vídeo disponível na plataforma Netflix em seu dispositivo de forma a poder reproduzí-lo mais tarde, quando não possuir conexão com a internet.<br/>
+**Noção**|Tecnologia que permite ao [usuário](#usuario) armazenar o vídeo disponível na plataforma [Netflix](#netflix) em seu dispositivo de forma a poder reproduzi-lo mais tarde, quando não possuir conexão com a internet.<br/>
 **Impacto**|O [usuário](#usuario) faz o *download* do [Filme](#filme)/[série](#serie)/[documentário](#documentario) para assistir quando lhe convém;<br/>O [título](#titulo) baixado pelo [usuário](#usuario) fica armazenado no dispositivo por um período de tempo limitado;
 
 ### **<a name="série">Série</a>**
 |  |  |
 -|-
 **Sinônimos**|Seriado, séries.
-**Noção**|[Títulos](#titulo) pertecentes ao [catálogo](#catalogo) do Netflix que são divididos por [Temporadas](#temporada) com determinado número de [episódios](#episodio).<br/>
-**Impacto**|O [usuário](#usuario) faz o *download* da [série](#serie) para assistir aos [episódios](#episodio);
+**Noção**|[Títulos](#titulo) pertencentes ao [catálogo](#catalogo) do Netflix que são divididos por [Temporadas](#temporada) com determinado número de [episódios](#episodio).<br/>
+**Impacto**|O [usuário](#usuario) faz o [*download*](#download) da [série](#serie) para assistir aos [episódios](#episodio);
 
 ### **<a name="catalogo">Catálogo</a>**
 |  |  |
 -|-
 **Sinônimos**|[Títulos](#titulo) Disponíveis.
-**Noção**|Relação de todos os [Filme](#filme)/[séries](#serie) disponíveis para *streaming* e *download*.<br/>
-**Impacto**|O [usuário](#usuario) pesquisa no catálogo da plataforma [Filmes](#filme)/[séries](#série)/[documentários](#documentario) para assistir;<br/> Os [Títulos](#titulo) disponíveis no catálogo que não são [produções originais](#producoes_originais) do Netflix ficam disponíveis na plataforma por tempo limitado, firmado por contrato com as produtoras dos mesmos.
+**Noção**|Relação de todos os [Filme](#filme)/[séries](#serie) disponíveis para [*streaming*](#streaming) e [*download*](#download).<br/>
+**Impacto**|O [usuário](#usuario) pesquisa no catálogo da plataforma [Filmes](#filme)/[séries](#série)/[documentários](#documentario) para assistir;<br/> Os [Títulos](#titulo) disponíveis no catálogo que não são [produções originais](#producoes_originais) do [Netflix](#netflix) ficam disponíveis na plataforma por tempo limitado, firmado por contrato com as produtoras dos mesmos.
 
 ### **<a name="conteudo_personalizado">Conteúdo Personalizado</a>**
 |  |  |
 -|-
 **Sinônimos**|Recomendações.
 **Noção**|O que aparece na página inicial do [perfil](#perfil) do [usuário](#usuario). Lista-se: lista recomendações, fluxo de [episódios](#episodio) reproduzidos, lista de reprodução.<br/>
-**Impacto**|O [usuário](#usuario) assiste [Filmes](#filme) e aparece [Filmes](#filme) relacionados preenchendo as recomendações;<br/>A página inicial do [perfil](#perfil) é toda preenchida por conteúdo personalizado direcionado ao usuário com base no que ele assiste na plataforma Netflix.
+**Impacto**|O [usuário](#usuario) assiste [Filmes](#filme) e aparece [Filmes](#filme) relacionados preenchendo as recomendações;<br/>A página inicial do [perfil](#perfil) é toda preenchida por [conteúdo](#conteudo) personalizado direcionado ao [usuário](#usuario) com base no que ele assiste na [Netflix](#netflix).
 
 
 ### **<a name="faixa_etaria">Faixa Etária</a>**
 |  |  |
 -|-
 **Sinônimos**|Classificação Indicativa.
-**Noção**|Indicação da idade recomendada para o [usuário](#usuario) assistir determinado conteúdo.<br/>
-**Impacto**|O [usuário](#usuario) pode ser restringido via [PIN](#pin) de assistir determinado conteúdo se não tiver na faixa etária recomendada.
+**Noção**|Indicação da idade recomendada para o [usuário](#usuario) assistir determinado [conteúdo](#conteudo).<br/>
+**Impacto**|O [usuário](#usuario) pode ser restringido via [PIN](#pin) de assistir determinado [conteúdo](#conteudo) se não tiver na faixa etária recomendada.
 
 ### **<a name="producoes_originais">Produções Originais</a>**
 |  |  |
 -|-
-**Sinônimos**|[Filmes](#filme) <br/> Séries <br/>Produções Originais<br/>
-**Noção**|Categoria de [Filmes](#filme) ou [séries](#série) que são produzidos pela própria Netflix.<br/>
-**Impacto**| O [usuário](#usuario) pode assistir os [Filmes](#filme) e [séries](#série) de produção original através de uma categoria exclusiva disponivel no [catálogo](#catalogo)
+**Sinônimos**|[Filmes](#filme) <br/> [Séries](#série) <br/>Produções Originais<br/>
+**Noção**|Categoria de [Filmes](#filme) ou [séries](#série) que são produzidos pela própria [Netflix](#netflix).<br/>
+**Impacto**| O [usuário](#usuario) pode assistir os [Filmes](#filme) e [séries](#série) de produção original através de uma categoria exclusiva disponível no [catálogo](#catalogo)
 
 ### **<a name="minha_lista">Minha Lista</a>**
 |  |  |
@@ -203,14 +204,14 @@
 |  |  |
 -|-
 **Sinônimos**| Avaliar <br> Avaliação </br>
-**Noção**| Opinião dada sobre um filme ou [série](#série).
+**Noção**| Opinião dada sobre um [filme](#filme) ou [série](#série).
 **Impacto**| O [usuário](#usuario) pode avaliar os [Filmes](#filme) e [séries](#série) que se encontram no [catálogo](#catalogo) e recomendá-los ou não.
 
 ### **<a name="gerenciar_perfis">Gerenciar Perfis</a>**
 |  |  |
 -|-
 **Noção**| Alternar entre os [perfis](#perfil) criados em uma mesma conta.
-**Impacto**| O [usuário](#usuario) pode alternar entre os [perfis](#perfil) criados na [conta](#conta), para usufruir das personalizações de perfil oferecidas pela plataforma.
+**Impacto**| O [usuário](#usuario) pode alternar entre os [perfis](#perfil) criados na [conta](#conta), para usufruir das personalizações de [perfil](#perfil) oferecidas pela plataforma.
 
 ### **<a name="pin">PIN</a>**
 |  |  |
@@ -230,7 +231,7 @@
 |  |  |
 -|-
 **Sinônimos**| Títulos </br>
-**Noção**| [Filmes](#filme) e [Séries](#série) que estão disponíveis no catálogo.
+**Noção**| [Filmes](#filme) e [Séries](#série) que estão disponíveis no [catálogo](#catalogo).
 **Impacto**| [Conteúdos](#conteudo) disponíveis no [*Streaming*](#streaming).
 
 ### **<a name="filme">Filmes</a>**
@@ -251,109 +252,109 @@
 |  |  |
 -|-
 **Sinônimos**|  [Conteúdos](#conteudo) novos</br>
-**Noção**| Uma seção de [títulos](#titulo) novos na Netflix;<br>[Filmes](#filme) e [séries](#série) novos adicionados no [catálogo](#catalogo).
+**Noção**| Uma seção de [títulos](#titulo) novos na [Netflix](#netflix);<br>[Filmes](#filme) e [séries](#série) novos adicionados no [catálogo](#catalogo).
 **Impacto**| Ver as novidades que entraram para o [catalogo](#catalogo)<br>Os [usuários](#usuario) podem ver as novidades pela [plataforma web](#web) ou [mobile](#mobile);<br>O [usuário](#usuario) pode assistir as novidades por [_streaming_](#streaming).
 
 ### **<a name="conteudo">Conteúdo</a>**
 |  |  |
 -|-
-**Sinônimos**|  [Títulos](#titulo), [filmes](#filme), [séries](#série), Conteúdos </br>
+**Sinônimos**|  [Títulos](#titulo), [filmes](#filme), [séries](#série), conteúdos </br>
 **Noção**| Conjunto dos [títulos](#titulo) oferecidos pela plataforma.
-**Impacto**| Os [clientes](#cliente) da Netflix têm acesso instantâneo ao conteúdo;<br>O [usuário](#usuario) pode fazer [_download_](#download) de parte do conteúdo da plataforma de [_streaming_](#streaming);<br>O conteúdo é dividido em vários [gêneros](#generos).
+**Impacto**| Os [clientes](#cliente) da [Netflix](#netflix) têm acesso instantâneo ao conteúdo;<br>O [usuário](#usuario) pode fazer [_download_](#download) de parte do conteúdo da plataforma de [_streaming_](#streaming);<br>O conteúdo é dividido em vários [gêneros](#generos).
 
 
 ### **<a name="cliente">Cliente</a>**
 |  |  |
 -|-
 **Sinônimos**|  [Usuário](#usuario), [Assinante](#assinante), Clientes </br>
-**Noção**| Pessoas que pagam pelo serviço da Netflix;<br>[Assinantes](#assinante) da Netflix.
-**Impacto**| Os clientes da Netflix têm acesso a plataforma de [streaming](#streaming);<br>O cliente tem uma [conta](#conta) na plataforma;<br>O cliente pode criar vários [perfis](#perfil);<br>O cliente tem acesso ao [catalogo](#catalogo).
+**Noção**| Pessoas que pagam pelo serviço da [Netflix](#netflix);<br>[Assinantes](#assinante) da [Netflix](#netflix).
+**Impacto**| Os clientes da [Netflix](#netflix) têm acesso a plataforma de [streaming](#streaming);<br>O cliente tem uma [conta](#conta) na plataforma;<br>O cliente pode criar vários [perfis](#perfil);<br>O cliente tem acesso ao [catalogo](#catalogo).
 
 
 ### **<a name="assinante">Assinante</a>**
 |  |  |
 -|-
 **Sinônimos**|  [Cliente](#cliente), Assinantes </br>
-**Noção**| Pessoa que possui uma [assinatura](#assinatura) da Netflix;<br>[Usuário](#usuario) que paga pelo serviço.
-**Impacto**| O assinante da Netflix paga pelo serviço todo mês para ter acesso ao [conteúdo](#conteudo);<br>O assinante escolhe o [pacote de assinatura](#pacote);<br>O assinante é um [usuário](#usuario) que possui uma [conta](#conta) que pode ter vários [perfis](#perfil).
+**Noção**| Pessoa que possui uma [assinatura](#assinatura) da [Netflix](#netflix);<br>[Usuário](#usuario) que paga pelo serviço.
+**Impacto**| O assinante da [Netflix](#netflix) paga pelo serviço todo mês para ter acesso ao [conteúdo](#conteudo);<br>O assinante escolhe o [pacote de assinatura](#pacote);<br>O assinante é um [usuário](#usuario) que possui uma [conta](#conta) que pode ter vários [perfis](#perfil).
 
 
 ### **<a name="assinatura">Assinatura</a>**
 |  |  |
 -|-
 **Sinônimos**|  Contrato, Assinaturas </br>
-**Noção**| Contrato com a empresa para receber o serviço pagando mensalmente;<br>Contrato que permite que o [usuário](#usuario) tenha acesso a plataforma de [_streaming_](#streaming).
-**Impacto**| Para ter acesso ao [catalogo](#catalogo) é necessario ter assinatura da Netflix;<br>Para fazer uma assinatura na Netflix é necessário, primeiro escolher o [pacote de assinatura](#pacote);<br>Com a assinatura da Netflix o [cliente](#cliente) pode ter uma conta.
+**Noção**| Contrato com a empresa para receber o serviço pagando mensalmente;<br>Contrato que permite que o [usuário](#usuario) tenha acesso a plataforma de [_streaming_](#streaming) [Netflix](#netflix).
+**Impacto**| Para ter acesso ao [catalogo](#catalogo) é necessário ter assinatura da [Netflix](#netflix);<br>Para fazer uma assinatura na [Netflix](#netflix) é necessário, primeiro escolher o [pacote de assinatura](#pacote);<br>Com a assinatura da [Netflix](#netflix) o [cliente](#cliente) pode ter uma [conta](#conta).
 
 ### **<a name="web">Plataforma Web</a>**
 |  |  |
 -|-
 **Sinônimos**|  Plataforma para Computador, Plataforma Desktop </br>
-**Noção**| Plataforma desenvolvida com focada em um despositivo que possua um navegador web, para ser utilizada com perfeita usabilidade em um desktop.
-**Impacto**| Uma experiencia otimizada em um dispositivo não portátil, garantindo assim um maior aproveitamento da experiencia proporcionada pelo software, melhorando a experiencia do usuário especificamente em um computador ou notebook.
+**Noção**| Plataforma desenvolvida com focada em um dispositivo que possua um navegador web, para ser utilizada em um desktop.
+**Impacto**| Uma experiência otimizada em um dispositivo não portátil, garantindo assim um maior aproveitamento da experiência proporcionada pelo software, melhorando a experiência do usuário especificamente em um computador ou notebook.
 
 ### **<a name="mobile">Plataforma Mobile</a>**
 |  |  |
 -|-
 **Sinônimos**|  Plataforma para Celular, Aplicativo </br>
-**Noção**| Plataforma desenvolvida para ser utilizada com total usabilidade em um dispositivo portatil, como o celular.
-**Impacto**| Uma experiencia otimizada em um dispositivo portátil, garantindo uma utilização completa do software em um dispositivo móvel, como celular ou tablet, melhorando assim a experiencia do usuário.
+**Noção**| Plataforma desenvolvida para ser utilizada com total usabilidade em um dispositivo portátil, como o celular.
+**Impacto**| Uma experiência otimizada em um dispositivo portátil, garantindo uma utilização completa do software em um dispositivo móvel, como celular ou tablet, melhorando assim a experiência do [usuário](#usuario).
 
 ### **<a name="pacote">Pacote de Assinatura </a>**
 |  |  |
 -|-
 **Sinônimos**|  Plano de Assinatura </br>
-**Noção**| Determina o nível de utilização dos recursos da plataforma pelo usuário.
-**Impacto**| Uma experiencia mais ou menos completa na utlização dos serviços, de acordo com o Pacote adiquirido.
+**Noção**| Determina o nível de utilização dos recursos da plataforma pelo [usuário](#usuario).
+**Impacto**| Uma experiência mais ou menos completa na utilização dos serviços, de acordo com o Pacote adquirido.
 
 ### **<a name="Menu_mais">Menu "mais" </a>**
 |  |  |
 -|-
-**Sinônimos**|  menu "sanduiche" </br>
-**Noção**| Determina o nível de utilização dos recursos da plataforma pelo usuário.
+**Sinônimos**|  menu "sanduíche" </br>
+**Noção**| Determina o nível de utilização dos recursos da plataforma pelo [usuário](#usuario).
 **Impacto**| Menu com três barras verticais no canto inferior esquerdo do app.
 
 
 ### **<a name="Secao_kids">Seção kids</a>**
 |  |  |
 -|-
-**Sinônimos**| seção da netflix destinada a contéudo de crianças </br>
-**Noção**| tipo de acesso a contéudo pré determinado para usuários abaixo de certa [faixa etária](#faixa_etaria)
-**Impacto**| Contéudo destinado a crianças com grande variedade porém com contéudo iqualmente destinada a uma [faixa etária](#faixa_etaria).
+**Sinônimos**| seção da [Netflix](#netflix) destinada a [conteúdo](#conteudo) de crianças </br>
+**Noção**| tipo de acesso a [conteúdo](#conteudo) pré-determinado para [usuários](#usuario) abaixo de certa [faixa etária](#faixa_etaria)
+**Impacto**| [Conteúdo](#conteudo) destinado a crianças com grande variedade porém com [conteúdo](#conteudo) igualmente destinada a uma [faixa etária](#faixa_etaria).
 
-### **<a name="Historico_de_reproducao">Historico de reprodução</a>**
+### **<a name="Historico_de_reproducao">Histórico de reprodução</a>**
 |  |  |
 -|-
-**Sinônimos**| listagem de contéudos assistidos pelo perfil</br>
-**Noção**| controle parental ou simplesmente para informar o [usuário](#usuario) quando ele precisar saber oque viu e não se lembrar
-**Impacto**| lista com historico de [streaming](#streaming), oferece ao [usuário](#usuario) uma rápida.
+**Sinônimos**| listagem de [conteúdo](#conteudo) assistidos pelo [perfil](#perfil)</br>
+**Noção**| [controle parental](#controle-dos-pais-) ou simplesmente para informar o [usuário](#usuario) quando ele precisar saber o que viu e não se lembrar.
+**Impacto**| lista com histórico de [streaming](#streaming), oferece ao [usuário](#usuario) uma rápida.
 
 ### **<a name="O_que_foi_assistido">O que foi assistido </a>**
 |  |  |
 -|-
-**Sinônimos**| seção destinada a listagem de historico de reprodução</br>
-**Noção**| controle e informação ao usuário
-**Impacto**| seção com [historico](#Historico_de_reproducao) de [streaming](#streaming).
+**Sinônimos**| -</br>
+**Noção**| controle e informação ao [usuário](#usuario)
+**Impacto**| seção com [histórico](#Historico_de_reproducao) de [streaming](#streaming).
 
 ### **<a name="controle_dos_pais">Controle dos pais </a>**
 |  |  |
 -|-
-**Sinônimos**| seção destinada a restrição de conteúdo aos [perfis](#perfil) vinculados a [conta](#conta)</br>
+**Sinônimos**| seção destinada a restrição de [conteúdo](#conteudo) aos [perfis](#perfil) vinculados à [conta](#conta)</br>
 **Noção**| controle parental de acordo com o uso e administração do [cliente](#cliente)
-**Impacto**| controle de conteúdo liberado de acordo com [faixa etária escolhida](#faixa_etaria).
+**Impacto**| controle de [conteúdo](#conteudo) liberado de acordo com [faixa etária escolhida](#faixa_etaria).
 
 ### **<a name="sistema_de_recomendacao">Sistema de Recomendação</a>**
 |  |  |
 -|-
-**Sinônimos**| [Conteúdo](#streaming) relativos</br>
-**Noção**| Sistema que sugere aos [usuários](#usuario) novo conteúdo
-**Impacto**| Satisfação do [usuário](#usuario) ao identificar novo [Conteúdo](#streaming) que lhe agrada
+**Sinônimos**| [Conteúdo](#conteudo) relativos</br>
+**Noção**| Sistema que sugere aos [usuários](#usuario) novo [conteúdo](#conteudo)
+**Impacto**| Satisfação do [usuário](#usuario) ao identificar novo [conteúdo](#conteudo) que lhe agrada
 
 ### **<a name="reprodução_continuada">Reprodução Continuada</a>**
 |  |  |
 -|-
-**Sinônimos**| Retomada de [conteúdo](#streaming)</br>
-**Noção**| Retomar [conteúdo](#streaming) de onde parou
+**Sinônimos**| Retomada de [conteúdo](#conteudo)</br>
+**Noção**| Retomar [conteúdo](#conteudo) de onde parou
 **Impacto**| O [usuário](#usuario) não tem que se preocupar em decorar o [episódio](#episodio) da [série](#série) em que parou ou até mesmo o exato momento do [filmes](#filme) onde foi interrompido
 
 ### **<a name="renovacao_automatica">Renovação automática</a>**
@@ -366,38 +367,38 @@
 ### **<a name="Audiodescricao">Audiodescrição</a>**
 |  |  |
 -|-
-**Sinônimos**| Descrição por audio</br>
+**Sinônimos**| Descrição por áudio</br>
 **Noção**| Audiodescrição é uma faixa narrativa adicional para deficientes visuais consumidores de meios de comunicação visual.
-**Impacto**| Gerar o consumo dos meios de [Filmes](#filme), [Séries](#serie), sendo eles [Produções Originais](producoes_originais) ou não, por pessoas que possuem deficiencia visual parcial ou completa.
+**Impacto**| Gerar o consumo dos meios de [Filmes](#filme), [Séries](#serie), sendo eles [Produções Originais](producoes_originais) ou não, por pessoas que possuem deficiência visual parcial ou completa.
 
-### **<a name="player">Player de Video</a>**
+### **<a name="player">Player de Vídeo</a>**
 |  |  |
 -|-
-**Sinônimos**| Reprodutor de Video</br>
-**Noção**| Reproduz o conteudo existente de [Filmes](#filme) e [Séries](#serie) nas Plataformas [web](#web) e [mobile](#mobile).
-**Impacto**| Possibilita ao [usuário](#usuario) assistir aos [conteudos](#conteudo) existentes no [catalogo](#catalogo) Netflix.
+**Sinônimos**| Reprodutor de Vídeo</br>
+**Noção**| Reproduz o [conteúdo](#conteudo) existente de [Filmes](#filme) e [Séries](#serie) nas Plataformas [web](#web) e [mobile](#mobile).
+**Impacto**| Possibilita ao [usuário](#usuario) assistir aos [conteúdos](#conteudo) existentes no [catalogo](#catalogo) [Netflix](#netflix).
 
 ### **<a name="cobranca">Cobrança</a>**
 |  |  |
 -|-
 **Sinônimos**| Pagamento, Cobranças</br>
-**Noção**| Quantia de dinheiro coletada pelo netflix mensalmente, valor varia de acordo com o [pacote](#pacote) de [assinatura](#assinatura).
-**Impacto**| Garante acesso aos serviços do Netflix.
+**Noção**| Quantia de dinheiro coletada pelo [Netflix](#netflix) mensalmente, valor varia de acordo com o [pacote](#pacote) de [assinatura](#assinatura).
+**Impacto**| Garante acesso aos serviços do [Netflix](#netflix).
 
 ### **<a name="cartaoprepago">Cartão pré-pago</a>**
 |  |  |
 -|-
 **Sinônimos**| Dinheiro, Crédito</br>
-**Noção**| É possível comprar um cartão pré-pago Netflix em diversas lojas e usá-los para fazer a [cobrança](#cobranca) de uma [conta](#conta) Netflix nova ou já existente.
+**Noção**| É possível comprar um cartão pré-pago [Netflix](#netflix) em diversas lojas e usá-los para fazer a [cobrança](#cobranca) de uma [conta](#conta) [Netflix](#netflix) nova ou já existente.
 **Impacto**| O valor da mensalidade será deduzido do saldo do cartão pré-pago, conforme o [plano](#pacote) escolhido.
 
-### **<a name="populares">Populares na Netflix</a>**
+### **<a name="populares">Populares na [Netflix](#netflix)</a>**
 
 |  |  |
 -|-
 **Sinônimos**|admirados, adorados, amados, queridos, estimados.
-**Noção**|[*streamings*](#streaming) mais assistindos em geral;<br/>[Filmes](#filme), [séries](#serie) e [documentários](#documentario) que estão fazendo mais sucesso entre os assinantes<br/>[Filmes](#filme), [séries](#serie) e [documentários](#documentario) mais bem votados<br>Uma Categoria no [catálogo](#catalogo)
-**Impacto**|O [usuário](#usuario) pode ver [Filmes](#filme), [séries](#serie) e [documentários](#documentario) que o publico em geral se agrada<br/>Mais uma Categoria útil no  [catalogo](#catalogo) para achar bons filmes <br>O [usuário](#usuario) visualiza os [*streamings*](#streaming) [populares](#populares) na pagina inicial<br>Pode diminuir tempo de navegação do [Usuário](#usuario)
+**Noção**|[*streamings*](#streaming) mais assistidos em geral;<br/>[Filmes](#filme), [séries](#serie) e [documentários](#documentario) que estão fazendo mais sucesso entre os [assinantes](#assinante)<br/>[Filmes](#filme), [séries](#serie) e [documentários](#documentario) mais bem votados<br>Uma categoria no [catálogo](#catalogo)
+**Impacto**|O [usuário](#usuario) pode ver [Filmes](#filme), [séries](#serie) e [documentários](#documentario) que o publico em geral se agrada<br/>Mais uma categoria útil no  [catalogo](#catalogo) para achar bons [filmes](#filme) <br>O [usuário](#usuario) visualiza os [*streamings*](#streaming) [populares](#populares) na pagina inicial<br>Pode diminuir tempo de navegação do [usuário](#usuario)
 
 
 ### **<a name="alta">Em alta</a>**
@@ -405,24 +406,24 @@
 |  |  |
 -|-
 **Sinônimos**|destacado, muitas visualizações
-**Noção**|tem como base nos [Filmes](#filme), [séries](#serie) e [documentários](#documentario)  que estão repercutindo recentemente;<br/>Normalmente possui os [Lançamentos](#lancamentos) mais visualizados <br>Uma Categoria no [catálogo](#catalogo)
-**Impacto**|O [usuário](#usuario) pode ver [Filmes](#filme), [séries](#serie) e [documentários](#documentario) que publico em geral tem visto ultimamente<br/>[usuário](#usuario) encontra facilmente as recomendações de amigos e familiares<br>Mais uma Categoria útil no  [catalogo](#catalogo) para achar bons filmes;<br/>O [usuário](#usuario) visualiza os [*streamings*](#streaming) [Em Alta](#alta) na pagina inicial; <br>Pode diminuir tempo de navegação do [Usuário](#usuario)
+**Noção**|tem como base nos [filmes](#filme), [séries](#serie) e [documentários](#documentario) que estão repercutindo recentemente;<br/>Normalmente possui os [Lançamentos](#lancamentos) mais visualizados <br>Uma categoria no [catálogo](#catalogo)
+**Impacto**|O [usuário](#usuario) pode ver [filmes](#filme), [séries](#serie) e [documentários](#documentario) que publico em geral tem visto ultimamente<br/>[usuário](#usuario) encontra facilmente as recomendações de amigos e familiares<br>Mais uma categoria útil no  [catalogo](#catalogo) para achar bons [filmes](#filme);<br/>O [usuário](#usuario) visualiza os [*streamings*](#streaming) [Em Alta](#alta) na pagina inicial; <br>Pode diminuir tempo de navegação do [Usuário](#usuario)
 
 ### **<a name="telacheia">Tela Cheia</a>**
 
 |  |  |
 -|-
 **Sinônimos**|*fullscreen*
-**Noção**|A opção Tela cheia ativa e desativa a exibição da janela do [*streaming*](#streaming) em toda a extensão da tela<br/>Pode ser ativada ou desativada pelo atalho na barra de opções ou com 2 clicks na tela.
-**Impacto**| Quando o [Usuário](#usuario) ativa o modo tela cheia, a barra de menu fica escondida enquando o ponteiro do *mouse* estiver parado.<br>O [Usuário](#usuario) Consegue visualizar [Filmes](#filme), [séries](#serie) e [documentários](#documentario) sem distrações na tela
+**Noção**|A opção tela cheia ativa e desativa a exibição da janela do [*streaming*](#streaming) em toda a extensão da tela<br/>Pode ser ativada ou desativada pelo atalho na barra de opções ou com 2 clicks na tela.
+**Impacto**| Quando o [usuário](#usuario) ativa o modo tela cheia, a barra de menu fica escondida enquanto o ponteiro do *mouse* estiver parado.<br>O [Usuário](#usuario) Consegue visualizar [filmes](#filme), [séries](#serie) e [documentários](#documentario) sem distrações na tela
 
 ### **<a name="lancamentos">Lançamentos</a>**
 
 |  |  |
 -|-
 **Sinônimos**|estreias, novos, [Novidades](#novidade)
-**Noção**| [Filmes](#filme), [séries](#serie) e [documentários](#documentario) recentemente adicionados ao Netflix<br>Uma Categoria no [catálogo](#catalogo).
-**Impacto**|O [Usuário](#usuario) pode visalizar novos [*streaming*](#streaming) na página inicial<br/>Pode diminuir tempo de navegação do [Usuário](#usuario)
+**Noção**| [Filmes](#filme), [séries](#serie) e [documentários](#documentario) recentemente adicionados ao [Netflix](#netflix)<br>Uma Categoria no [catálogo](#catalogo).
+**Impacto**|O [usuário](#usuario) pode visualizar novos [*streaming*](#streaming) na página inicial<br/>Pode diminuir tempo de navegação do [usuário](#usuario)
 
 ### **<a name="sugestoes">Sugestões</a>**
 
@@ -436,8 +437,8 @@
 |  |  |
 -|-
 **Sinônimos**| Autenticação, login, Entrar</br>
-**Noção**| Ação de se registrar na plataforma netflix para conseguir acessar o contéudo
-**Impacto**| [Usuario](#usuario) terá acesso ao [conteúdo](#conteudo) disponibilizado na plataforma
+**Noção**| Ação de se registrar na plataforma [Netflix](#netflix) para conseguir acessar o [conteúdo](#conteudo)
+**Impacto**| [Usuário](#usuario) terá acesso ao [conteúdo](#conteudo) disponibilizado na plataforma.
 
 ### **<a name="trailer">Trailer</a>**
 |  |  |
@@ -450,15 +451,15 @@
 |  |  |
 -|-
 **Sinônimos**| [filmes](#filme), [trailer](#trailer),[séries](#série), plataforma de [streaming](#streaming)  </br>
-**Noção**| [Netflix](#netflix) é uma provedora global de [filmes](#filme) e [séries](#série) de televisão via [streaming](#streaming) ou [download](#download), atualmente com mais de 100 milhões de [assinantes](#assinante). Fundada em 1997 nos Estados Unidos, a empresa surgiu como um serviço de entrega de DVD pelo correio, atualmente disponivel para [web](#web) e [mobile](#mobile).
-**Impacto**| grande quantidade de [filmes](#filme) e [séries](#série) populares e até [conteudo original produzido pela própria netflix](#producao_original), disponiveis via [streaming](#streaming) e [download](#download) para [usuarios](#usuario) que possuem [conta](#conta) e sao [assinantes](#assinante) do serviço
+**Noção**| [Netflix](#netflix) é uma provedora global de [filmes](#filme) e [séries](#série) de televisão via [streaming](#streaming) ou [download](#download), atualmente com mais de 100 milhões de [assinantes](#assinante). Fundada em 1997 nos Estados Unidos, a empresa surgiu como um serviço de entrega de DVD pelo correio, atualmente disponível para [web](#web) e [mobile](#mobile).
+**Impacto**| grande quantidade de [filmes](#filme) e [séries](#série) populares e até [conteúdo original produzido pela própria Netflix](#producao_original), disponíveis via [streaming](#streaming) e [download](#download) para [usuários](#usuario) que possuem [conta](#conta) e são [assinantes](#assinante) do serviço
 
 ### **<a name="documentario">Documentário</a>**
 |  |  |
 -|-
 **Sinônimos**| Documentários </br>
 **Noção**| Documentário é o nome que se dá a uma produção artística, via de regra um [filme](#filme) ou [série](#série), não-ficcional e que se caracteriza principalmente pelo compromisso da exploração da realidade.<br>Um dos [streaming](#streaming) Netflix
-**Impacto**| Maior diversidade de conteúdo para o [Usuario](#usuario)
+**Impacto**| Maior diversidade de [conteúdo](#conteudo) para o [usuário](#usuario)
 
 ### **<a name="episodio">Episódio</a>**
 |  |  |
@@ -485,8 +486,8 @@
 |  |  |
 -|-
 **Sinônimos**| Procurar, Encontrar, Buscar </br>
-**Noção**| É uma funcionalidade que permite facilitar o acesso à um [filme](#filme), [série](#serie) ou [documentário](#documentario). O [usuário](#usuário) pode digitar palavras-chave relacionadas à [obra](#filme) desejada e encontrar a mesma ou similares.
-**Impacto**| O [usuário](#usuario) encontra a obra desejada e/ou similires.<br/>O [usuário](#usuario) encontra [filmes](#filme) ou [séries](#serie) baseados no [gênero](#generos) buscado.
+**Noção**| É uma funcionalidade que permite facilitar o acesso à um [filme](#filme), [série](#serie) ou [documentário](#documentario). O [usuário](#usuário) pode digitar palavras-chave relacionadas à obra desejada e encontrar a mesma ou similares.
+**Impacto**| O [usuário](#usuario) encontra a obra desejada e/ou similares.<br/>O [usuário](#usuario) encontra [filmes](#filme) ou [séries](#serie) baseados no [gênero](#generos) buscado.
 
 ### **<a name="produtores">Produtores</a>**
 |  |  |
@@ -507,21 +508,21 @@
 -|-
 **Sinônimos**| [streaming](#streaming), [filmes](#filme) , [seriés](#serie). </br>
 **Noção**| Serviço de [streaming](#streaming) similar ao [netflix](#netflix) com suporte para dispositivos [web](#web) ou [mobile](#mobile).
-**Impacto**|Streaming de qualidade que oferece [filmes](#filme) e [series](serie) por [streaming](#streaming) e por [download](#download).
+**Impacto**|[Streaming](#streaming) de qualidade que oferece [filmes](#filme) e [series](serie) por [streaming](#streaming) e por [download](#download).
 
 ### **<a name="hbo">HBO GO</a>**
 |  |  |
 -|-
 **Sinônimos**| [streaming](#streaming), [filmes](#filme) , [seriés](#serie). </br>
 **Noção**| Serviço de [streaming](#streaming) com suporte para dispositivo [web](#web).
-**Impacto**|Streaming de qualidade que oferece [filmes](#filme) e [series](serie) e [documentarios](#documentario) por [streaming](#streaming).
+**Impacto**|Streaming de qualidade que oferece [filmes](#filme) e [series](serie) e [documentários](#documentario) por [streaming](#streaming).
 
 ### **<a name="pirataria">Pirataria</a>**
 |  |  |
 -|-
-**Sinônimos**|[filmes](#filme) , [seriés](#serie), [documentarios](#documentario). </br>
-**Noção**| venda ou liberação de [contéudo](#conteudo) sem os devidos créditos, ganhando sem os direitos autorais.
-**Impacto**|principal concorrente de serviços [streaming](#streaming), onde as pessoas liberam [conteudo](#conteudo) sem os devidos creditos, ou na [web](#web) ou por meio de vendas, levando a uma baixa de [clientes](#cliente) dos serviços de [streaming](#streaming).
+**Sinônimos**|[Filmes](#filme) , [seriés](#serie), [documentarios](#documentario). </br>
+**Noção**| Venda ou liberação de [contéudo](#conteudo) sem os devidos créditos, ganhando sem os direitos autorais.
+**Impacto**| Principal concorrente de serviços [streaming](#streaming), onde as pessoas liberam [conteudo](#conteudo) sem os devidos créditos, ou na [web](#web) ou por meio de vendas, levando a uma baixa de [clientes](#cliente) dos serviços de [streaming](#streaming).
 
 ### **<a name="compartilhar">Compartilhar</a>**
 |  |  |
