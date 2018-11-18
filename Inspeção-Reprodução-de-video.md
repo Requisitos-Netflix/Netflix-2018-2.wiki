@@ -32,7 +32,7 @@
 ![UC007](https://i.imgur.com/jhCvutX.png)
 
 ### Medição da Inspeção - UC007
-<!-- ![UC007](https://i.imgur.com/Qg3BtW1.png) -->
+![UC007](https://i.imgur.com/M2XVgZu.png) 
 ---
 <br/>
 
@@ -54,7 +54,7 @@
 ![UC012](https://imgur.com/M9YeDZL.png)
 
 ### Medição da Inspeção - UC012
-<!-- ![UC012](https://i.imgur.com/Qg3BtW1.png) -->
+![UC012](https://i.imgur.com/Uhf7UHx.png)
 ---
 <br/>
 
@@ -75,9 +75,8 @@
 ![UC011](https://imgur.com/7VaTfdm.png)
 ![UC011](https://imgur.com/2lx5TZu.png)
 
-### Medição da Inspeção - UC01
-<!-- ![UC011](https://i.imgur.com/Qg3BtW1.png)
- -->
+### Medição da Inspeção - UC011
+![UC011](https://i.imgur.com/qMveTnh.png)
  ---
 <br/>
 
@@ -99,8 +98,8 @@
 ![UC030](https://imgur.com/V33SO2h.png)
 
 ### Medição da Inspeção - UC030
-<!-- ![UC030](https://i.imgur.com/Qg3BtW1.png)
- -->---
+![UC030](https://i.imgur.com/mPxCrAi.png)
+---
 <br/>
 
 **Título**| <a name='UC017'>UC017 - Alterar qualidade do [player](./Léxicos#player) na [plataforma web](./Léxicos#web)</a>| 
@@ -121,8 +120,8 @@
 ![UC017](https://imgur.com/1Bu7qci.png)
 
 ### Medição da Inspeção - UC017
-<!-- ![UC017](https://i.imgur.com/Qg3BtW1.png)
- -->---
+![UC017](https://i.imgur.com/MZV5nyM.png)
+ ---
 <br/>
 
 **Título**| <a name='UC018'>UC018 - Alterar qualidade do [player](./Léxicos#player) na [plataforma mobile](./Léxicos#mobile)</a>| 
@@ -143,8 +142,8 @@
 ![UC018](https://imgur.com/0K75BB4.png)
 
 ### Medição da Inspeção - UC018
-<!-- ![UC018](https://i.imgur.com/Qg3BtW1.png)
- -->---
+![UC018](https://i.imgur.com/JPUprWo.png)
+---
 <br/>
 
 **Título**| <a name='UC029'>UC029 - Utilizar a função de [Audiodescrição](./Léxicos#Audiodescricao)</a>| 
@@ -165,8 +164,8 @@
 ![UC029](https://imgur.com/iD2a2ET.png)
 
 ### Medição da Inspeção - UC029
-<!-- ![UC029](https://i.imgur.com/Qg3BtW1.png)
- -->---
+![UC029](https://i.imgur.com/zTPWHxA.png)
+---
 <br/>
 
 **Título**| <a name='UC027'>UC027 - Assistir video no Chrome Cast</a> |  
@@ -187,6 +186,6 @@
 ![UC027](https://imgur.com/Gse4KZZ.png)
 
 ### Medição da Inspeção - UC027
-<!-- ![UC027](https://i.imgur.com/Qg3BtW1.png)
- -->---
+![UC027](https://i.imgur.com/BXg1vO0.png)
+---
 <br/>
