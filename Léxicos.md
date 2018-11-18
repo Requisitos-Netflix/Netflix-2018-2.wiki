@@ -117,7 +117,7 @@
 |  |  |
 -|-
 **Sinônimos**|Usuários
-**Noção**|Pessoa que utiliza o Netflix;<br/>  Quem acessa uma [conta](#conta) no [Netflix](#netflix) para assistir [Filmes](#filme), [séries](#serie) e [documentários](#documentario) via [*streaming*](#streaming), ou realiza [*download*](#download);<br/>  Pessoa que pode fazer o gerenciamento dos [perfis](#perfil).
+**Noção**|Pessoa que utiliza o [Netflix](#netflix);<br/>  Quem acessa uma [conta](#conta) no [Netflix](#netflix) para assistir [Filmes](#filme), [séries](#serie) e [documentários](#documentario) via [*streaming*](#streaming), ou realiza [*download*](#download);<br/>  Pessoa que pode fazer o gerenciamento dos [perfis](#perfil).
 **Impacto**|O usuário pode acessar uma [conta](#conta);<br/> O usuário pode assistir um vídeo via [*streaming*](#streaming);<br/> O usuário pode fazer o [*download*](#download) de um vídeo;<br/> O usuário pode [Gerenciar Perfis](#gerenciar_perfis) da [conta](#conta).
 
 ### **<a name="conta">Conta</a>**
