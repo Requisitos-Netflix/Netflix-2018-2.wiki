@@ -4,6 +4,7 @@ Histórico de Revisões
 |:--------:|:--------:|:----------------------:|:---------------------------:|
 |02/09/2018|   0.1    | Iniciando o documento       |   Guilherme Aguiar  |
 |18/11/2018|   0.2    |  Revisando versionamento | Ezequiel de oliveira |
+|18/11/2018|   0.3    | Adicionando argumentação sobre ferramenta de comunicação | Vitor Leal |
 
 
 ## Argumentação 
@@ -19,6 +20,10 @@ Histórico de Revisões
     * [v1.0](#D02V1)
 * [D03](#D03)
     * [v1.0](#D03V1)
+* [D04](#D04)
+    * [v1.0](#D04V1)
+
+
 
 
 
@@ -36,11 +41,14 @@ Histórico de Revisões
 [<img src="https://i.imgur.com/uv8Ijhz.png" width="524" height="280">](https://i.imgur.com/uv8Ijhz.png)
 
 
-
-
 ## <a name="D03"> D03 - Argumentação sobre remover reviews do site </a>
 
 ### <a name="D03V1"> v1.0
 [<img src="https://i.imgur.com/s8aex9O.jpg" width="524" height="280">](https://i.imgur.com/s8aex9O.jpg)
 
+
+## <a name="D04"> D04 - Argumentação sobre ferramenta de comunicação </a>
+
+### <a name="D04V1"> v1.0
+[<img src="https://i.imgur.com/2A6fuYo.png" width="524" height="280">](https://i.imgur.com/2A6fuYo.png)
 
