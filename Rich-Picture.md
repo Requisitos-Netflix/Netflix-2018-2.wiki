@@ -17,39 +17,61 @@
 
 ## Sumário
 * [RP01](#RP01)
+    * [v1.0](#RP01V1)
 * [RP02](#RP02)
+    * [v1.0](#RP02V1)
 * [RP03](#RP03)
+    * [v1.0](#RP03V1)
+    * [v2.0](#RP03V2)
 * [RP04](#RP04)
+    * [v1.0](#RP04V1)
 * [RP05](#RP05)
+    * [v1.0](#RP05V1)
 * [RP06](#RP06)
+    * [v1.0](#RP06V1)
 * [RP07](#RP07)
+    * [v1.0](#RP07V1)
 
 
 ## <a name="RP01"> RP01 - RichPicture Geral </a>
 
+
 <p align="justify">
 Mostra todo fluxo geral que incorpora o Netflix
 </p>
+
+### <a name="RP01V1"> v1.0
 
 [<img src="https://raw.githubusercontent.com/Requisitos-Netflix/Netflix-2018-2/master/imagens/richpicture-v0.1.jpg">](https://raw.githubusercontent.com/Requisitos-Netflix/Netflix-2018-2/master/imagens/richpicture-v0.1.jpg)
 
 ## <a name = "RP02"> RP02 - Problemas do não assinante da Netflix </a>
 <p align="justify"> Mostra os problemas que os não usuários da Netflix enfrentam</p>
 
+### <a name="RP02V1"> v1.0
+
 [![image](https://i.imgur.com/bqH8eLT.jpg)](https://i.imgur.com/bqH8eLT.jpg)
 
 ## <a name = "RP03"> RP03 - Contéudo original </a>
 <p align="justify">Fluxo de criação de contéudo original netflix</p>
 
+### <a name="RP03V1"> v1.0
+[<img src="https://raw.githubusercontent.com/Requisitos-Netflix/Netflix-2018-2/master/imagens/produtores(conteudo_original)/RichPicture.PNG">](https://raw.githubusercontent.com/Requisitos-Netflix/Netflix-2018-2/master/imagens/produtores(conteudo_original)/RichPicture.PNG)
+
+### <a name="RP03V2"> v2.0
 [![image](https://imgur.com/YgdS1bW.jpg)](https://imgur.com/YgdS1bW.jpg)
 
 ## <a name = "RP04"> RP04 - Netflix X Industria Cinematográfica </a>
+
 <p align="justify">Mostra a interação da netflix com a concorrencia</p>
+
+### <a name="RP04V1"> v1.0
 
 [![image](https://i.imgur.com/Jzmtnki.png)](https://i.imgur.com/Jzmtnki.png)
 
 ## <a name = "RP05"> RP05 - Interação com a Netflix </a>
 <p align="justify"> Mostra como os usuarios interagem com a Netflix</p>
+
+### <a name="RP05V1"> v1.0
 
 [![image](https://github.com/Requisitos-Netflix/Netflix-2018-2/blob/master/imagens/rich_picture_Guilherme_Antonio_160122996.jpg?raw=true)](https://github.com/Requisitos-Netflix/Netflix-2018-2/blob/master/imagens/rich_picture_Guilherme_Antonio_160122996.jpg?raw=true)
 
@@ -57,10 +79,14 @@ Mostra todo fluxo geral que incorpora o Netflix
 ## <a name = "RP06"> RP06 - Assinatura Netflix </a>
 <p align="justify">Mostra a interação dos usuários para assinar Netflix</p>
 
+### <a name="RP06V1"> v1.0
+
 ![image](https://i.imgur.com/AmeVje8.png)
 
 
 ## <a name = "RP07"> RP07 - Controle Parental </a>
 <p align="justify">Mostra a interação dos usuários para realizar controle parental</p>
+
+### <a name="RP07V1"> v1.0
 
 ![image](https://i.imgur.com/20iJeoo.png)
