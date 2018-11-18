@@ -2,6 +2,8 @@ Data|Versão|Descrição|Autor
 -|-|-|-
 12/11/2018|0.1|Criação da tabela Backward From | Felipe Campos |
 12/11/2018|0.2|Adição das tabelas | Felipe Campos |
+18/11/2018|0.3|Adição das tabelas por categorias | Felipe Campos |
+18/11/2018|0.3|Formatando | Felipe Campos |
 
 # Sumário
 ----------------
