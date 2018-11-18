@@ -7,8 +7,8 @@ Data|Versão|Descrição|Autor
 ----------------
 1. [Introdução](#1)
 2. [Brackward From Geral](#2)
-    * 2.1 [Legenda](#2_1)
-    * 2.2 [Requisitos](#2_2)
+    * 2.1 [Legenda](#2.1)
+    * 2.2 [Requisitos](#2.2)
 3. [Brackward From: Categorias](#3)
 
 
