@@ -105,8 +105,8 @@ Data|Versão|Descrição|Autor
 ## 1. <a name="3"> Categorias </a>
  <p align = "justify">Para uma melhor visialização dos requisitos, a tabela geral foi dividida em tabelas específicas. </p>
 
- 1. [Requisitos Funcionais: Gerenciar Conta e Perfil](#)
- 2. [Requisitos Funcionais: Pagamento](#)
- 3. [Requisitos Funcionais: Reprodução de Vídeo](#)
- 4. [Requisitos Funcionais: Catálogo](#)
- 5. [Requisitos Não Funcionais](#)
+ 1. [Requisitos Funcionais: Gerenciar Conta e Perfil](https://github.com/Requisitos-Netflix/Netflix-2018-2/wiki/Requisitos-Funcionais:-Gerenciar-Conta-e-Perfil)
+ 2. [Requisitos Funcionais: Pagamento](https://github.com/Requisitos-Netflix/Netflix-2018-2/wiki/Requisitos-Funcionais:-Pagamento)
+ 3. [Requisitos Funcionais: Reprodução de Vídeo](https://github.com/Requisitos-Netflix/Netflix-2018-2/wiki/Requisitos-Funcionais:-Reprodu%C3%A7%C3%A3o-de-Video)
+ 4. [Requisitos Funcionais: Catálogo](https://github.com/Requisitos-Netflix/Netflix-2018-2/wiki/Requisitos-Funcionais:-Cat%C3%A1logo)
+ 5. [Requisitos Não Funcionais](https://github.com/Requisitos-Netflix/Netflix-2018-2/wiki/Requisitos-N%C3%A3o-Funcionais)
