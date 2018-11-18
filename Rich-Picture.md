@@ -32,6 +32,8 @@
     * [v1.0](#RP06V1)
 * [RP07](#RP07)
     * [v1.0](#RP07V1)
+* [RP08](#RP08)
+    * [v1.0](#RP08V1)
 
 
 ## <a name="RP01"> RP01 - RichPicture Geral </a>
@@ -91,3 +93,10 @@ Mostra todo fluxo geral que incorpora o Netflix
 ### <a name="RP07V1"> v1.0
 
 ![image](https://i.imgur.com/20iJeoo.png)
+
+## <a name = "RP08"> RP08 - Planos de assinatura </a>
+<p align="justify">Mostra os planos de assinatura disponiveis no netflix</p>
+
+### <a name="RP08V1"> v1.0
+
+![image](https://i.imgur.com/ZsxeHYa.png)
