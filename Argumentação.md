@@ -17,6 +17,8 @@ Histórico de Revisões
     * [v1.0](#D01V1)
 * [D02](#D02)
     * [v1.0](#D02V1)
+* [D03](#D03)
+    * [v1.0](#D03V1)
 
 
 
@@ -32,5 +34,13 @@ Histórico de Revisões
 
 ### <a name="D02V1"> v1.0
 [<img src="https://i.imgur.com/uv8Ijhz.png" width="524" height="280">](https://i.imgur.com/uv8Ijhz.png)
+
+
+
+
+## <a name="D03"> D03 - Argumentação sobre remover reviews do site </a>
+
+### <a name="D03V1"> v1.0
+[<img src="https://i.imgur.com/s8aex9O.jpg" width="524" height="280">](https://i.imgur.com/s8aex9O.jpg)
 
 
