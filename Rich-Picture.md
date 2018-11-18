@@ -9,6 +9,7 @@
 |14/09/2018|   0.5    |  Adicionando Rich Picture de Interação | Guilherme Antonio |
 |14/09/2018|   0.6    |  Adicionando Rich Picture de Assinatura | Vitor Leal |
 |14/09/2018|   0.7    |  Adicionando Rich Picture de Controle Parental | Guilherme Siqueira |
+|18/11/2018|   0.8    |  Revisando versionamento | Ezequiel de oliveira |
 
 
 ## RichPicture
