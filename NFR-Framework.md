@@ -113,7 +113,7 @@
 [<img src="https://github.com/Requisitos-Netflix/Netflix-2018-2/blob/master/imagens/performanceapp.png?raw=true">](https://github.com/Requisitos-Netflix/Netflix-2018-2/blob/master/imagens/performanceapp.png?raw=true)
 
 ### <a name="3.8.2"> v2.0
-[<img src="https://github.com/Requisitos-Netflix/Netflix-2018-2/blob/master/nfrimg/NFRunmarked.jpg">](https://github.com/Requisitos-Netflix/Netflix-2018-2/blob/master/nfrimg/NFRunmarked.jpg)
+[<img src="https://github.com/Requisitos-Netflix/Netflix-2018-2/blob/master/nfrimg/NFRunmarked.jpg">](https://github.com/Requisitos-Netflix/Netflix-2018-2/blob/master/nfrimg/NFR.jpg)
 
 
 ### <a name="3.8.3"> v3.0
