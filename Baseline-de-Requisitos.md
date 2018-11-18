@@ -1,6 +1,6 @@
 ## Requisitos Funcionais
 
-|ID|Requisito|Funcionalidade|
+|ID|Requisito|
 | --|--                        |
 |R01|Cadastrar novos usuários  |
 |R02|Efetuar login   |
@@ -47,7 +47,7 @@
 
 ---
 ## Requisitos Não Funcionais
-|
+
 |ID|Requisito|
 |   --  |                                                                                                                       --|                                                                                          
 | RNF01 | O sistema deve proteger os dados sensíveis                                                                              |
