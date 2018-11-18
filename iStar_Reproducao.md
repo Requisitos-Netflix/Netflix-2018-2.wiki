@@ -2,7 +2,11 @@
 [![https://i.imgur.com/65Z609t.png](https://i.imgur.com/65Z609t.png)](https://i.imgur.com/65Z609t.png)
 
 ## SR Usuário
+###Versão 1.0
 [![https://i.imgur.com/sIALwld.png](https://i.imgur.com/sIALwld.png)](https://i.imgur.com/sIALwld.png)
+
+###Versão 2.0
+[![https://i.imgur.com/Q2BWp0w.png](https://i.imgur.com/Q2BWp0w.png)](https://i.imgur.com/Q2BWp0w.png)
 
 
 ## SR Player de vídeo
