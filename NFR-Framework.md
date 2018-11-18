@@ -92,7 +92,10 @@
 [![img](https://i.imgur.com/LHTk29G.png)](https://i.imgur.com/LHTk29G.png)
 
 ### 3.5 <a name="3_5"><i>Qualidade do Conteúdo</i></a>
+### <a name=""> v1.0
 [<img src="https://i.imgur.com/wMDZTor.png">](https://i.imgur.com/wMDZTor.png)
+### <a name=""> v2.0
+[<img src="https://i.imgur.com/xTKdtGe.png">](https://i.imgur.com/xTKdtGe.png)
 
 ### 3.6 <a name="3_6"><i>Uso contínuo da plataforma</i></a>
 [<img src="https://i.imgur.com/XpeDYLq.png">](https://i.imgur.com/XpeDYLq.png)
