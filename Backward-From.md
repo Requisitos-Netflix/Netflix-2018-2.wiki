@@ -1,28 +1,41 @@
+Data|Versão|Descrição|Autor
+-|-|-|-
+12/11/2018|0.1|Criação da tabela Backward From | Felipe Campos |
+12/11/2018|0.2|Adição das tabelas | Felipe Campos |
 
-# Backward From
+# Sumário
+----------------
+1. [Introdução](#1)
+2. [Brackward From Geral](#2)
+    * 2.1 [Legenda](#2_1)
+    * 2.2 [Requisitos](#2_2)
+3. [Brackward From: Categorias](#3)
 
 
-### Legenda
+## 1. <a name="1"> Introdução </a>
+ <p align = "justify">Este documento possui como finalidade apresentar a tabela <i>Backward From</i> relacionada ao módulo de Pós Rastreabilidade. </p>
+ <p align = "justify">Para uma melhor visibilidade, esta tabela está dívidade em tópicos específicos na sessão:</p> 
+ 
+ [Brackward From: Categorias](#3)
+ 
 
-| Prefixo | Significado  |
-|---------|--------------|
-| RP      | Richpicture  |
-| Q       | Questionário |
-| BS      | Brainstorm   |
-| ENT     | Entrevista   |
-| L       | Lexico       |
-| C       | Cenário   |
-| UC      | Caso de Uso   |
+## 2. <a name="2"> Brackward From Geral </a>
+### 2.1 <a name="2.1"> Legenda </a>
+
+| Prefixo | Significado      |
+|---------|--------------    |
+| RP      | Richpicture      |
+| Q       | Questionário     |
+| BS      | Brainstorm       |
+| ENT     | Entrevista       |
+| L       | Lexico           |
+| C       | Cenário          |
+| UC      | Caso de Uso      |
 | US      | Product Backlog  |
-| NFR     | NFR   |
+| NFR     | NFR              |
 
 
-
-
-
-
-
-### Requisitos
+### 2.2 <a name="2.2"> Requisitos </a>
 
 |  ID |                                                        Requisito                                                        |                                                                                        Richpicture                                                                                        |                                         Questionário                                         |                                                   Brainstorm, Observação e Introspecção                                                   |                                                                                                                                                                                       Entrevista                                                                                                                                                                                      |                                                                                                                                              Léxico                                                                                                                                              |                                                                                                                                                                                                    Cenário                                                                                                                                                                                                    |                                                                                                         Caso de Uso                                                                                                        |                                            Product Backlog                                           |                                                          NFR                                                          |                                                                                                      iStar                                                                                                     |
 |:---:|:-----------------------------------------------------------------------------------------------------------------------:|:-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------:|:--------------------------------------------------------------------------------------------:|:-----------------------------------------------------------------------------------------------------------------------------------------:|:-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------:|:------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------:|:-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------:|:--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------:|:----------------------------------------------------------------------------------------------------:|:---------------------------------------------------------------------------------------------------------------------:|:--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------:|
@@ -87,3 +100,13 @@
 | R59 |                                     Catálogo ser diversificado dependendo da região                                     |                                                                                             -                                                                                             |                                               -                                              |                                                                     -                                                                     |                                                                                                                                                                                           -                                                                                                                                                                                           |                                                                                                                                                [L08](https://github.com/Requisitos-Netflix/Netflix-2018-2/wiki/L%C3%A9xicos#catalogo)                                                                                                                                               |                                                                                                                                                                                                       -                                                                                                                                                                                                       |                                                                                                              -                                                                                                             |                                                   -                                                  |      <a href=https://github.com/Requisitos-Netflix/Netflix-2018-2/wiki/NFR-Framework#3_7>NFR - Escalabilidade<a/>     |                                                                                                        -                                                                                                       |
 | R60 |                                  Armazenar com segurança os dados cadastrais do usuário                                 |                                                                                             -                                                                                             |                                               -                                              | <a href=https://github.com/Requisitos-Netflix/Netflix-2018-2/wiki/Brainstorm,-Observa%C3%A7%C3%A3o-e-Introspec%C3%A7%C3%A3o#2_1_2>BS2<a/> |                                                                                                                                                                                           -                                                                                                                                                                                           |                                                                                                                                                [L01](https://github.com/Requisitos-Netflix/Netflix-2018-2/wiki/L%C3%A9xicos#usuario)                                                                                                                                               |                                                                                                                                                                                                      [C001](https://github.com/Requisitos-Netflix/Netflix-2018-2/wiki/Cen%C3%A1rios#cadastrar)                                                                                                                                                                                                     |                                                                                                            <a href=https://github.com/Requisitos-Netflix/Netflix-2018-2/wiki/Gerenciar-Conta-e-Perfil#cadastrar>UC01<a/>                                                                                                            |                                                 <a href=https://github.com/Requisitos-Netflix/Netflix-2018-2/wiki/Product-Backlog-Conta#us16---cadastrar-novos-usu%C3%A1rios>US16<a/>                                                 |        <a href=https://github.com/Requisitos-Netflix/Netflix-2018-2/wiki/NFR-Framework#3_2>NFR - Segurança<a/>        |                                                                                           Acrescentar isso no estrela                                                                                          |
 | R61 |                                 Armazenar com segurança os dados de pagamento do usuário                                |                                                                                             -                                                                                             |                                               -                                              | <a href=https://github.com/Requisitos-Netflix/Netflix-2018-2/wiki/Brainstorm,-Observa%C3%A7%C3%A3o-e-Introspec%C3%A7%C3%A3o#2_1_2>BS2<a/> |                                                                                                                                                                                           -                                                                                                                                                                                           | <a href=https://github.com/Requisitos-Netflix/Netflix-2018-2/wiki/L%C3%A9xicos#usuario>L01<a/>/<a href=https://github.com/Requisitos-Netflix/Netflix-2018-2/wiki/L%C3%A9xicos#assinante>L22<a/>/ <a href=https://github.com/Requisitos-Netflix/Netflix-2018-2/wiki/L%C3%A9xicos#cobranca>L36<a/> |                                                                                                                                                                                                      [C001](https://github.com/Requisitos-Netflix/Netflix-2018-2/wiki/Cen%C3%A1rios#cadastrar)                                                                                                                                                                                                     |                                                                                                            <a href=https://github.com/Requisitos-Netflix/Netflix-2018-2/wiki/Gerenciar-Conta-e-Perfil#cadastrar>UC01<a/>                                                                                                            |                                                 <a href=https://github.com/Requisitos-Netflix/Netflix-2018-2/wiki/Product-Backlog-Conta#us16---cadastrar-novos-usu%C3%A1rios>US16<a/>                                                 |        <a href=https://github.com/Requisitos-Netflix/Netflix-2018-2/wiki/NFR-Framework#3_2>NFR - Segurança<a/>        |                                                                                           Acrescentar isso no estrela                                                                                          |
+
+
+## 1. <a name="3"> Introdução </a>
+ <p align = "justify">Para uma melhor visialização dos requisitos, a tabela geral foi dividida em tabelas específicas. </p>
+
+ 1. [Requisitos Funcionais: Gerenciar conta e perfil](#)
+ 2. [Requisitos Funcionais: Pagamento](#)
+ 3. [Requisitos Funcionais: Reprodução de Vídeo](#)
+ 4. [Requisitos Funcionais: Catálogo](#)
+ 5. [Requisitos Não Funcionais](#)

@@ -39,5 +39,5 @@ Modelagem
 ### [Módulo VI - Engenharia de Requisitos - Pós-Rastreabilidade]()
 - [:arrow_right: Foward-From](https://github.com/Requisitos-Netflix/Netflix-2018-2/wiki/Foward_from)
 
-- [:arrow_left: Backward-From](https://github.com/Requisitos-Netflix/Netflix-2018-2/wiki/Backward_from)
+- [:arrow_left: Backward-From](https://github.com/Requisitos-Netflix/Netflix-2018-2/wiki/Backward-From)
 
