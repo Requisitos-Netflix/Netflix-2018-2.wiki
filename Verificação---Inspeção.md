@@ -70,9 +70,8 @@ Para realizar o cálculo da medição, deve-se seguir o seguinte procedimento (p
 * [Gerenciar conta e perfil](https://github.com/Requisitos-Netflix/Netflix-2018-2/wiki/Inspe%C3%A7%C3%A3o-Gerenciar-Conta-e-Perfil)
 * [Pagamento](https://github.com/Requisitos-Netflix/Netflix-2018-2/wiki/Inspe%C3%A7%C3%A3o-Pagamento)
 * [Downloads](https://github.com/Requisitos-Netflix/Netflix-2018-2/wiki/Inspecao-Downloads)
-* [Reprodução de Vídeo](https://github.com/Requisitos-Netflix/Netflix-2018-2/wiki/Inspecao-Reproducao)
+* [Reprodução de Vídeo](https://github.com/Requisitos-Netflix/Netflix-2018-2/wiki/Inspe%C3%A7%C3%A3o-Reprodu%C3%A7%C3%A3o-de-video)
 * [Títulos](./Inspecao-Titulos)
-
 
 
 ## 5. Resultados
