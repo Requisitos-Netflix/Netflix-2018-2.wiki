@@ -29,9 +29,14 @@
     * 3.3 [Qualidade de Streaming](#3_3)
     * 3.4 [Organização do catálogo](#3_4)
     * 3.5 [Qualidade do conteúdo](#3_5)
+        * [v1.0](#3.5.1)
+        * [v2.0](#3.5.2)
     * 3.6 [Uso contínuo da plataforma](#3_6)
     * 3.7 [Escalabilidade](#3_7)
     * 3.8 [Performance App](#3_8)
+        * [v1.0](#3.8.1)
+        * [v2.0](#3.8.2)
+        * [v3.0](#3.8.3)
     * 3.9 [Usabilidade](#3_9)
     * 3.10 [Satisfação do Usuário](#3_10)
 4. [Resultados](#4)
@@ -92,9 +97,9 @@
 [![img](https://i.imgur.com/LHTk29G.png)](https://i.imgur.com/LHTk29G.png)
 
 ### 3.5 <a name="3_5"><i>Qualidade do Conteúdo</i></a>
-### <a name=""> v1.0
+### <a name="3.5.1"> v1.0
 [<img src="https://i.imgur.com/wMDZTor.png">](https://i.imgur.com/wMDZTor.png)
-### <a name=""> v2.0
+### <a name="3.5.2"> v2.0
 [<img src="https://i.imgur.com/xTKdtGe.png">](https://i.imgur.com/xTKdtGe.png)
 
 ### 3.6 <a name="3_6"><i>Uso contínuo da plataforma</i></a>
@@ -103,7 +108,17 @@
 ### 3.7 <a name="3_7"><i> Escalabilidade </i> </a>
 [<img src="https://i.imgur.com/vFHR4En.png">](https://i.imgur.com/vFHR4En.png)
 ### 3.8 <a name="3_8"><i>Performance app</i></a>
+
+### <a name="3.8.1"> v1.0
 [<img src="https://github.com/Requisitos-Netflix/Netflix-2018-2/blob/master/imagens/performanceapp.png?raw=true">](https://github.com/Requisitos-Netflix/Netflix-2018-2/blob/master/imagens/performanceapp.png?raw=true)
+
+### <a name="3.8.2"> v2.0
+[<img src="https://github.com/Requisitos-Netflix/Netflix-2018-2/blob/master/nfrimg/NFRunmarked.jpg">](https://github.com/Requisitos-Netflix/Netflix-2018-2/blob/master/nfrimg/NFRunmarked.jpg)
+
+
+### <a name="3.8.3"> v3.0
+[<img src="https://github.com/Requisitos-Netflix/Netflix-2018-2/blob/master/nfrimg/NFRunmarked.jpg">](https://github.com/Requisitos-Netflix/Netflix-2018-2/blob/master/nfrimg/NFRunmarked.jpg)
+
 
 ### 3.9 <a name="3_9"><i>Usabilidade</i></a>
 [<img src="https://i.imgur.com/GIMz8GH.jpg">](https://i.imgur.com/GIMz8GH.jpg)
