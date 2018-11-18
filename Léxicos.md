@@ -30,6 +30,7 @@
 |02/10/2018|   2.6    | Adicionando léxico: notificação| Guilherme Antonio |
 |03/10/2018|   2.7    | Adicionando léxico de Centro de Ajuda | Gabriela Guedes |
 |18/11/2018|   2.8    | Linkando léxicos faltantes | Guilherme Siqueira |
+|18/11/2018|   2.9    | Corrigindo léxico no índice | Felipe Campos |
 
 # Sumário
 ----------------
@@ -111,6 +112,7 @@
 - L56 - [Compartilhar](#compartilhar)
 - L57 - [Notificação](#notificacao)
 - L58 - [Centro de Ajuda](#centro_ajuda)
+- L59 - [Player de Video](#player)
 
 ### **<a name="usuario">Usuário</a>**
 
@@ -371,12 +373,6 @@
 **Noção**| Audiodescrição é uma faixa narrativa adicional para deficientes visuais consumidores de meios de comunicação visual.
 **Impacto**| Gerar o consumo dos meios de [Filmes](#filme), [Séries](#serie), sendo eles [Produções Originais](producoes_originais) ou não, por pessoas que possuem deficiência visual parcial ou completa.
 
-### **<a name="player">Player de Vídeo</a>**
-|  |  |
--|-
-**Sinônimos**| Reprodutor de Vídeo</br>
-**Noção**| Reproduz o [conteúdo](#conteudo) existente de [Filmes](#filme) e [Séries](#serie) nas Plataformas [web](#web) e [mobile](#mobile).
-**Impacto**| Possibilita ao [usuário](#usuario) assistir aos [conteúdos](#conteudo) existentes no [catalogo](#catalogo) [Netflix](#netflix).
 
 ### **<a name="cobranca">Cobrança</a>**
 |  |  |
@@ -545,3 +541,11 @@
 **Sinônimos**| Central de Ajuda </br>
 **Noção**| Página para auxilio de navegação da [Netflix](#netflix)
 **Impacto**| [Usuário](#usuario) acessa o Centro de Ajuda para solicitar novos [títulos](#titulo) para o [catálogo](#catalogo)<br>[Usuário](#usuario) acessa o Centro de Ajuda para saber mais sobre a [Netflix](#netflix)<br>[Usuário](#usuario) busca no Centro de Ajuda como usar funcionalidades da plataforma de [_streaming_](#streaming)
+
+### **<a name="player">Player de Vídeo</a>**
+|  |  |
+-|-
+**Sinônimos**| Reprodutor de Vídeo</br>
+**Noção**| Reproduz o [conteúdo](#conteudo) existente de [Filmes](#filme) e [Séries](#serie) nas Plataformas [web](#web) e [mobile](#mobile).
+**Impacto**| Possibilita ao [usuário](#usuario) assistir aos [conteúdos](#conteudo) existentes no [catalogo](#catalogo) [Netflix](#netflix).
+
