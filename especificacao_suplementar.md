@@ -7,7 +7,7 @@
  <p align = "justify"> O presente busca identificar requisitos que não são tratados diretamente nas especificações de caso de uso, como requisitos não funcionais, requisitos legais e reguladores, atributos de qualidade, requisitos de compatibilidade e restrições de design entre outros requisitos do Netflix.</p>
 
 
-#1.1. Finalidade
+# 1.1. Finalidade
 
  <p align="justify">A Especificação Suplementar captura os requisitos de sistema que não são capturados imediatamente nos casos de uso do - modelo de casos de uso. Entre os requisitos estão incluídos:
 Requisitos legais e reguladores, incluindo padrões de aplicativo.
