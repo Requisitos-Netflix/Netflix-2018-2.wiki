@@ -23,7 +23,7 @@ Data|Versão|Descrição|Autor(res)
 <p align="justify"> 
 Os valores considerados para a análise foram: aumento da satisfação do cliente, aumento das vendas e aumento de visitantes. Atribuí valores de 0 a 10 na matriz que relaciona os épicos com os valores e as colunas seguintes se referem aos somatórios e o percentual. 
 
-Na coluna de estimativa atribuída foi valores de 1-100 considerando o custo de complexidade de implementação, a interface de usuário necessária e a capacidade da equipe de implementação, baseado na minha experiência e no questionário feito pelo grupo, visando as funcionalidades mais utilizadas pelos usuários e a aceitação deles.  
+Na coluna de estimativa atribuída foi valores de 1-10 considerando o custo de complexidade de implementação, a interface de usuário necessária e a capacidade da equipe de implementação, baseado na minha experiência e no questionário feito pelo grupo, visando as funcionalidades mais utilizadas pelos usuários e a aceitação deles.  
 <p /> 
 
 As fórmulas utilizados nos cálculos foram: 
