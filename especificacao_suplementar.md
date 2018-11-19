@@ -2,6 +2,7 @@
 |:--------:|:--------:|:----------------------:|:---------------------------:|
 |18/11/2018|   0.1    |  Criação do documento |  Ezequiel de oliveira|
 |18/11/2018|   0.2    |  Sumário |  Ezequiel de oliveira|
+|18/11/2018|   0.3    |  Requisito de Usabilidade Sete |  Djorkaeff Pereira|
 
 ## Sumário
 1. [Introdução](#1)
