@@ -117,7 +117,7 @@
 [<img src="https://i.imgur.com/XpeDYLq.png">](https://i.imgur.com/XpeDYLq.png)
 
 ### 3.6 <a name="3_6_v20"><i>Uso contínuo da plataforma v2.0</i></a>
-[<img src="https://i.imgur.com/J3samp8.jpg">](https://i.imgur.com/J3samp8.jpg)
+[<img src="https://i.imgur.com/VrdclXA.png">](https://i.imgur.com/VrdclXA.png)
 
 https://i.imgur.com/A24aaoO.png
 
