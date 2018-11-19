@@ -18,6 +18,7 @@
 |24/10/2018|   1.4    |  Pequenas correções | Djorkaeff Alexandre|
 |18/11/2018|   1.5    |  NFR satisfação v2 | Gabriel Carvalho |
 |19/11/2018|   1.6    |  NFR segurança v2 | Djorkaeff Pereira |
+|19/11/2018|   1.7    |  NFR Uso contínuo v2 | Bruno Rodrigues Santos |
 
 
 # Sumário
@@ -36,6 +37,8 @@
         * [v1.0](#3.5.1)
         * [v2.0](#3.5.2)
     * 3.6 [Uso contínuo da plataforma](#3_6)
+        * [V1.0](#3_6)
+        * [V2.0](#3_6_v20)
     * 3.7 [Escalabilidade](#3_7)
     * 3.8 [Performance App](#3_8)
         * [v1.0](#3.8.1)
@@ -110,8 +113,13 @@
 ### <a name="3.5.2"> v2.0
 [<img src="https://i.imgur.com/xTKdtGe.png">](https://i.imgur.com/xTKdtGe.png)
 
-### 3.6 <a name="3_6"><i>Uso contínuo da plataforma</i></a>
+### 3.6 <a name="3_6"><i>Uso contínuo da plataforma v1.0</i></a>
 [<img src="https://i.imgur.com/XpeDYLq.png">](https://i.imgur.com/XpeDYLq.png)
+
+### 3.6 <a name="3_6_v20"><i>Uso contínuo da plataforma v2.0</i></a>
+[<img src="https://i.imgur.com/A24aaoO.png">](https://i.imgur.com/A24aaoO.png)
+
+https://i.imgur.com/A24aaoO.png
 
 ### 3.7 <a name="3_7"><i> Escalabilidade </i> </a>
 [<img src="https://i.imgur.com/vFHR4En.png">](https://i.imgur.com/vFHR4En.png)
