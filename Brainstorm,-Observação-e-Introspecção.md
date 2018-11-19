@@ -6,7 +6,7 @@
 |09/09/2018|   0.2    |  Adicionando observação e introspecção e priorização MoSCoW |  Guilherme Siqueira|
 |09/09/2018|   0.3    | Adicionando requisitos e tirando requisitos repetidos | Guilherme Deusdará|
 |13/09/2018|   0.4    |  Padronizando requisitos elicitados e melhorando IDs |  Guilherme Siqueira|
-|09/09/2018|   0.5    | Adicionando requisitos | Djorkaeff Alexandre |
+|14/09/2018|   0.5    | Adicionando requisitos | Djorkaeff Alexandre |
 
 # Sumário
 ----------------
