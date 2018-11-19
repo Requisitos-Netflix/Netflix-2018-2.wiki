@@ -4,13 +4,15 @@
 |:--------:|:--------:|:----------------------:|:---------------------------:|
 |02/09/2018|   0.1    |  Criação do documento |  Guilherme Aguiar  |
 |14/09/2018|   0.2    |  Adicionando Rich Picture | Gabriela Guedes |
+|14/09/2018|   0.2    |  Adicionando Rich Picture | Bruno Rodrigues Santos |
 |14/09/2018|   0.3    |  Adicionando Rich Picture | Ezequiel de Oliveira |
 |14/09/2018|   0.4    |  Adicionando Rich Picture | Felipe Campos |
 |14/09/2018|   0.5    |  Adicionando Rich Picture de Interação | Guilherme Antonio |
 |14/09/2018|   0.6    |  Adicionando Rich Picture de Assinatura | Vitor Leal |
 |14/09/2018|   0.7    |  Adicionando Rich Picture de Controle Parental | Guilherme Siqueira |
 |18/11/2018|   0.8    |  Revisando versionamento | Ezequiel de oliveira |
-|18/11/2018|   0.9    |  Adicionando Rich Picture | Djorkaeff Pereira |
+|18/11/2018|   1.0    |  Adicionando Rich Picture | Djorkaeff Pereira |
+|19/11/2018|   2.0    |  Adicionando nova versão do RP01 | Bruno Rodrigues Santos |
 
 
 ## RichPicture
@@ -49,7 +51,7 @@ Mostra todo fluxo geral que incorpora o Netflix
 ### <a name="RP01V1"> v1.0
 
 [<img src="https://raw.githubusercontent.com/Requisitos-Netflix/Netflix-2018-2/master/imagens/richpicture-v0.1.jpg">](https://raw.githubusercontent.com/Requisitos-Netflix/Netflix-2018-2/master/imagens/richpicture-v0.1.jpg)
-## v2.0 Incremento no setor de TI. 
+### v2.0 Incremento no setor de TI. 
 [<img src="https://i.imgur.com/ziUmqJx.jpg">]
 
 ## <a name = "RP02"> RP02 - Problemas do não assinante da Netflix </a>
