@@ -16,6 +16,7 @@
 |17/10/2018|   1.2    |  Pequenas correções | Djorkaeff Alexandre|
 |24/10/2018|   1.3    |  Pequenas correções | Djorkaeff Alexandre|
 |18/11/2018|   1.4    |  NFR satisfação v2 | Gabriel Carvalho |
+|19/11/2018|   1.5    |  NFR segurança v2 | Djorkaeff Pereira |
 
 # Sumário
 ----------------
@@ -90,7 +91,10 @@
 ### 3.1 <a name="3_1">Geral<i></i></a>
 [![img](https://i.imgur.com/5uIf47q.jpg)](https://i.imgur.com/5uIf47q.jpg)
 ### 3.2 <a name="3_2"><i>Segurança</i></a>
+### <a name="3.2.1"> v1.0
 [<img src="https://raw.githubusercontent.com/Requisitos-Netflix/Netflix-2018-2/master/imagens/segurancaNFR.png">](https://raw.githubusercontent.com/Requisitos-Netflix/Netflix-2018-2/master/imagens/segurancaNFR.png)
+### <a name="3.2.2"> v2.0
+![img](https://i.imgur.com/apL39Ca.png)
 
 ### 3.3 <a name="3_3"><i>Qualidade de Streaming</i></a>
 [<img src="https://github.com/Requisitos-Netflix/Netflix-2018-2/blob/master/imagens/Diagrama-NFR-qualidade-streaming.png?raw=true">](https://github.com/Requisitos-Netflix/Netflix-2018-2/blob/master/imagens/Diagrama-NFR-qualidade-streaming.png?raw=true)
