@@ -1,6 +1,6 @@
 Data|Versão|Descrição|Autor
 -|-|-|-
-12/11/2018|0.1|Criação da tabela Backward From | Felipe Campos, Guilherme Siqueira, Gabriela Guedes, Vitor Leal,Guilherme Deusdará, Gabriel Carvalho, Djorkaeff Alexandre, Ezequiel de Oliveira, Guilherme Aguiar |
+12/11/2018|0.1|Criação da tabela Foward From | Gabriel Carvalho, Guilherme Aguiar |
 12/11/2018|0.2|Adição das tabelas | Guilherme Aguiar, Gabriel Carvalho |
 19/11/2018|0.3|Adicionando versão 0.1 | Felipe Campos |
 19/11/2018|0.4|Adicionando layout da página | Felipe Campos |
@@ -11,8 +11,8 @@ Data|Versão|Descrição|Autor
 ----------------
 1. [Introdução](#1)
 2. [Requisitos Funcionais](#2)
-    * 2.1 [Versão 0.1](#2.1)
-    * 2.2 [Versão 0.2](#2.2)
+    * 2.1 [Versão 1.0](#2.1)
+    * 2.2 [Versão 2.0](#2.2)
 3. [Requisitos Funcionais](#3)
 
 ## Requisitos Funcionais
@@ -22,7 +22,7 @@ Data|Versão|Descrição|Autor
 
 ## 2. <a name="2"> Requisitos Funcionais </a>
 
-### 2.1 <a name="2.1"> Versão 0.1 </a>
+### 2.1 <a name="2.1"> Versão 1.0 </a>
 
 |ID|Requisito|Funcionalidade|
 |--|--|--|
@@ -69,7 +69,7 @@ Data|Versão|Descrição|Autor
 |R42| Sugerir titulos para o usuário |<a href=https://i.imgur.com/JyBsGTQ.png>IMG044<a/>
 |R43| Exibir Sinopse do vídeo |<a href=https://i.imgur.com/uWSwD0J.png>IMG45<a/>
 
-### 2.2 <a name="2.1"> Versão 0.2 </a>
+### 2.2 <a name="2.1"> Versão 2.0 </a>
 
 
 |ID|Requisito|Backlog|Funcionalidade|
