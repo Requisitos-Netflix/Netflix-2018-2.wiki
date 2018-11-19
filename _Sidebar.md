@@ -18,7 +18,7 @@ Priorização
 - [:pushpin: MoSCoW](https://github.com/Requisitos-Netflix/Netflix-2018-2/wiki/MoSCoW)
 - [:clipboard: First Things First](https://github.com/Requisitos-Netflix/Netflix-2018-2/wiki/First-Things-First)
 - [:clipboard: First Things First](https://github.com/Requisitos-Netflix/Netflix-2018-2/wiki/First-Things-First)
-- [:books: ROI](https://github.com/Instagram-Requisitos-2018-1/Instagram/wiki/ROI)
+- [:books: ROI](https://github.com/Requisitos-Netflix/Netflix-2018-2/wiki/ROI)
 ---
 
 ### [Módulo IV - Engenharia de Requisitos - Modelagem]()
