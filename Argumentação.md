@@ -22,6 +22,8 @@ Histórico de Revisões
     * [v1.0](#D03V1)
 * [D04](#D04)
     * [v1.0](#D04V1)
+* [D05](#D05)
+    * [v1.0](#D05V1)
 
 
 
@@ -52,3 +54,8 @@ Histórico de Revisões
 ### <a name="D04V1"> v1.0
 [<img src="https://i.imgur.com/2A6fuYo.png" width="524" height="280">](https://i.imgur.com/2A6fuYo.png)
 
+## <a name="D05"> D05 - Amgumentação sobre pagar com boleto <a/>
+
+## <a name="D05V1"> v1.0
+
+[<img src="https://i.imgur.com/ErkF7cX.png" width="524" height="280">](https://i.imgur.com/ErkF7cX.png)
