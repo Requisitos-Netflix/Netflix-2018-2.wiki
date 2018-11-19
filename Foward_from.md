@@ -69,7 +69,7 @@ Data|Versão|Descrição|Autor
 |R42| Sugerir titulos para o usuário |<a href=https://i.imgur.com/JyBsGTQ.png>IMG044<a/>
 |R43| Exibir Sinopse do vídeo |<a href=https://i.imgur.com/uWSwD0J.png>IMG45<a/>
 
-### 2.2 <a name="2.1"> Versão 2.0 </a>
+### 2.2 <a name="2.2"> Versão 2.0 </a>
 
 
 |ID|Requisito|Backlog|Funcionalidade|
