@@ -31,7 +31,7 @@
 |03/10/2018|   2.7    | Adicionando léxico de Centro de Ajuda | Gabriela Guedes |
 |18/11/2018|   2.8    | Linkando léxicos faltantes | Guilherme Siqueira |
 |18/11/2018|   2.9    | Corrigindo léxico no índice | Felipe Campos |
-|19/11/2018|   3.0    | Versionando Léxicos | Bruno Rodrigues |
+|19/11/2018|   3.0    | Versionando Léxicos Cliente | Bruno Rodrigues |
 
 # Sumário
 ----------------
@@ -277,7 +277,7 @@
 -|-
 **Sinônimos**|  [Usuário](#usuario), [Assinante](#assinante), Clientes </br>
 **Noção**| [Usuários](#usuario) que pagam pelo serviço da [Netflix](#netflix);<br> [Usuário](#usuario) que [gerencia perfis](#gerenciar_perfis)
-**Impacto**| Os clientes da [Netflix](#netflix) têm acesso a plataforma de [streaming](#streaming);<br>O cliente tem uma [conta](#conta) na plataforma;<br>O cliente pode criar vários [perfis](#perfil);<br>O cliente tem acesso ao [catalogo](#catalogo).</br> [Usuário](#usuario) paga a [assinatura](#assinatura) para que a [conta](#conta) permaneça ativa
+**Impacto**| Os clientes da [Netflix](#netflix) têm acesso a plataforma de [streaming](#streaming);<br>O cliente tem uma [conta](#conta) na plataforma;<br>O cliente pode criar vários [perfis](#perfil);<br>[Usuário](#usuario) paga a [assinatura](#assinatura) para que a [conta](#conta) permaneça ativa
 
 
 ### **<a name="assinatura">Assinatura</a>**
