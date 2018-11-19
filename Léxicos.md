@@ -31,6 +31,7 @@
 |03/10/2018|   2.7    | Adicionando léxico de Centro de Ajuda | Gabriela Guedes |
 |18/11/2018|   2.8    | Linkando léxicos faltantes | Guilherme Siqueira |
 |18/11/2018|   2.9    | Corrigindo léxico no índice | Felipe Campos |
+|19/11/2018|   3.0    | Versionando Léxicos | Bruno Rodrigues |
 
 # Sumário
 ----------------
@@ -75,7 +76,6 @@
 - L20 - [Novidades](#novidade)
 - L21 - [Conteúdo](#conteudo)
 - L21 - [Cliente](#cliente)
-- L22 - [Assinante](#assinante)
 - L23 - [Assinatura](#assinatura)
 - L24 - [Plataforma Web](#web)
 - L25 - [Plataforma Mobile](#mobile)
@@ -265,20 +265,19 @@
 **Impacto**| Os [clientes](#cliente) da [Netflix](#netflix) têm acesso instantâneo ao conteúdo;<br>O [usuário](#usuario) pode fazer [_download_](#download) de parte do conteúdo da plataforma de [_streaming_](#streaming);<br>O conteúdo é dividido em vários [gêneros](#generos).
 
 
-### **<a name="cliente">Cliente</a>**
+### **<a name="cliente">Cliente v1.0</a>**
 |  |  |
 -|-
 **Sinônimos**|  [Usuário](#usuario), [Assinante](#assinante), Clientes </br>
 **Noção**| Pessoas que pagam pelo serviço da [Netflix](#netflix);<br>[Assinantes](#assinante) da [Netflix](#netflix).
 **Impacto**| Os clientes da [Netflix](#netflix) têm acesso a plataforma de [streaming](#streaming);<br>O cliente tem uma [conta](#conta) na plataforma;<br>O cliente pode criar vários [perfis](#perfil);<br>O cliente tem acesso ao [catalogo](#catalogo).
 
-
-### **<a name="assinante">Assinante</a>**
+### **<a name="cliente">Cliente v2.0</a>**
 |  |  |
 -|-
-**Sinônimos**|  [Cliente](#cliente), Assinantes </br>
-**Noção**| Pessoa que possui uma [assinatura](#assinatura) da [Netflix](#netflix);<br>[Usuário](#usuario) que paga pelo serviço.
-**Impacto**| O assinante da [Netflix](#netflix) paga pelo serviço todo mês para ter acesso ao [conteúdo](#conteudo);<br>O assinante escolhe o [pacote de assinatura](#pacote);<br>O assinante é um [usuário](#usuario) que possui uma [conta](#conta) que pode ter vários [perfis](#perfil).
+**Sinônimos**|  [Usuário](#usuario), [Assinante](#assinante), Clientes </br>
+**Noção**| [Usuários](#usuario) que pagam pelo serviço da [Netflix](#netflix) </br> [Usuários](#usuario) que [gerencia perfis](#gerenciar_perfis)
+**Impacto**| Os clientes da [Netflix](#netflix) têm acesso a plataforma de [streaming](#streaming);<br>O cliente tem uma [conta](#conta) na plataforma;<br>O cliente pode criar vários [perfis](#perfil);<br>O cliente tem acesso ao [catalogo](#catalogo).</br> [Usuário](#usuario) paga a [assinatura](#assinatura) para que a [conta](#conta) permaneça ativa
 
 
 ### **<a name="assinatura">Assinatura</a>**
