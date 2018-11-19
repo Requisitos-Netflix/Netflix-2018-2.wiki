@@ -15,6 +15,7 @@
 |17/10/2018|   1.1    |  Adicionando NFR de escalabilidade | Vitor Leal|
 |17/10/2018|   1.2    |  Pequenas correções | Djorkaeff Alexandre|
 |24/10/2018|   1.3    |  Pequenas correções | Djorkaeff Alexandre|
+|18/11/2018|   1.4    |  NFR satisfação v2 | Gabriel Carvalho |
 
 # Sumário
 ----------------
@@ -39,6 +40,7 @@
         * [v3.0](#3.8.3)
     * 3.9 [Usabilidade](#3_9)
     * 3.10 [Satisfação do Usuário](#3_10)
+        * [V1.0](#3_10_2)
 4. [Resultados](#4)
 5. [Conclusão](#5)
 
@@ -125,6 +127,9 @@
 
 ### 3.10 <a name="3_10"><i> Satisfação do Usuário </i> </a>
 [<img src="https://i.imgur.com/hPdCVDo.jpg">](https://i.imgur.com/hPdCVDo.jpg)
+
+### <a name="3_10_2"> v2.0
+[<img src="https://i.imgur.com/GAeTDni.png">](https://i.imgur.com/GAeTDni.png)
 
 ## 4. <a name="4"><i>Resultados</i></a>
 <p align = "justify">Com os <i>Softgoal Interdependency Graph - SIG</i> elaborados, foi possível modularizar a aplicação, e de quebra elicitou-se mais alguns requisitos. São eles:
