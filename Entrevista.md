@@ -39,19 +39,19 @@
 
 ### **<a name="arnon">Entrevista realizada com Arnon Caio</a>**
         
-- [Download Audio](https://doc-14-2s-docs.googleusercontent.com/docs/securesc/ha0ro937gcuc7l7deffksulhg5h7mbp1/vm2bjshqhs7h4f322ht17lt2b8eceh9b/1537315200000/07666243565905941417/*/1rdZ_ZX3KtLPfRa1oMi07h88U-QCDn6x1?e=download)
+- [Download Audio](https://drive.google.com/drive/folders/19AWU1t7o-sDZRlqT_f1gBFcto77dOfoO)
 
 ### **<a name="anna">Entrevista realizada com Anna Luiza</a>**
 
-- [Download Audio](https://doc-14-2s-docs.googleusercontent.com/docs/securesc/ha0ro937gcuc7l7deffksulhg5h7mbp1/md9fdkihi2so6p1qipktig60vqcnfepb/1537315200000/07666243565905941417/*/1HiFLCDprMWQXp5xMAPGQDcAk_S8GNOoN?e=download)
+- [Download Audio](https://drive.google.com/drive/folders/19AWU1t7o-sDZRlqT_f1gBFcto77dOfoO)
 
 ### **<a name="gustavo">Entrevista realizada com Gustavo Queiroz</a>**
 
-- [Download Audio](https://doc-0c-2s-docs.googleusercontent.com/docs/securesc/ha0ro937gcuc7l7deffksulhg5h7mbp1/817s7hp9k8kok12uamng3upsscu76li7/1537315200000/07666243565905941417/*/1YuBtUulBeOAyuO-kKSCH0Ej5gGaeQ0AW?e=download)
+- [Download Audio](https://drive.google.com/drive/folders/19AWU1t7o-sDZRlqT_f1gBFcto77dOfoO)
 
 ### **<a name="ingrid">Entrevista realizada com Ingrid Lima</a>**
 
-- [Download PDF](https://doc-14-2s-docs.googleusercontent.com/docs/securesc/ha0ro937gcuc7l7deffksulhg5h7mbp1/d81562upb2mk5eo7n1crvn9jm6bvhns9/1537315200000/07666243565905941417/*/1FEH_N0gar3Ms9rsUZZzeCaFJyiq7s_E9?e=download)
+- [Download PDF](https://drive.google.com/drive/folders/19AWU1t7o-sDZRlqT_f1gBFcto77dOfoO)
 - [Ler PDF](https://github.com/Requisitos-Netflix/Netflix-2018-2/blob/master/ENTREVISTAS/Entrevista%20com%20Ingrid%20Lima.pdf)
 
 ### **<a name="renato">Entrevista realizada com Renato</a>**
