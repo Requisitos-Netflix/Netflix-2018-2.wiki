@@ -5,18 +5,23 @@ Data|Versão|Descrição|Autor(es)|
 04/11/2018|0.1|Criação do documento com tópicos 1, 2 e 3|Guilherme Siqueira|
 05/11/2018|0.2|Adicionando registro de inspeção dos UC01 até o UC06 e adicionando medição completa do UC01|Guilherme Siqueira|
 05/11/2018|0.3|Adicionando registro de inspeção dos UC01 até o UC06 e adicionando medição completa da UC01 a UC06|Djorkaeff Pereira e Guilherme Siqueira|
-18/11/2018|0.4|Adicionando registro de inspeção dos UC14, UC09, UC020, UC021, UC022, UC023|Guilherme Siqueira|
-19/11/2018|0.5|Adicionando registro de inspeção dos UC06 até o UC14 e adicionando medição completa da UC06 a UC14|Djorkaeff Pereira e Guilherme Siqueira|
+05/11/2018|0.4|Adicionando registro de inspeção da categoria "Pagamento" |Felipe Campos e Bruno Rodrigues|
+18/11/2018|0.5|Adicionando registro de inspeção dos UC14, UC09, UC020, UC021, UC022, UC023|Guilherme Siqueira|
+19/11/2018|0.6|Adicionando registro de inspeção dos UC06 até o UC14 e adicionando medição completa da UC06 a UC14|Djorkaeff Pereira e Guilherme Siqueira|
 
 # Sumário
 1. [Introdução](#1-introdução)  
 1.1. [Propósito](#11-propósito)  
 1.2. [Escopo](#12-escopo)  
-2. [Objetivos](#2-objetivos)  
-3. [Metodologia](#3-metodologia)  
-4. [Inspeções de casos de uso](#4-Inspeções-de-casos-de-uso)  
-5. [Resultados](#5-resultados)  
-6. [Referência Bibliográfica](#6-Referência-Bibliográfica)
+- [Sumário](#sum%C3%A1rio)
+  - [1. Introdução](#1-introdu%C3%A7%C3%A3o)
+    - [1.1. Propósito](#11-prop%C3%B3sito)
+    - [1.2. Escopo](#12-escopo)
+  - [2. Objetivos](#2-objetivos)
+  - [3. Metodologia](#3-metodologia)
+  - [4. Inspeções de casos de uso](#4-inspe%C3%A7%C3%B5es-de-casos-de-uso)
+  - [5. Resultados](#5-resultados)
+  - [6. Referência Bibliográfica](#6-refer%C3%AAncia-bibliogr%C3%A1fica)
 
 ## 1. Introdução
 ### 1.1. Propósito
