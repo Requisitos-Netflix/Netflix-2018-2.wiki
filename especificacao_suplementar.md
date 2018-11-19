@@ -1,8 +1,9 @@
 |   Data   |  Versão  |        Descrição       |          Autor(es)          |
 |:--------:|:--------:|:----------------------:|:---------------------------:|
 |18/11/2018|   0.1    |  Criação do documento |  Ezequiel de oliveira|
-|18/11/2018|   0.2    |  Sumário |  Ezequiel de oliveira|
-|18/11/2018|   0.3    |  Requisito de Usabilidade Sete |  Djorkaeff Pereira|
+|18/11/2018|   0.2    |  Correção de formatação |  Felipe Campos|
+|18/11/2018|   0.3    |  Sumário |  Ezequiel de oliveira|
+|18/11/2018|   0.4    |  Requisito de Usabilidade Sete |  Djorkaeff Pereira|
 
 ## Sumário
 1. [Introdução](#1)
