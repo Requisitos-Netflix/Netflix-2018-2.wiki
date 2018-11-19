@@ -12,11 +12,13 @@
 |17/10/2018|   0.8    |  Adicionando organização da página de catpalogo na tabela | Gabriela Guedes|
 |17/10/2018|   0.9    |  Adicionando requisitos encontrados | Gabriela Guedes|
 |17/10/2018|   1.0    |  Adicionando NFR satisfação do usuário | Gabriel Carvalho|
-|17/10/2018|   1.1    |  Adicionando NFR de escalabilidade | Vitor Leal|
-|17/10/2018|   1.2    |  Pequenas correções | Djorkaeff Alexandre|
-|24/10/2018|   1.3    |  Pequenas correções | Djorkaeff Alexandre|
-|18/11/2018|   1.4    |  NFR satisfação v2 | Gabriel Carvalho |
-|19/11/2018|   1.5    |  NFR segurança v2 | Djorkaeff Pereira |
+|17/10/2018|   1.1    |  Adicionando NFR de usabilidade | Felipe Campos |
+|17/10/2018|   1.2    |  Adicionando NFR de escalabilidade | Vitor Leal|
+|17/10/2018|   1.3    |  Pequenas correções | Djorkaeff Alexandre|
+|24/10/2018|   1.4    |  Pequenas correções | Djorkaeff Alexandre|
+|18/11/2018|   1.5    |  NFR satisfação v2 | Gabriel Carvalho |
+|19/11/2018|   1.6    |  NFR segurança v2 | Djorkaeff Pereira |
+
 
 # Sumário
 ----------------
@@ -24,8 +26,8 @@
     * 1.1 [Finalidade](#1_1)
     * 1.2 [Escopo](#1_2)
     * 1.3 [Visão Geral](#1_3)
-2. [Metodologia](#2)
-3. [*NFR Framework*](#3)
+1. [Metodologia](#2)
+2. [*NFR Framework*](#3)
     * 3.1 [Geral](#3_1)
     * 3.2 [Segurança](#3_2)
     * 3.3 [Qualidade de Streaming](#3_3)
@@ -42,8 +44,8 @@
     * 3.9 [Usabilidade](#3_9)
     * 3.10 [Satisfação do Usuário](#3_10)
         * [V2.0](#3_10_2)
-4. [Resultados](#4)
-5. [Conclusão](#5)
+3. [Resultados](#4)
+4. [Conclusão](#5)
 
 ## 1. <a name="1"> Introdução</a>
 
