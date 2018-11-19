@@ -5,6 +5,7 @@ Histórico de Revisões
 |02/09/2018|   0.1    | Iniciando o documento       |   Guilherme Aguiar  |
 |18/11/2018|   0.2    |  Revisando versionamento | Ezequiel de oliveira |
 |18/11/2018|   0.3    | Adicionando argumentação sobre ferramenta de comunicação | Vitor Leal |
+|18/11/2018|   0.4    | Adicionando argumentação sobre pagar por boleto | Gabriel Carvalho |
 
 
 ## Argumentação 
