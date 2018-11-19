@@ -1,36 +1,36 @@
 Data|Versão|Descrição|Autor
 -|-|-|-
 09/09|0.1|Criação da tabela do First Things First | Gabriel Carvalho
+19/11|0.2|Adição da Introdução e conclusão | Gabriel Carvalho
 
 # Sumário
 ----------------
  1. [Introdução](#1)
     * 1.1 [Finalidade](#1_1)
     * 1.2 [Escopo](#1_2)
-    * 1.3 [Referências](#1_3)
-    * 1.4 [Visão Geral](#1_4)
-2. [Técnica](#2)
+2. [Objetivo](#2)
 3. [First Things First](#3)
+4. [Conclusão](#4)
 
 ## 1. <a name="1">Introdução</a>
 
 ### 1.1 <a name="1_1">Finalidade</a>
- <p align = "justify"></p>
+ <p align = "justify">
+ O presente documento tem como finalidade a apresentação da análise feita com o auxílio da técnica de priorização 'First Things First' em cima das funcionalidades do Netflix.</p>
 
 ### <a name="1_2">1.2 Escopo</a>
- <p align = "justify"
+ <p align = "justify">
+ Será apresentada aqui a análise das funcionalidades do Netflix, assim como os cálculos de benefício, penalidade, custo e risco relativos a tais funcionalidades, indicados pela técnica de priorização utilizada (FTF).
  </p>
 
-### 1.3 <a name="1_3">Referências</a>
- <p align = "justify"> Este documento faz referência aos seguintes links: </p>
-
-### 1.4 <a name="1_4">Visão Geral</a>
-<p align = "justify"</p>
-
-## 2. <a name="2">Técnica</a>
- <p align = "justify">  </p>
+## 2. <a name="2">Objetivo</a>
+ <p align = "justify">
+A realização da priorização de requisitos com a técnica do FTF aplicada sobre as funcionalidades do Netflix tem como objetivo o estabelecimento de uma ordem de prioridade em relação à implementação de tais funcionalidades, levando em consideração alguns fatores que impactam na disponibilização delas aos usuários da aplicação. 
+</p>
 
 ## 3. <a name="3">First Things First</a>
+
+Para um melhor vizualização clique no [link](https://docs.google.com/spreadsheets/d/1FmXBJnbt_DIF2LdZOaHfyWKIxDV_o_qTyCh1WJ6sx84/edit?usp=sharing).
 
 
 | Peso Relativo                                         | 1                  | 1                   |             |         | 1              |         | 1              |         |             |                     |
@@ -58,3 +58,12 @@ Data|Versão|Descrição|Autor
 | Controle Parental                                     | 5                  | 3                   | 8           | 3.07    | 7              | 5.98    | 4              | 4.00    | 0.31        | 19                  |
 | Opção de perfil direcionado a crianças                | 4                  | 2                   | 6           | 2.30    | 5              | 4.27    | 4              | 4.00    | 0.28        | 20                  |
 | Totais                                                | 147                | 114                 | 261         | 100     | 117            | 100     | 100            | 100     |             |                     |
+
+
+
+## 4. <a name="4">Conclusão</a>
+
+<p align = "justify">
+ A realização da técnica 'First Things First' possibilitou a definição de funcionalidades que devem ser priorizadas no que diz respeito à implementação das mesmas. Isso ajudou a equipe a entender fatores que podem influenciar no momento de decisão e planejamento do que deve ser feito primeiro em um sistema e a utilizar uma técnica mais elaborada para definir ordens de prioridade de atendimento de requisitos.
+</p>
+
