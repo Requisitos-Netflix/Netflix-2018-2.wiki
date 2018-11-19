@@ -1,4 +1,21 @@
-## Requisitos Funcionais
+### Histórico de Revisões
+
+|   Data   |  Versão  |        Descrição       |          Autor(es)          |
+|:--------:|:--------:|:----------------------:|:---------------------------:|
+|17/10/2018|   0.1    |  Criação do documento |  Felipe Campos|
+|17/10/2018|   0.2    |  Adicionando layout da página |  Felipe Campos|
+
+# Sumário
+----------------
+1. [Introdução](#1)
+2. [Requisitos Funcionais](#2)
+3. [Requisitos Não Funcionais](#3)
+
+## 1. <a name="1"> Introdução</a>
+
+<p align = "justify">Este documento possui como finalidade a apresentação da Baseline de Requisitos elicitada durante o trabalho. Foram elicitados 43 Requisitos Funcionais, e 18 Requisitos Não Funcionais.</p>
+
+## 1. <a name="2"> Requisitos Funcionais </a>
 
 |ID|Requisito|
 | --|--                        |
@@ -46,7 +63,7 @@
 
 
 ---
-## Requisitos Não Funcionais
+## 1. <a name="3"> Requisitos Não Funcionais </a>
 
 |ID|Requisito|
 |   --  |                                                                                                                       --|                                                                                          
