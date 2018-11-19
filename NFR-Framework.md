@@ -19,6 +19,7 @@
 |18/11/2018|   1.5    |  NFR satisfação v2 | Gabriel Carvalho |
 |19/11/2018|   1.6    |  NFR segurança v2 | Djorkaeff Pereira |
 |19/11/2018|   1.7    |  NFR Uso contínuo v2 | Bruno Rodrigues Santos |
+|19/11/2018|   1.8    |  Corrigindo versionamento do NFR de segurança | Guilherme Siqueira |
 
 
 # Sumário
@@ -31,6 +32,9 @@
 2. [*NFR Framework*](#3)
     * 3.1 [Geral](#3_1)
     * 3.2 [Segurança](#3_2)
+        * [v1.0](#3.2.1)
+        * [v2.0](#3.2.2)
+        * [v3.0](#3.2.3)
     * 3.3 [Qualidade de Streaming](#3_3)
     * 3.4 [Organização do catálogo](#3_4)
     * 3.5 [Qualidade do conteúdo](#3_5)
@@ -97,8 +101,10 @@
 [![img](https://i.imgur.com/5uIf47q.jpg)](https://i.imgur.com/5uIf47q.jpg)
 ### 3.2 <a name="3_2"><i>Segurança</i></a>
 ### <a name="3.2.1"> v1.0
-[<img src="https://raw.githubusercontent.com/Requisitos-Netflix/Netflix-2018-2/master/imagens/segurancaNFR.png">](https://raw.githubusercontent.com/Requisitos-Netflix/Netflix-2018-2/master/imagens/segurancaNFR.png)
+[<img src="https://i.imgur.com/rgsKj4l.png">](https://i.imgur.com/rgsKj4l.png)
 ### <a name="3.2.2"> v2.0
+[<img src="https://raw.githubusercontent.com/Requisitos-Netflix/Netflix-2018-2/master/imagens/segurancaNFR.png">](https://raw.githubusercontent.com/Requisitos-Netflix/Netflix-2018-2/master/imagens/segurancaNFR.png)
+### <a name="3.2.3"> v3.0
 ![img](https://i.imgur.com/apL39Ca.png)
 
 ### 3.3 <a name="3_3"><i>Qualidade de Streaming</i></a>
