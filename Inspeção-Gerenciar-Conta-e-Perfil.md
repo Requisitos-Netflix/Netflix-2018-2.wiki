@@ -6,6 +6,12 @@
 - UC04 - [Selecionar Perfil](#sperfil)
 - UC05 - [Editar Perfil](#eperfil)
 - UC06 - [Cancelar Conta](#cancelar)
+- UC14 - [Excluir perfil](#UC14)
+- UC09 - [Sair da Netflix](#UC09)
+- UC020 - [Acessar seção kids](#UC020)
+- UC021 - [Historico de reprodução do perfil](#UC021)
+- UC022 - [Mudar Senha](#UC22)
+- UC023 - [Inicio de controle parental](#UC023)
 
 ---
 <br/>
@@ -148,4 +154,101 @@
 ![uc06Registro](https://i.imgur.com/wJTE2hi.png)
 
 ### Medição da Inspeção - UC06
+
+### **UC14 - <a name='UC14'>Excluir Perfil</a>**
+|||
+|--|--|
+|**Descrição**| Esta funcionalidade é responsável pela exclusão de um [perfil](./Léxicos#perfil) na aplicação|
+|**Ator(es)**|[Usuário](./Léxicos#usuario)|
+|**Pré-condições**|[Usuário](./Léxicos#usuario) deve estar logado na aplicação <br> [Usuário](./Léxicos#usuario) deve estar conectado à internet <br> [Usuário](./Léxicos#usuario) deve possuir mais de um [perfil](./Léxicos#perfil)|
+|**Pós-condições**|[Perfil](./Léxicos#perfil) é excluido|
+|**Fluxo principal**|  Este fluxo se inicia quando o [usuário](./Léxicos#usuario) deseja excluir um [perfil](./Léxicos#perfil):<br>1. [Usuário](./Léxicos#usuario) deve abrir o menu lateral. <br>2. [Usuário](./Léxicos#usuario) deve clicar em gerenciar perfis<br>3. [Usuário](./Léxicos#usuario) deve clicar no [perfil](./Léxicos#perfil) a ser excluido<br>4. [Usuário](./Léxicos#usuario) deve clicar em excluir [perfil](./Léxicos#perfil) e confirmar a exclusão **[FE01]**|
+|**Fluxo de exceção**|**[FE01] Verificação da quantidade de perfis**<br>No passo 4 do fluxo principal a aplicação verificará se o [usuário](./Léxicos#usuario) possui mais de um [perfil](./Léxicos#perfil), se não, o sistema ocultará a opção de excluir [perfil](./Léxicos#perfil).|
+---
+
+### Registro da Inspeção - UC14
+![uc14](https://i.imgur.com/pawMBLt.png)
+
+### Medição da Inspeção - UC14
+
+**Título**| <a name="UC020">UC020 -Acessar seção kids</a>|
+-|-
+**Descrição**| Este caso de uso descreve o processo realizado por um [usuário](./Léxicos#usuario) do [Netflix](./Léxicos#netflix) que deseja acessar o perfil que contém apenas determinados [filmes](./Léxicos#filme) ou  [séries](./Léxicos#série) [infantis](./Léxicos#perfil_infantil).
+**Ator(es)**| [Usuario](./Léxicos#usuario), [Netflix](./Léxicos#netflix).
+**Pré-condições**| Acesso à internet, acesso ao [Netflix](./Léxicos#netflix).
+**Pós-condições**| [Usuário](./Léxicos#usuario) estará em um [perfil](./Léxicos#perfil) somente com [contéudo infantil](./Léxicos#perfil_infantil).
+**Fluxo Principal**| **[FP01]Este fluxo se inicia quando o [usuário](./Léxicos#usuario) deseja acessar [seção kids](./Léxicos#Secao_kids):** <br> **[FE01]** 1. [Usuário](./Léxicos#usuario) entra com e-mail e senha na aplicação;<br> **[FA01]** 2. [Usuário](./Léxicos#usuario) escolhe o [perfil](./Léxicos#perfil) de [usuário](./Léxicos#usuario) [infantil](./Léxicos#perfil_infantil) da [conta](./Léxicos#conta);  
+**Fluxo Alternativo**| **[FA01]Este fluxo se inicia quando o usuário deseja acessar contéudo infantil:** <br>No segundo passo do FP01, o [usuário](./Léxicos#usuario) pode escolher ou criar outro [perfil](./Léxicos#perfil) que não seja o [infantil](./Léxicos#perfil_infantil);<b />
+**Fluxo de Exceção**| **[FE01] [Usuário](./Léxicos#usuario) Não consegue fazer [login](./Léxicos#login) na [netflix](./Léxicos#netflix) por conta de falta de conexão**<br>No passo 1 do FP01 o [usuário](./Léxicos#usuario) pode não conseguir conexão para completar o [login](./Léxicos#login).
+---
+
+### Registro da Inspeção - UC20
+![uc20](https://i.imgur.com/aHPQrGg.png)
+
+### Medição da Inspeção - UC20
+
+**Título**| <a name="UC09">UC09 - Sair da [Netflix](./Léxicos#netflix)</a>|
+-|-
+**Descrição**| Este caso de uso descreve o processo realizado por um [usuário](./Léxicos#usuario) do [Netflix](./Léxicos#netflix) que deseja deslogar da [Netflix](./Léxicos#netflix) no navegador atual.
+**Ator(es)**| [Usuario](./Léxicos#usuario), [Netflix](./Léxicos#netflix).
+**Pré-condições**|Dispositivo Conectado na Internet e aberto em uma [conta Netflix](./Léxicos#conta).
+**Pós-condições**|  [Usuario](./Léxicos#usuario) terá deslogado do [Netflix](./Léxicos#netflix) no navegador atual.
+**Fluxo Principal**|**[FP01]Este fluxo se inicia quando o [usuário](./Léxicos#usuario) deseja sair da Netflix:** <br>1. [Usuario](./Léxicos#usuario) Vai para pagina inicial<br>2. [Usuario](./Léxicos#usuario) Coloca o mouse sobre o ícone do seu [Perfil](./Léxicos#perfil)<br/>3. Aparecerá algumas opções logo abaixo<br>4. [Usuário](./Léxicos#usuario) Seleciona a Opção "Sair da Netflix" dentro da aba "Mais" [FE01]<br/>5. Aparecerá na tela "Sessão Encerrada"<br>6. [Usuário](./Léxicos#usuario) espera 30 segundos para sair ou aperta em "continuar"<br>7. [Usuário](./Léxicos#usuario) é deslogado
+**Fluxo de Exceção**| [FE01] <br> [Usuário](./Léxicos#usuario) Não consegue sair da [netflix](./Léxicos#netflix) por conta de falta de conexão.
+---
+
+### Registro da Inspeção - UC09
+![uc09](https://i.imgur.com/kOqBkrk.png)
+
+### Medição da Inspeção - UC09
+
+**Título**| <a name="UC021">UC021 - [Historico de reprodução](./Léxicos#Historico_de_reproducao) do [perfil](./Léxicos#perfil)</a>|
+-|-
+**Descrição**| Este caso de uso descreve o processo para visualização do [historico de reprodução](./Léxicos#Historico_de_reproducao) de um determinado [perfil](./Léxicos#perfil).
+**Ator(es)**| [Usuario](./Léxicos#usuario), [Netflix](./Léxicos#netflix).
+**Pré-condições**| Acesso à internet, acesso ao [Netflix](./Léxicos#netflix),estar [logado](./Léxicos#login).
+**Pós-condições**| [Usuário](./Léxicos#usuario) estará em um seção onde será possivel visualizar o [historico de reprodução](./Léxicos#Historico_de_reproducao) do [perfil](./Léxicos#perfil).
+**Fluxo Principal**| **[FP01]Este fluxo se inicia quando o [usuário](./Léxicos#usuario) deseja visualizar [historico de reprodução](./Léxicos#Historico_de_reproducao):** <br> **[FE01]** 1. [Usuário](./Léxicos#usuario) entra com e-mail e senha na aplicação;<br> **[FA01]** 2. [Usuário](./Léxicos#usuario) escolhe o [perfil](./Léxicos#perfil) de [usuário](./Léxicos#usuario) da [conta](./Léxicos#conta); <br> **[FA02]** 3 . [Usuário](./Léxicos#usuario) entra na sessão ["o que foi assistido"](./Léxicos#O_que_foi_assistido).
+**Fluxo Alternativo**| **[FA01]Este fluxo se inicia quando o [usuário](./Léxicos#usuario) deseja acessar o [historico de reprodução](./Léxicos#Historico_de_reproducao):** <br>No segundo passo do FP01, o [usuário](./Léxicos#usuario) pode escolher ou  [perfil](./Léxicos#perfil) decide criar um novo [perfil](./Léxicos#perfil) <br> **[FA02]Este fluxo se inicia quando o [usuário](./Léxicos#usuario) deseja acessar o [historico de reprodução](./Léxicos#Historico_de_reproducao):** <br>No terceiro passo do FP01, o [usuário](./Léxicos#usuario) decide alterar outra configuração.
+**Fluxo de Exceção**| **[FE01] [Usuário](./Léxicos#usuario) Não consegue fazer [login](./Léxicos#login) na [netflix](./Léxicos#netflix) por conta de falta de conexão**<br>No passo 1 do FP01 o [usuário](./Léxicos#usuario) pode não conseguir conexão para completar o [login](./Léxicos#login).
+---
+
+### Registro da Inspeção - UC21
+![uc21](https://i.imgur.com/kTPGGtl.png)
+
+### Medição da Inspeção - UC21
+
+### <a name= "UC22">UC22 - Mudar Senha</a>
+|||
+|--|--|
+|**Descrição**| Esta funcionalidade é responsável pela alteração da senha do [usuário](./Léxicos#usuario) na aplicação|
+|**Ator(es)**|[Usuário](./Léxicos#usuario)|
+|**Pré-condições**|[Usuário](./Léxicos#usuario) deve estar logado na aplicação <br> [Usuário](./Léxicos#usuario) deve estar conectado à internet <br>|
+|**Pós-condições**|Senha é alterada|
+|**Fluxo principal**|  Este fluxo se inicia quando o [usuário](./Léxicos#usuario) deseja alterar sua senha :<br>1. [Usuário](./Léxicos#usuario) deve entrar nas configurações da conta. <br>2. [Usuário](./Léxicos#usuario) deve clicar em alterar senha<br>3. [Usuário](./Léxicos#usuario) deve informar a senha atual **[FE01]** <br>4. [Usuário](./Léxicos#usuario) deve informar a nova senha <br>5. [Usuário](./Léxicos#usuario) deve confirmar a nova senha **[FE02]** <br> 6. Senha é alterada|
+|**Fluxo de exceção**|**[FE01]** Verificação da senha atual<br>No passo 3 do fluxo principal a aplicação verificará se a senha atual informada é válida, caso não seja, um alerta informando que a senha atual é inválida será mostrado.<br>**[FE02]** Verificação de confirmação da nova senha<br>No passo 5 do fluxo principal a aplicação verificará se a nova senha inserida no passo 4 é igual a confirmação de nova senha, caso não seja, um alerta informando que as senhas precisam ser iguais em ambos os campos será mostrado.|
+---
+
+### Registro da Inspeção - UC22
+![uc22](https://i.imgur.com/61hguDn.png)
+
+### Medição da Inspeção - UC22
+
+**Título**| <a name="UC023">UC023 - Inicio de [controle parental](./Léxicos#controle_dos_pais)</a>|
+-|-
+**Descrição**| Este caso de uso descreve o processo para restringir, contéudos de determinada [faixa etária](./Léxicos#faixa_etaria) ou um contéudo em especifico, que so permite o acesso a eles apenas tendo um [pin](./Léxicos#pin) para liberação.
+**Ator(es)**| [Usuario](./Léxicos#usuario), [Netflix](./Léxicos#netflix).
+**Pré-condições**| Acesso à internet, acesso ao [Netflix](./Léxicos#netflix),estar [logado](./Léxicos#login).
+**Pós-condições**| [Usuário](./Léxicos#usuario) terá restringido o acesso a determinados contéudos.
+**Fluxo Principal**| **[FP01]Este fluxo se inicia quando o [usuário](./Léxicos#usuario) deseja restringir acesso a determinados contéudos:** <br> **[FE01]** 1. [Usuário](./Léxicos#usuario) entra com e-mail e senha na aplicação;<br> **[FA01]** 2. [Usuário](./Léxicos#usuario) escolhe o [perfil](./Léxicos#perfil) de [usuário](./Léxicos#usuario) da [conta](./Léxicos#conta); <br> **[FA02]** 3 . [Usuário](./Léxicos#usuario) entra na sessão [controle dos pais](./Léxicos#controle_dos_pais). <br> 4. o [Usuario](./Léxicos#usuario) digita sua senha <br> 5. o [Usuario](./Léxicos#usuario) defini um código [PIN](./Léxicos#pin).<br/> 6 . o [Usuario](./Léxicos#usuario) seleciona uma [faixa etária de contéudo a ser restringido](./Léxicos#faixa_etaria) ou na barra de busca digita um [contéudo](./Léxicos#conteudo) em especifico.
+**Fluxo Alternativo**| **[FA01]Este fluxo se inicia quando o [usuário](./Léxicos#usuario) deseja restringir o acesso em sua conta:** <br>No segundo passo do FP01, o [usuário](./Léxicos#usuario) decide criar um novo [perfil](./Léxicos#perfil) <br> **[FA02]Este fluxo se inicia quando o [usuário](./Léxicos#usuario) deseja acessar a seção [controle dos pais](./Léxicos#controle_dos_pais):** <br>No terceiro passo do FP01, o [usuário](./Léxicos#usuario) decide alterar outra configuração.
+**Fluxo de Exceção**| **[FE01] [Usuário](./Léxicos#usuario) Não consegue fazer [login](./Léxicos#login) na [netflix](./Léxicos#netflix) por conta de falta de conexão**<br>No passo 1 do FP01 o [usuário](./Léxicos#usuario) pode não conseguir conexão para completar o [login](./Léxicos#login). <br /> **[FE02] [Usuário](./Léxicos#usuario) já possui [pin](./Léxicos#pin) porém esqueceu**<br>No passo 5 do FP01 o [usuário](./Léxicos#usuario) ter esquecido o seu [pin](./Léxicos#pin) e será necessário redefinir.
+---
+
+### Registro da Inspeção - UC23
+![uc23](https://i.imgur.com/5JkLO9F.png)
+
+### Medição da Inspeção - UC23
+
+
 
