@@ -40,7 +40,7 @@
         * [v3.0](#3.8.3)
     * 3.9 [Usabilidade](#3_9)
     * 3.10 [Satisfação do Usuário](#3_10)
-        * [V1.0](#3_10_2)
+        * [V2.0](#3_10_2)
 4. [Resultados](#4)
 5. [Conclusão](#5)
 
