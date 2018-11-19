@@ -10,6 +10,7 @@
 |14/09/2018|   0.6    |  Adicionando Rich Picture de Assinatura | Vitor Leal |
 |14/09/2018|   0.7    |  Adicionando Rich Picture de Controle Parental | Guilherme Siqueira |
 |18/11/2018|   0.8    |  Revisando versionamento | Ezequiel de oliveira |
+|18/11/2018|   0.9    |  Adicionando Rich Picture | Djorkaeff Pereira |
 
 
 ## RichPicture
@@ -34,6 +35,8 @@
     * [v1.0](#RP07V1)
 * [RP08](#RP08)
     * [v1.0](#RP08V1)
+* [RP09](#RP09)
+    * [v1.0](#RP09V1)
 
 
 ## <a name="RP01"> RP01 - RichPicture Geral </a>
@@ -100,3 +103,9 @@ Mostra todo fluxo geral que incorpora o Netflix
 ### <a name="RP08V1"> v1.0
 
 ![image](https://i.imgur.com/ZsxeHYa.png)
+
+## <a name = "RP09"> RP09 - Concorrência </a>
+<p align="justify">Mostra a relação/comparação do netflix e concorrentes</p>
+
+### <a name="RP09V1"> v1.0
+![image](https://i.imgur.com/icttviN.jpg)
