@@ -4,6 +4,7 @@
 |16/09/2018|   0.2    |  Adicionando Entrevistas Realizadas |  Felipe Campos|
 |14/09/2018|   0.3    |  Adicionando Entrevistas | Gabriela Guedes |
 |19/11/2018|   0.4    |  Adicionando Entrevista | Djorkaeff Pereira |
+|19/11/2018|   0.5    |  Corrigindo Links das estrevistas | Felipe Campos |
 
 # Sumário
 ----------------
