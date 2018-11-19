@@ -6,6 +6,7 @@ Data|Versão|Descrição|Autor(es)|
 05/11/2018|0.2|Adicionando registro de inspeção dos UC01 até o UC06 e adicionando medição completa do UC01|Guilherme Siqueira|
 05/11/2018|0.3|Adicionando registro de inspeção dos UC01 até o UC06 e adicionando medição completa da UC01 a UC06|Djorkaeff Pereira|
 18/11/2018|0.4|Adicionando registro de inspeção dos UC14, UC09, UC020, UC021, UC022, UC023|Guilherme Siqueira|
+19/11/2018|0.5|Adicionando registro de inspeção dos UC06 até o UC14 e adicionando medição completa da UC06 a UC14|Djorkaeff Pereira|
 
 # Sumário
 1. [Introdução](#1-introdução)  
