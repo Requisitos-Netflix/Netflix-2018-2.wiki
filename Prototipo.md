@@ -3,7 +3,8 @@
 |   Data   |  Versão  |        Descrição       |          Autor(es)          |
 |:--------:|:--------:|:----------------------:|:---------------------------:|
 |14/11/2018|   0.1    |  Criação do documento |  Gabriela Guedes |
-|18/11/2018|   0.2    |  Adicionando protótipos |  Guilherme Antonio |
+|18/11/2018|   0.2    |  Adicionando protótipos P04, P05, P06 |  Guilherme Antonio |
+|19/11/2018|   0.3    |  Adicionando protótipo P02 |  Guilherme Siqueira |
 
 ## Protótipo
 O objetivo da produção dos protótipos é de aplicar os requisitos elicitados a partir do questionário e _brainstorm_ que poderiam ser implementados na Netflix
