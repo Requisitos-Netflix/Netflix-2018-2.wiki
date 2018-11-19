@@ -22,6 +22,7 @@
 ## Sumário
 * [RP01](#RP01)
     * [v1.0](#RP01V1)
+    * [v1.2](#RP01V12)
 * [RP02](#RP02)
     * [v1.0](#RP02V1)
 * [RP03](#RP03)
@@ -51,7 +52,7 @@ Mostra todo fluxo geral que incorpora o Netflix
 ### <a name="RP01V1"> v1.0
 
 [<img src="https://raw.githubusercontent.com/Requisitos-Netflix/Netflix-2018-2/master/imagens/richpicture-v0.1.jpg">](https://raw.githubusercontent.com/Requisitos-Netflix/Netflix-2018-2/master/imagens/richpicture-v0.1.jpg)
-### RP01 - Setor de TI - v1.1 Incremento no setor de TI. 
+### <a name="RP01V12"> v1.1 Incremento no setor de TI. 
 <img src="https://i.imgur.com/ziUmqJx.jpg">
 
 ## <a name = "RP02"> RP02 - Problemas do não assinante da Netflix </a>
