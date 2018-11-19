@@ -6,6 +6,7 @@ Histórico de Revisões
 |18/11/2018|   0.2    |  Revisando versionamento | Ezequiel de oliveira |
 |18/11/2018|   0.3    | Adicionando argumentação sobre ferramenta de comunicação | Vitor Leal |
 |18/11/2018|   0.4    | Adicionando argumentação sobre pagar por boleto | Gabriel Carvalho |
+|18/11/2018|   0.5    | Adicionando argumentação sobre comentários | Djorkaeff Pereira |
 
 
 ## Argumentação 
@@ -25,6 +26,8 @@ Histórico de Revisões
     * [v1.0](#D04V1)
 * [D05](#D05)
     * [v1.0](#D05V1)
+* [D06](#D06)
+    * [v1.0](#D06V1)
 
 
 
@@ -55,8 +58,14 @@ Histórico de Revisões
 ### <a name="D04V1"> v1.0
 [<img src="https://i.imgur.com/2A6fuYo.png" width="524" height="280">](https://i.imgur.com/2A6fuYo.png)
 
-## <a name="D05"> D05 - Amgumentação sobre pagar com boleto <a/>
+## <a name="D05"> D05 - Argumentação sobre pagar com boleto <a/>
 
 ## <a name="D05V1"> v1.0
 
 [<img src="https://i.imgur.com/ErkF7cX.png" width="524" height="280">](https://i.imgur.com/ErkF7cX.png)
+
+## <a name="D06"> D06 - Argumentação sobre comentários <a/>
+
+## <a name="D06V1"> v1.0
+
+![arg](https://i.imgur.com/zpNKV9b.jpg)
