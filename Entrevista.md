@@ -3,6 +3,7 @@
 |15/09/2018|   0.1    |  Criação do documento |  Felipe Campos|
 |16/09/2018|   0.2    |  Adicionando Entrevistas Realizadas |  Felipe Campos|
 |14/09/2018|   0.3    |  Adicionando Entrevistas | Gabriela Guedes |
+|19/11/2018|   0.4    |  Adicionando Entrevista | Djorkaeff Pereira |
 
 # Sumário
 ----------------
@@ -34,6 +35,7 @@
 - ENT06 - [Entrevista realizada com Esther](#esther)
 - ENT07 - [Entrevista realizada com Deborah](#deborah)
 - ENT08 - [Entrevista realizada com Julia](#julia)
+- ENT09 - [Entrevista realizada com Valéria](#valeria)
 
 ### **<a name="arnon">Entrevista realizada com Arnon Caio</a>**
         
@@ -64,3 +66,5 @@
 ### **<a name="julia">Entrevista realizada com Julia</a>**
 - [Ler Entrevista](https://docs.google.com/document/d/13bVfit4eGeLCyp-by-GS4Evd3xStgsAUbeGDfJeKh0g/edit?usp=sharing)
 
+### **<a name="valeria">Entrevista realizada com Valéria</a>**
+- [Ler Entrevista](https://docs.google.com/document/d/10bsb2bLvAmhuysABYZdf_FVsY907ZCIcdvmZTHtov7k/edit?usp=sharing)
