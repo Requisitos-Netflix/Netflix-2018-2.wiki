@@ -20,6 +20,7 @@
 |19/11/2018|   1.6    |  NFR segurança v2 | Djorkaeff Pereira |
 |19/11/2018|   1.7    |  NFR Uso contínuo v2 | Bruno Rodrigues Santos |
 |19/11/2018|   1.8    |  Corrigindo versionamento do NFR de segurança | Guilherme Siqueira |
+|19/11/2018|   1.9    |  NFR Escalabilidade v2 | Vitor Leal |
 
 
 # Sumário
@@ -128,7 +129,13 @@
 https://i.imgur.com/A24aaoO.png
 
 ### 3.7 <a name="3_7"><i> Escalabilidade </i> </a>
+
+### <a name="3_7_1"> v1.0
 [<img src="https://i.imgur.com/vFHR4En.png">](https://i.imgur.com/vFHR4En.png)
+
+### <a name="3_7_2"> v2.0
+[<img src="https://i.imgur.com/3LxpEp5.png">](https://i.imgur.com/3LxpEp5.png)
+
 ### 3.8 <a name="3_8"><i>Performance app</i></a>
 
 ### <a name="3.8.1"> v1.0
