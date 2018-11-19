@@ -152,8 +152,10 @@
 
 ### Registro da Inspeção - UC06
 ![uc06Registro](https://i.imgur.com/wJTE2hi.png)
+![uc06Registro2](https://i.imgur.com/BrASchX.png)
 
 ### Medição da Inspeção - UC06
+![uc06Inspecao](https://i.imgur.com/jBKAsZ4.png)
 
 ### **UC14 - <a name='UC14'>Excluir Perfil</a>**
 |||
@@ -168,8 +170,10 @@
 
 ### Registro da Inspeção - UC14
 ![uc14](https://i.imgur.com/pawMBLt.png)
+![uc14](https://i.imgur.com/GN0fTpn.png)
 
 ### Medição da Inspeção - UC14
+![uc14](https://i.imgur.com/h4R2auD.png)
 
 **Título**| <a name="UC020">UC020 -Acessar seção kids</a>|
 -|-
