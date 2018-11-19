@@ -8,6 +8,7 @@ Histórico de Revisões
 |18/11/2018|   0.4    | Adicionando argumentação sobre pagar por boleto | Gabriel Carvalho |
 |18/11/2018|   0.5    | Adicionando argumentação sobre comentários | Djorkaeff Pereira |
 |19/11/2018|   0.6    | Adicionando argumentação Netflix x Deficientes Visuais | Felipe Campos |
+|19/11/2018|   0.7    | Adicionando argumentação de pagamento | Guilherme Siqueira |
 
 ## Argumentação 
 
@@ -30,6 +31,8 @@ Histórico de Revisões
     * [v1.0](#D06V1)
 * [D07](#D07)
     * [v1.0](#D07V1)
+* [D08](#D08)
+    * [v1.0](#D08V1)
 
 
 
@@ -76,3 +79,9 @@ Histórico de Revisões
 ## <a name="D07V1"> v1.0
 
 [<img src="https://i.imgur.com/KtbAptS.png" width="524" height="280">](https://i.imgur.com/KtbAptS.png)
+
+## <a name="D08"> D08 - Argumentação de Pagamento <a/>
+
+## <a name="D08V1"> v1.0
+
+[<img src="https://i.imgur.com/HFQwM3r.png" width="524" height="280">](https://i.imgur.com/HFQwM3r.png)
