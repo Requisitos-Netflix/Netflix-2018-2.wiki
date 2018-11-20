@@ -10,12 +10,12 @@ Data|Versão|Descrição|Autor
 # Sumário
 ----------------
 1. [Introdução](#1)
-2. [Brackward From Geral](#2)
+2. [Backward From Geral](#2)
     * 2.1 [Legenda](#2.1)
     * 2.2 [Requisitos](#2.2)
         * 2.2.1[Versão 1.0](#2.2.1)
         * 2.2.2[Versão 2.0](#2.2.2)
-3. [Brackward From: Categorias](#3)
+3. [Backward From: Categorias](#3)
 
 
 ## 1. <a name="1"> Introdução </a>
