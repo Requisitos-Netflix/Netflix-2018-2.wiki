@@ -186,4 +186,4 @@ Data|Versão|Descrição|Autor
  4. [Requisitos Funcionais: Catálogo](https://github.com/Requisitos-Netflix/Netflix-2018-2/wiki/Requisitos-Funcionais:-Cat%C3%A1logo)
  5. [Requisitos Não Funcionais](https://github.com/Requisitos-Netflix/Netflix-2018-2/wiki/Requisitos-N%C3%A3o-Funcionais)
 
- A tabela completa também pode ser acessada no [Google Drive](https://docs.google.com/spreadsheets/d/11BMD1PBCdn4tf4w2aXFj2AQYiVxlMrLYJcYM3BZjO_E/edit?usp=sharing).
+ A tabela completa também pode ser acessada no [Google Drive](https://docs.google.com/spreadsheets/d/1jB14D9MrIKIueg_s8-bqWieqfo0r_7k9Hm3Y7KqERyg/edit?usp=sharing).
