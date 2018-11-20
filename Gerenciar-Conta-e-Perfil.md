@@ -161,7 +161,7 @@
 |**Fluxo principal**|  Este fluxo se inicia quando o [usuário](./Léxicos#usuario) deseja alterar sua senha :<br>1. [Usuário](./Léxicos#usuario) deve entrar nas configurações da conta. <br>2. [Usuário](./Léxicos#usuario) deve clicar em alterar senha<br>3. [Usuário](./Léxicos#usuario) deve informar a senha atual **[FE01]** <br>4. [Usuário](./Léxicos#usuario) deve informar a nova senha <br>5. [Usuário](./Léxicos#usuario) deve confirmar a nova senha **[FE02]** <br> 6. Senha é alterada|
 |**Fluxo de exceção**|**[FE01]** Verificação da senha atual<br>No passo 3 do fluxo principal a aplicação verificará se a senha atual informada é válida, caso não seja, um alerta informando que a senha atual é inválida será mostrado.<br>**[FE02]** Verificação de confirmação da nova senha<br>No passo 5 do fluxo principal a aplicação verificará se a nova senha inserida no passo 4 é igual a confirmação de nova senha, caso não seja, um alerta informando que as senhas precisam ser iguais em ambos os campos será mostrado.|
 ---
-
+### <a name= "UC23">UC23 - Inicio de [controle parental](./Léxicos#controle_dos_pais)</a>
 **Título**| <a name="UC023">UC023 - Inicio de [controle parental](./Léxicos#controle_dos_pais)</a>|
 -|-
 **Descrição**| Este caso de uso descreve o processo para restringir, contéudos de determinada [faixa etária](./Léxicos#faixa_etaria) ou um contéudo em especifico, que so permite o acesso a eles apenas tendo um [pin](./Léxicos#pin) para liberação.
