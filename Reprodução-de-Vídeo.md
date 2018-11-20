@@ -10,7 +10,8 @@
 - [UC029 - Utilizar a função de Audiodescrição](#UC029)
 - [UC027 - Assistir video no Chrome Cast](#UC027)
 
-**Título**| <a name="UC007">UC007 - Assistir Vídeo Por [*Streaming*](./Léxicos#streaming)</a>|
+### <a name="UC007">UC007 - Assistir Vídeo Por [*Streaming*](./Léxicos#streaming)</a>
+| |
 -|-
 **Descrição**| Este caso de uso descreve o processo realizado por um [usuário](./Léxicos#usuario) do [Netflix](./Léxicos#netflix) que deseja assistir determinado [filme](./Léxicos#filme), [série](./Léxicos#série) ou [documentário](./Léxicos#documentario).
 **Ator(es)**| [Usuário](./Léxicos#usuario),[Netflix](./Léxicos#netflix).
@@ -21,7 +22,8 @@
 **Fluxo de Exceção**| **[FE01]Rede utilizada restringir a reprodução do vídeo por [*streaming*](./Léxicos#streaming)**<br>No passo 4 do FP01 e FA01, o vídeo não é reproduzido e uma mensagem de erro é apresentada.<br/>**[FE02]Vídeo restrito por [controle parental](./Léxicos#controle_dos_pais) que só pode ser acessado via [PIN](./Léxicos#pin).**<br>No passo 4 do FP01 e FA01, o vídeo não é reproduzido enquanto o [PIN](./Léxicos#pin) não for digitado.
 ---
 
-**Título**| <a name='UC012'>UC012 - Alterar legenda do [Streaming](./Léxicos#streaming)</a> |
+### <a name='UC012'>UC012 - Alterar legenda do [Streaming](./Léxicos#streaming)</a>
+|  |
 -|-
 **Descrição**| Alterar a língua da legenda do [conteúdo](./Léxicos#conteudo) que está sendo assistido.
 **Ator(es)**| [Usuario](./Léxicos#usuario),[Netflix](./Léxicos#netflix).
@@ -32,7 +34,8 @@
 **Fluxo de Exceção**| **[FE001]**<br />Não existir a legenda desejada para o [conteúdo](./Léxicos#titulo) desejado
 ---
 
-**Título**| <a name='UC012'><a name='UC011'>UC011 - Alterar idioma do [Streaming](./Léxicos#streaming)</a>|
+### <a name='UC012'><a name='UC011'>UC011 - Alterar idioma do [Streaming](./Léxicos#streaming)</a>
+| |
 -|-
 **Descrição**| Alterar o idioma do [conteúdo](./Léxicos#conteudo) que está sendo assistido.
 **Ator(es)**| [Usuario](./Léxicos#usuario), Netflix.
@@ -43,7 +46,8 @@
 **Fluxo de Exceção**| **[FE001]**<br />Não existir o idioma desejada para o [conteúdo](./Léxicos#titulo) desejado.
 ---
 
-**Título**| <a name='UC030'>UC030 - Assistir [Trailer](./Léxicos#trailer)</a>|  
+### <a name='UC030'>UC030 - Assistir [Trailer](./Léxicos#trailer)</a>
+| |  
 -|-
 **Descrição**| Esta funcionalidade é responsável por permitir o [usuário](./Léxicos#usuario) de assistir o [trailer](./Léxicos#trailer) antes de decidir ver o [título](./Léxicos#titulo)
 **Ator(es)**| [Usuário.](./Léxicos#usuario)
@@ -54,7 +58,8 @@
 **Fluxo de exceção**| <b>[FE01]</b> <br/> Caso não possua a opção <i>"Trailer e mais"</i> o [título](./Léxicos#titulo) não possui [trailers](./Léxicos#trailer) para serem assistidos.
 ---
 
-**Título**| <a name='UC017'>UC017 - Alterar qualidade do [player](./Léxicos#player) na [plataforma web](./Léxicos#web)</a>| 
+### <a name='UC017'>UC017 - Alterar qualidade do [player](./Léxicos#player) na [plataforma web](./Léxicos#web)</a>
+| | 
 -|-
 **Descrição**| E a funcionalidade onde é  possivel o [usuário](./Léxicos#usuario) definir previamente a qualidade do [streaming](./Léxicos#streaming) independente da qualidade de conexão, definindo para todos os [streaming](./Léxicos#streaming) que for assistir. 
 **Ator(es)**| [Usuário](./Léxicos#usuario),[Netflix](./Léxicos#netflix),[plataforma web](./Léxicos#web).
@@ -65,7 +70,8 @@
 **Fluxo de exceção**| <b>[FE01]</b> <br/> [Usuario](./Léxicos#usuario) não possuir velocidade de internet boa o bastante para manter a qualidade do [streaming](./Léxicos#streaming) e acabar sem reprodução até carregar o video com a qualidade pré-definida.<br/>[FE02]</b> <br/> [Usuario](./Léxicos#usuario) definir a qualidade como automática.
 ---
 
-**Título**| <a name='UC018'>UC018 - Alterar qualidade do [player](./Léxicos#player) na [plataforma mobile](./Léxicos#mobile)</a>| 
+### <a name='UC018'>UC018 - Alterar qualidade do [player](./Léxicos#player) na [plataforma mobile](./Léxicos#mobile)</a>
+| | 
 -|-
 **Descrição**| E a funcionalidade onde é  possivel o [usuário](./Léxicos#usuario) definir previamente a qualidade do [streaming](./Léxicos#streaming) independente da qualidade de conexão, definindo para todos os [streaming](./Léxicos#streaming) que for assistir. 
 **Ator(es)**| [Usuário](./Léxicos#usuario),[Netflix](./Léxicos#netflix),[plataforma mobile](./Léxicos#mobile).
@@ -76,7 +82,8 @@
 **Fluxo de exceção**| <b>[FE01]</b> <br/> [Usuario](./Léxicos#usuario) não possuir velocidade de internet boa o bastante para manter a qualidade do [streaming](./Léxicos#streaming) e acabar sem reprodução até carregar o video com a qualidade pré-definida.<br/>[FE02]</b> <br/> [Usuario](./Léxicos#usuario) definir a qualidade como automática.
 ---
 
-**Título**| <a name='UC029'>UC029 - Utilizar a função de [Audiodescrição](./Léxicos#Audiodescricao)</a>| 
+### <a name='UC029'>UC029 - Utilizar a função de [Audiodescrição](./Léxicos#Audiodescricao)</a>
+| | 
 -|-
 **Descrição**| E a funcionalidade que permite o [usuário](./Léxicos#usuario) utilizar a [Audiodescrição](./Léxicos#Audiodescricao) durante o [streaming](./Léxicos#streaming) como forma de acessibilidade ao conteúdo. 
 **Ator(es)**| [Usuário](./Léxicos#usuario),[Netflix](./Léxicos#netflix).
@@ -87,7 +94,8 @@
 **Fluxo de exceção**| <b>[FE01]</b> <br/> [Usuario](./Léxicos#usuario) não consegue utilizar a [Audiodescrição](./Léxicos#Audiodescricao) caso o [streaming](./Léxicos#streaming) selecionado não possua essa opção.
 ---
 
-**Título**| <a name='UC027'>UC027 - Assistir video no Chrome Cast</a> |  
+### <a name='UC027'>UC027 - Assistir video no Chrome Cast</a>
+|  |  
 -|-
 **Descrição**| E a funcionalidade que permite o [usuário](./Léxicos#usuario) assistir video por [streaming](./Léxicos#streaming) através transmitindo para o Chrome Cast
 **Ator(es)**| [Usuário](./Léxicos#usuario),[Netflix](./Léxicos#netflix).
