@@ -25,4 +25,11 @@ A Netflix é um serviço de transmissão online que permite aos clientes assisti
 </p>
 
 
+## Melhorar a experiência na wiki
+
+<p align="justify">  
+Para melhor experiência na wiki do Netflix é recomendado o uso do plugin para browser Stylish, disponível para <a href="https://chrome.google.com/webstore/detail/stylish-custom-themes-for/fjnbnpbmkenffdnngjfgmeleoegfcffe">Chrome</a> e <a href="https://addons.mozilla.org/pt-BR/firefox/addon/stylish/">Firefox</a>, dentro do plugin é necessária a instalação do tema para o github chamado <a href="https://userstyles.org/styles/108591/github-wide">Github Wide</a>.
+</p>
+
+[![img](https://i.imgur.com/Jf8ydoF.png)](https://i.imgur.com/Jf8ydoF.png)
 
