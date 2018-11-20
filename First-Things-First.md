@@ -30,7 +30,7 @@ A realização da priorização de requisitos com a técnica do FTF aplicada sob
 
 ## 3. <a name="3">First Things First</a>
 
-Para um melhor vizualização clique no [link](https://docs.google.com/spreadsheets/d/1FmXBJnbt_DIF2LdZOaHfyWKIxDV_o_qTyCh1WJ6sx84/edit?usp=sharing).
+Para uma melhor vizualização clique no [link](https://docs.google.com/spreadsheets/d/1FmXBJnbt_DIF2LdZOaHfyWKIxDV_o_qTyCh1WJ6sx84/edit?usp=sharing).
 
 
 | Peso Relativo                                         | 1                  | 1                   |             |         | 1              |         | 1              |         |             |                     |
