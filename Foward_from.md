@@ -2,7 +2,7 @@ Data|Versão|Descrição|Autor
 -|-|-|-
 12/11/2018|0.1|Criação da tabela Foward From | Gabriel Carvalho, Guilherme Aguiar |
 12/11/2018|0.2|Adição das tabelas | Guilherme Aguiar, Gabriel Carvalho |
-18/11/2018|0.3|Adicionando versão 2.0 (Coluna do backlog com os links) | Felipe Campos |
+18/11/2018|0.3|Criação da versão 2.0 (Coluna do backlog com os links) | Gabriel Carvalho |
 19/11/2018|0.3|Adicionando versão 1.0 | Felipe Campos |
 19/11/2018|0.4|Adicionando layout da página | Felipe Campos |
 
