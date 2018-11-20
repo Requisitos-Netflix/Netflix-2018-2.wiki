@@ -2,6 +2,8 @@
 
 <h2 align="center"><a href="https://github.com/Requisitos-Netflix/Netflix-2018-2/wiki/Baseline-de-Requisitos"><i>Baseline</i> de Requisitos</a></h2>
 
+
+ - [:art: Organização](https://github.com/Requisitos-Netflix/Netflix-2018-2/wiki/Rich-Picture)
 ### [Módulo II - Engenharia de Requisitos - Pré-Rastreabilidade](https://github.com/Requisitos-Netflix/Netflix-2018-2/wiki/M%C3%B3dulo-II---Engenharia-de-Requisitos---Pr%C3%A9-Rastreabilidade)
  - [:art: RichPicture](https://github.com/Requisitos-Netflix/Netflix-2018-2/wiki/Rich-Picture)
  - [:speech_balloon:
