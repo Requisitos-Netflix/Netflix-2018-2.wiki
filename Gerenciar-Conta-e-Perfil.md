@@ -117,6 +117,7 @@
 |**Fluxo principal**|**[FP01]**  Este fluxo se inicia quando o [usuário](./Léxicos#usuario) deseja excluir um [perfil](./Léxicos#perfil):<br>1. [Usuário](./Léxicos#usuario) deve abrir o menu lateral. <br>2. [Usuário](./Léxicos#usuario) deve clicar em gerenciar perfis<br>3. [Usuário](./Léxicos#usuario) deve clicar no [perfil](./Léxicos#perfil) a ser excluido<br>4. [Usuário](./Léxicos#usuario) deve clicar em excluir [perfil](./Léxicos#perfil) e confirmar a exclusão **[FE01]**|
 |**Fluxo de exceção**|**[FE01]** Verificação da quantidade de perfis<br>No passo 4 do fluxo principal a aplicação verificará se o [usuário](./Léxicos#usuario) possui mais de um [perfil](./Léxicos#perfil), se não, o sistema ocultará a opção de excluir [perfil](./Léxicos#perfil).|
 ---
+### **UC20 - <a name='UC20'>Acessar seção kids</a>**
 **Título**| <a name="UC020">UC020 -Acessar seção kids</a>|
 -|-
 **Descrição**| Este caso de uso descreve o processo realizado por um [usuário](./Léxicos#usuario) do [Netflix](./Léxicos#netflix) que deseja acessar o perfil que contém apenas determinados [filmes](./Léxicos#filme) ou  [séries](./Léxicos#série) [infantis](./Léxicos#perfil_infantil).
@@ -128,6 +129,7 @@
 **Fluxo de Exceção**| **[FE01]** [Usuário](./Léxicos#usuario) Não consegue fazer [login](./Léxicos#login) na [netflix](./Léxicos#netflix) por conta de falta de conexão<br>No passo 1 do FP01 o [usuário](./Léxicos#usuario) pode não conseguir conexão para completar o [login](./Léxicos#login).
 ---
 
+### **UC09 - <a name='UC09'>Sair da [Netflix](./Léxicos#netflix)</a>**
 **Título**| <a name="UC09">UC09 - Sair da [Netflix](./Léxicos#netflix)</a>|
 -|-
 **Descrição**| Este caso de uso descreve o processo realizado por um [usuário](./Léxicos#usuario) do [Netflix](./Léxicos#netflix) que deseja deslogar da [Netflix](./Léxicos#netflix) no navegador atual.
@@ -138,6 +140,7 @@
 **Fluxo de Exceção**| [FE01] <br> [Usuário](./Léxicos#usuario) Não consegue sair da [netflix](./Léxicos#netflix) por conta de falta de conexão.
 ---
 
+### **UC21 - <a name='UC21'> [Historico de reprodução](./Léxicos#Historico_de_reproducao)</a>**
 **Título**| <a name="UC021">UC021 - [Historico de reprodução](./Léxicos#Historico_de_reproducao) do [perfil](./Léxicos#perfil)</a>|
 -|-
 **Descrição**| Este caso de uso descreve o processo para visualização do [historico de reprodução](./Léxicos#Historico_de_reproducao) de um determinado [perfil](./Léxicos#perfil).
