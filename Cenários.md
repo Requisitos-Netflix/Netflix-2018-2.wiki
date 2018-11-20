@@ -121,7 +121,7 @@
 **Recursos**| Dispositivo que possibilite a utilização da plataforma [web](./Léxicos#web) ou [mobile](./Léxicos#mobile).
 **Pré-condições**| Acesso à internet, acesso ao [Netflix](./Léxicos#netflix) e não pode ter o email já vinculado à uma [Conta](./Léxicos#conta) do [Netflix](./Léxicos#netflix).
 **Pós-condições**| A [Conta](./Léxicos#conta) do não [Usuario](./Léxicos#usuario) é cadastrada e ele se torna um [Usuario](./Léxicos#usuario) do [Netflix](./Léxicos#netflix).
-**Episódios**| Não [Usuario](./Léxicos#usuario) clica no botão "Assista um mês grátis".<br/> Não [Usuario](./Léxicos#usuario) escolhe um [plano(./Léxicos#pacote)].<br/>Não [Usuario](./Léxicos#usuario) se cadastra com email e senha.<br/>Não [Usuario](./Léxicos#usuario) pode escolher cadastrar-se com o facebook.<br/> Não [Usuario](./Léxicos#usuario) insere uma forma de pagamento.<br/> [Usuario](./Léxicos#usuario) é redirecionado para a página principal.
+**Episódios**| Não [Usuario](./Léxicos#usuario) clica no botão "Assista um mês grátis".<br/> Não [Usuario](./Léxicos#usuario) escolhe um [plano](./Léxicos#pacote).<br/>Não [Usuario](./Léxicos#usuario) se cadastra com email e senha.<br/>Não [Usuario](./Léxicos#usuario) pode escolher cadastrar-se com o facebook.<br/> Não [Usuario](./Léxicos#usuario) insere uma forma de pagamento.<br/> [Usuario](./Léxicos#usuario) é redirecionado para a página principal.
 **Exceções**| Cartão de crédito ou débito ser recusado no cadastro.
 
 ---
