@@ -11,6 +11,7 @@
 - [UC027 - Assistir video no Chrome Cast](#UC027)
 
 ### <a name="UC007">UC007 - Assistir Vídeo Por [*Streaming*](./Léxicos#streaming)</a>
+
 | |
 -|-
 **Descrição**| Este caso de uso descreve o processo realizado por um [usuário](./Léxicos#usuario) do [Netflix](./Léxicos#netflix) que deseja assistir determinado [filme](./Léxicos#filme), [série](./Léxicos#série) ou [documentário](./Léxicos#documentario).
@@ -23,6 +24,7 @@
 ---
 
 ### <a name='UC012'>UC012 - Alterar legenda do [Streaming](./Léxicos#streaming)</a>
+
 |  |
 -|-
 **Descrição**| Alterar a língua da legenda do [conteúdo](./Léxicos#conteudo) que está sendo assistido.
@@ -35,6 +37,7 @@
 ---
 
 ### <a name='UC012'><a name='UC011'>UC011 - Alterar idioma do [Streaming](./Léxicos#streaming)</a>
+
 | |
 -|-
 **Descrição**| Alterar o idioma do [conteúdo](./Léxicos#conteudo) que está sendo assistido.
@@ -47,6 +50,7 @@
 ---
 
 ### <a name='UC030'>UC030 - Assistir [Trailer](./Léxicos#trailer)</a>
+
 | |  
 -|-
 **Descrição**| Esta funcionalidade é responsável por permitir o [usuário](./Léxicos#usuario) de assistir o [trailer](./Léxicos#trailer) antes de decidir ver o [título](./Léxicos#titulo)
@@ -59,6 +63,7 @@
 ---
 
 ### <a name='UC017'>UC017 - Alterar qualidade do [player](./Léxicos#player) na [plataforma web](./Léxicos#web)</a>
+
 | | 
 -|-
 **Descrição**| E a funcionalidade onde é  possivel o [usuário](./Léxicos#usuario) definir previamente a qualidade do [streaming](./Léxicos#streaming) independente da qualidade de conexão, definindo para todos os [streaming](./Léxicos#streaming) que for assistir. 
@@ -71,6 +76,7 @@
 ---
 
 ### <a name='UC018'>UC018 - Alterar qualidade do [player](./Léxicos#player) na [plataforma mobile](./Léxicos#mobile)</a>
+
 | | 
 -|-
 **Descrição**| E a funcionalidade onde é  possivel o [usuário](./Léxicos#usuario) definir previamente a qualidade do [streaming](./Léxicos#streaming) independente da qualidade de conexão, definindo para todos os [streaming](./Léxicos#streaming) que for assistir. 
@@ -83,6 +89,7 @@
 ---
 
 ### <a name='UC029'>UC029 - Utilizar a função de [Audiodescrição](./Léxicos#Audiodescricao)</a>
+
 | | 
 -|-
 **Descrição**| E a funcionalidade que permite o [usuário](./Léxicos#usuario) utilizar a [Audiodescrição](./Léxicos#Audiodescricao) durante o [streaming](./Léxicos#streaming) como forma de acessibilidade ao conteúdo. 
@@ -95,6 +102,7 @@
 ---
 
 ### <a name='UC027'>UC027 - Assistir video no Chrome Cast</a>
+
 |  |  
 -|-
 **Descrição**| E a funcionalidade que permite o [usuário](./Léxicos#usuario) assistir video por [streaming](./Léxicos#streaming) através transmitindo para o Chrome Cast
