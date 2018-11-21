@@ -28,7 +28,7 @@ Na coluna de estimativa atribuída foi valores de 1-10 considerando o custo de c
 
 As fórmulas utilizados nos cálculos foram: 
 
-**Valor Total** = (Aumento da satisfação do cliente) + (Aumento das vendas) + (Aumento de visitantes)
+**Valor Total** = (Aumento das vendas) + (Aumento de visitantes)
 
 **Custo percentual** = (Estimativa*100) / (Total da estimativa) 
 
